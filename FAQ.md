@@ -10,7 +10,7 @@ General questions about CyberLauncher features, configuration, and troubleshooti
 CyberLauncher is a full-screen, cyberpunk-themed application launcher for Windows. It replaces the traditional Start Menu with a fast, keyboard-driven interface featuring fuzzy search and system-wide file indexing.
 
 ### Is CyberLauncher free?
-Yes. CyberLauncher is completely free and open source under the GPLv3 license. There are no paid features, ads, or tracking. You can help keep it free [here](https://github.com/CyberGems/CyberLauncher#-donate).
+Yes. CyberLauncher is completely free and open source under the GPLv3 license. There are no paid features, ads, or tracking. You can help keep it free [here](https://github.com/CyberGems/CyberLauncher#%EF%B8%8F-donate).
 
 ### Does CyberLauncher replace the Windows Start Menu?
 No. CyberLauncher runs alongside the Start Menu. You can use both — press `Alt+Shift+L` for CyberLauncher and `Win` for Start Menu.
@@ -138,4 +138,4 @@ Open an issue on [GitHub Issues](https://github.com/CyberGems/CyberLauncher/issu
 UI strings are in `src/locales.ts`. Submit a PR with your translation.
 
 ### How can I donate?
-See the [Donate section](https://github.com/CyberGems/CyberLauncher#-donate) on the main README.
+See the [Donate section](https://github.com/CyberGems/CyberLauncher#%EF%B8%8F-donate) on the main README.
