@@ -71,7 +71,7 @@ CyberLauncher includes a hybrid file indexing engine:
 - Authorized folder management
 - Engine status (`SYSTEM ONLINE` / `DISABLED`) + indexed-files counter
 
-### Indexer Settings (`Settings → BUSCADOR`)
+### Indexer Settings (`Settings → SEARCH ENGINE`)
 | Setting | Description |
 |---|---|
 | **INDEXED SEARCH SERVICE** | Master toggle for file search |
@@ -94,7 +94,7 @@ Each row shows file name, path, type icon, and folder location. Available action
 ## UWP / Windows Store Apps
 
 ### Native Support
-CyberLauncher scans for UWP / MSIX apps (`Settings → ESCÁNER WS`):
+CyberLauncher scans for UWP / MSIX apps (`Settings → WS SCANNER`):
 - Automatic discovery of installed Store apps (e.g. WhatsApp, Xbox, Terminal)
 - App icons extracted from manifests, including `VisualElementsManifest` + companion icons
 - Clean icons without shortcut badges or generic-window fallback
@@ -107,7 +107,7 @@ CyberLauncher scans for UWP / MSIX apps (`Settings → ESCÁNER WS`):
 | **Search box** | `Search in the Windows Store...` |
 | **Results log** | Full-height list with scan log feedback (`Starting Windows Store application scan...` / `Scan successfully completed`) |
 
-> Tip: the Add-drawer banner `¿Buscas aplicaciones de Windows Store? / Detecta e importa automáticamente apps como WhatsApp, Xbox, Terminal, etc.` opens the scanner directly.
+> Tip: the Add-drawer banner `Looking for Windows Store apps? / Auto-detect and import apps like WhatsApp, Xbox, Terminal, etc.` (`Open WS Scanner` button) opens the scanner directly.
 
 ### UWP Features
 - Full icon support via manifest extraction
