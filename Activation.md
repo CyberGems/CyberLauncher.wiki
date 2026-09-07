@@ -1,6 +1,6 @@
 # Activation
 
-CyberLauncher offers multiple ways to activate the launcher: global shortcuts, hot corners, and multi-monitor support.
+CyberLauncher offers multiple ways to summon the launcher: global shortcut, per-app shortcuts, hot corners, multi-monitor support, and the system tray.
 
 ---
 
@@ -10,110 +10,105 @@ CyberLauncher offers multiple ways to activate the launcher: global shortcuts, h
 Press `Alt+Shift+L` to toggle the launcher from any application.
 
 ### Customizing the Shortcut
-1. Go to Settings → General
-2. Click the shortcut field
+1. Go to `Settings → GENERAL → TOGGLE ACTIVATION SHORTCUT`
+2. Click the shortcut field (`Press shortcut keys combination...`)
 3. Press your desired key combination
-4. Save
+4. It saves automatically; use `Reset to default shortcut (Alt+Shift+L)` to revert
 
-### Requirements
-- Must include at least one modifier (Alt, Ctrl, Shift)
-- Cannot conflict with system shortcuts
-- Some combinations may be reserved by other apps
+### Recommendations
+- Include at least one modifier (Alt, Ctrl, Shift) to avoid clashing with typing
+- Some combinations are reserved by Windows or other apps — pick another if registration fails
+
+### Per-App Global Shortcuts
+Any shortcut can have its own system-wide hotkey:
+1. Open the Add / Edit drawer for the app
+2. Assign a custom hotkey
+3. CyberLauncher registers it via Electron `globalShortcut`, so it works from any application at any time
 
 ---
 
 ## Hot Corners
 
 ### How Hot Corners Work
-Move your cursor to any screen corner to activate the launcher:
+Move your cursor into an enabled screen corner to summon the launcher:
 - No keyboard required
-- Instant activation on corner entry
-- Configurable activation delay
+- Detection is restricted to the active monitor (v1.9.x)
+- Stabilized activation with safe re-hide (no accidental toggling)
 
-### Configuration
+### Configuration (`Settings → GENERAL → SCREEN CORNER HOTSPOTS ACTIVATION`)
 | Setting | Description |
 |---|---|
-| **Top-left** | Enable/disable top-left corner |
-| **Top-right** | Enable/disable top-right corner |
-| **Bottom-left** | Enable/disable bottom-left corner |
-| **Bottom-right** | Enable/disable bottom-right corner |
-| **Activation delay** | Delay before activation (ms) |
+| **Active Corners** | Select one or more corners (`Select one or more screen corners to activate the launcher when hovering the cursor`) |
+| **Activation Delay Time** | Milliseconds before activation (`Prevents accidental trigger activations`) |
 
-### Activation Delay
-Set a delay to prevent accidental activation:
-- **0 ms** — Instant activation
-- **200 ms** — Short delay (recommended)
-- **500 ms** — Longer delay
+Suggested values: `0 ms` instant, ~`200 ms` short delay, ~`500 ms` forgiving. After launching an app via hotspot, re-entering the corner is allowed again and the right panel collapses (v1.9.x flow).
 
 ---
 
 ## Multi-Monitor Support
 
-### Display Selection
-Choose which monitor shows the launcher:
-
+### Display Selection (`Settings → GENERAL → DISPLAY MONITOR`)
 | Option | Description |
 |---|---|
-| **Primary** | Always show on primary monitor |
-| **Specific** | Choose a specific display |
-| **Follow cursor** | Show on monitor with cursor |
+| **Specific monitor** | Pin the launcher to one display |
+| **Follow cursor** | `Pin a monitor, or choose Follow cursor to open where you activate (hotkey, hotspot, or tray)` |
 
 ### Follow Cursor Mode
 The launcher appears on whichever monitor contains your cursor:
-- Activate shortcut on any monitor
-- Launcher appears on that screen
+- Summon via hotkey, hotspot, or tray on any monitor
+- Launcher opens on that screen
 - Ideal for multi-monitor workflows
 
 ---
 
 ## Auto-Hide
 
-### Hide on Blur
-The launcher automatically hides when:
-- You switch to another application
-- You click outside the launcher
-- You press Escape
+Two independent toggles (`Settings → GENERAL` / `Settings → SYSTEM`):
 
-### Configuration
 | Setting | Description |
 |---|---|
-| **Hide on blur** | Enable/disable auto-hide |
-| **Blur animation** | Fade out effect |
+| **Hide on Background Click** | `Clicking the launcher's background area automatically hides it to system tray` |
+| **Hide on Blur / Focus Loss** | `Hide the launcher instantly when you click outside its window` / `Clicking outside of the launcher window automatically minimizes it` |
+| **Reset View State on Launch** | `When opening the launcher, clears search/filter/scroll and sets category to 'ALL' (once per open)` |
 
 ### Keep Visible
 To keep the launcher visible:
-- Pin it (click the pin button)
-- Or disable hide-on-blur in settings
-- Useful for reference or monitoring
+- Pin it (pin button → `Pin window (Keep on top)`; unpin → `Do not keep on top`)
+- Or disable both hide toggles — useful for reference or monitoring
+- Modal dialogs (Add / Edit, Settings, tray-pin tip) temporarily block hide-on-blur
 
 ---
 
-## Single Instance
+## Single Instance & System Tray
 
 ### Behavior
-Only one instance of CyberLauncher can run:
-- Pressing the shortcut again focuses the existing window
-- No duplicate windows
-- System tray icon for access
+Only one instance of CyberLauncher runs:
+- Second launch focuses the existing window
+- Switching apps hides the launcher to tray (focus-loss hide)
+- Minimize button sends it to the tray (`Minimize to system tray`)
 
-### System Tray
-The tray icon provides:
-- Right-click menu for quick actions
-- Open launcher
-- Settings
-- Quit
+### Tray Menu (v1.9.x)
+Right-click the tray icon (native multi-size ICO, sharp on HiDPI):
+- **Brand header** with app icon
+- **Most recent** submenu — mirrors the main-panel `MOST RECENT` list
+- New shortcut / Settings / About actions
+- **Help** submenu — Documentation & Wiki, FAQ, Changelog, Website
+- **Donate**, update check, Quit
+
+### Keeping the Tray Icon Visible
+Windows hides new tray icons behind the overflow (`^`). CyberLauncher helps:
+- First-run tip: `Keep CyberLauncher visible in the tray — Windows hides new tray icons behind the overflow (^). Drag CyberLauncher onto the taskbar, or pin it in Windows Settings` (`Got it` / `Don't show again` / `Open Windows Settings`)
+- `Settings → SYSTEM → Pin icon in Windows system tray` card (`Recommends and opens Windows settings to keep the tray icon always visible next to the system clock`) with `Open Settings` button
+- The button runs the bundled `open-taskbar-settings.exe` native helper (C# UI Automation, falls back to `ms-settings:taskbar`) to open the nested Windows taskbar-icon settings directly
 
 ---
 
 ## Startup Options
 
 ### Launch with Windows
-CyberLauncher can start automatically:
-- **Settings** → System → **Start with Windows**
-- Or: Windows Settings → Apps → Startup
+- `Settings → SYSTEM → LAUNCH AUTO WITH WINDOWS` (`Launch CyberLauncher automatically when you log into Windows`)
+- Alternative: Windows Settings → Apps → Startup
 
 ### Start Minimized
-Option to start in system tray:
-- App runs but window is hidden
-- Access via system tray or shortcut
-- Reduces startup visual impact
+- `Settings → SYSTEM → START MINIMIZED` (`When launching with Windows, open to the tray without showing the window`)
+- Access via system tray or the global shortcut; reduces startup visual impact
