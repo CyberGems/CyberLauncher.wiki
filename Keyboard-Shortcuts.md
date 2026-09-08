@@ -1,93 +1,88 @@
 # Keyboard Shortcuts
 
-Complete reference for all CyberLauncher keyboard shortcuts.
+Complete reference for CyberLauncher shortcuts, verified against v1.9.1 (`src/App.tsx` key handlers + `search_nav_hint`).
+
+General rule: `Ctrl` below also works as `Cmd` where applicable; numpad digits work for number shortcuts.
 
 ---
 
-## Global Shortcuts
-
-These work from any application:
+## Global (Work From Any Application)
 
 | Shortcut | Action | Configurable |
 |---|---|---|
-| **Alt+Shift+L** | Toggle launcher | Yes |
+| **Alt+Shift+L** | Toggle launcher | Yes (`Settings → GENERAL → TOGGLE ACTIVATION SHORTCUT`) |
+| **Per-app hotkey** | Launch that specific app from anywhere | Yes, per shortcut (Add / Edit drawer → hotkey field, registered via `globalShortcut`) |
+
+Examples: `Alt+Shift+C` → Chrome, `Alt+Shift+V` → VS Code, `Alt+Shift+T` → Terminal.
 
 ---
 
-## Navigation
-
-Navigate results within the launcher:
+## Search & Results
 
 | Shortcut | Action |
 |---|---|
+| **Type** | Fuzzy-filter the library instantly |
 | **↑ / ↓** | Navigate results |
-| **Enter** | Launch selected result |
-| **Escape** | Close launcher / clear search |
-| **Tab** | Switch between sections |
+| **← / →** | Open / move inside the result menu |
+| **Ctrl+← / Ctrl+→** | Cycle type filter (`MIXED / PROGRAMS / FOLDERS / FILES`) |
+| **Enter** | Launch highlighted result / execute terminal command / confirm open modal |
+| **Esc** | Close menu first, then clear search, then hide launcher (priority chain) |
+| **Tab** | Enter System search (`Search system-wide...`); press again to return to Launcher |
+| **Ctrl+F** | Focus search box and select its contents |
+| **Backspace** | Delete character; on empty terminal input, exits terminal mode |
+
+In-search hint: `↑↓ navigate  ·  ←→ menu  ·  Ctrl+←/→ filter  ·  Enter open  ·  Esc closes menu`.
 
 ---
 
-## Search
+## Categories & View
 
 | Shortcut | Action |
 |---|---|
-| **Any typing** | Focus search and type |
-| **Backspace** | Delete character / clear search |
-| **Escape** | Clear search query |
+| **Alt+1 … Alt+9** | Jump to sidebar category by position |
+| **Alt+0** | Jump to Uncategorized |
+| **Ctrl+N** or **Alt++** | New shortcut (opens Add drawer) |
+| **Ctrl+Shift+N** | New category (opens `New Category` modal) |
+| **Ctrl+1** or **Ctrl+G** | Grid view |
+| **Ctrl+2** or **Ctrl+L** | List view |
+
+(The `+` shown next to Add-category also hints `Ctrl+Shift+N`.)
 
 ---
 
-## Console Mode
+## Cyber Terminal (`>`)
 
 | Shortcut | Action |
 |---|---|
-| **>** | Enter console mode (prefix with >) |
+| **>** (first character) | Enter terminal mode (`Type a command... (dir, sys, help)`) |
 | **Enter** | Execute command |
-| **↑ / ↓** | Cycle command history |
+| **↑ / ↓** | Cycle command history (persisted, up to 100, no consecutive duplicates) |
+| **Esc** or **Backspace** (empty) | Exit terminal mode |
+
+Built-ins: `help, clear, cd, explorer, wt, sys, apps, dir` — see [Launch & Search](Launch-&-Search).
 
 ---
 
-## Window
+## Window & Menus
 
 | Shortcut | Action |
 |---|---|
-| **Escape** | Close launcher |
-| **Click outside** | Close launcher (if hide-on-blur enabled) |
+| **Esc** | Close open menu / dialog → deselect → clear search → hide to tray |
+| **Enter** (modal open) | Confirm: create category, save category, delete category, reset list, submit app form |
+| **Click background** | Hide to tray (if `Hide on Background Click` enabled) |
+| **Click outside** | Minimize (if `Hide on Blur / Focus Loss` enabled) |
 
 ---
 
-## Customizing the Global Shortcut
-
-### Requirements
-- Must include at least one modifier (Alt, Ctrl, Shift)
-- Cannot conflict with system shortcuts
-- Some combinations may be reserved by other applications
+## Customizing the Toggle Shortcut
 
 ### How to Change
-1. Go to Settings → General
-2. Click the shortcut field
-3. Press your desired key combination
-4. Save
+1. Go to `Settings → GENERAL → TOGGLE ACTIVATION SHORTCUT`
+2. Click the shortcut field (`Press shortcut keys combination...`)
+3. Press your desired key combination (saves automatically)
+4. `Reset to default shortcut (Alt+Shift+L)` reverts
 
-### Common Alternatives
-| Shortcut | Notes |
-|---|---|
-| **Alt+Space** | May conflict with window menu |
-| **Ctrl+Space** | Common alternative |
-| **Alt+Shift+L** | Default, rarely conflicts |
-| **Win+C** | May conflict with Cortana |
-
----
-
-## Per-App Shortcuts
-
-### Custom Hotkeys
-Assign global shortcuts to specific apps:
-1. Right-click an app → **Assign shortcut**
-2. Press the key combination
-3. Press the shortcut anytime to launch that app
-
-### Use Cases
-- `Alt+Shift+C` → Chrome
-- `Alt+Shift+V` → VS Code
-- `Alt+Shift+T` → Terminal
+### Recommendations
+- Include at least one modifier (Alt, Ctrl, Shift) to avoid clashing with typing
+- Avoid combinations reserved by Windows or other apps (e.g. `Alt+Space` opens the window menu)
+- `Ctrl+Space` is a common conflict-free alternative; the default `Alt+Shift+L` rarely conflicts
