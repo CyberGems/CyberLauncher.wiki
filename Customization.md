@@ -1,135 +1,85 @@
 # Customization
 
-CyberLauncher offers extensive customization options for appearance, themes, and UI scaling.
+CyberLauncher offers background, glass, scale, language, and animation options (`Settings → APPEARANCE`, `GENERAL`, `SYSTEM`).
 
 ---
 
-## Backgrounds
+## Backgrounds (`Settings → APPEARANCE`)
 
-### Background Types
+### Background Types (`BACKGROUND TYPE`)
 | Type | Description |
 |---|---|
-| **Image** | Use a background image |
+| **Image** | Packaged preset photo or your own upload |
 | **Gradient** | Color gradient background |
 | **Solid** | Single color background |
 
-### Background Presets
-CyberLauncher includes preset backgrounds:
-- Select from built-in presets
-- Preview before applying
-- One-click apply
+`Customize the visual background theme of the launcher.`
 
-### Custom Backgrounds
-Use your own images:
-1. Go to Settings → Appearance
-2. Select **Image** background type
-3. Choose an image file
-4. Or enter a URL for online images
+### Preset Images (`PRESET BACKGROUND IMAGES`)
+`Pick a preset, upload from your PC, or paste an image URL.`
+- Packaged presets ship with the app (relative names, survive install on any PC)
+- One-click apply with live preview
+- Legacy absolute-path backgrounds auto-migrate to current presets
 
-### Background Settings
+### Custom Slot (4th Thumbnail)
+The grid's last slot is your persistent custom image:
+- **Browse** your PC or paste a **CUSTOM BACKGROUND (URL)** (`https://example.com/background.jpg`) + **Apply**
+- Live thumbnail (local files resolved from disk, `http`/`data:` URLs shown directly)
+- Permanent corner **X** clears it (`Remove custom image`); hovering the slot reveals the browse button
+
+### Peeking
+While you drag background sliders or change image / colors, blur is temporarily hidden (CyberFeeds pattern) so you can judge the raw artwork, then restored on release.
+
+---
+
+## Glass & Readability (`Settings → APPEARANCE`)
+
 | Setting | Description |
 |---|---|
-| **Blur level** | Background blur intensity |
-| **Opacity** | Background transparency |
-| **Overlay** | Dark overlay for readability |
+| **BACKDROP BLUR LEVEL** | `Adjust the background blur intensity to improve readability` (slider direction fixed v1.9.x, live preview, 0% = full clarity) |
+| **BACKGROUND OPACITY** | `Control the background transparency of the launcher window` |
+| **Glass intensity** | Frosted-glass strength of panels (translucent backgrounds + neon accent glows); also drives image dimming |
+
+> There is no separate "dark overlay" slider and no accent-color picker — the neon cyan identity is fixed.
 
 ---
 
-## Glass Effects
+## Scales (Two Different Settings)
 
-### Glassmorphism
-CyberLauncher uses glassmorphic UI elements:
-- Frosted glass panels
-- Translucent backgrounds
-- Neon accent glows
+| Setting | Location | Effect |
+|---|---|---|
+| **CARD SIZE GRID SCALE** | `Settings → GENERAL` | `Adjust grid scale to view more or fewer apps without scrolling` (card density) |
+| **INTERFACE SCALE** | `Settings → APPEARANCE` | `Adjust the global rendering scale of CyberLauncher UI` (whole-interface render scale) |
 
-### Glass Settings
-| Setting | Description |
-|---|---|
-| **Glass intensity** | Strength of glass effect |
-| **Blur amount** | Background blur radius |
-| **Opacity** | Panel transparency |
-
----
-
-## Themes
-
-### Available Themes
-CyberLauncher's cyberpunk aesthetic includes:
-- Neon accent colors
-- Dark base palette
-- Glowing highlights
-
-### Accent Colors
-Customize the neon accent color:
-- Choose from preset colors
-- Custom color picker
-- Affects buttons, highlights, glows
-
----
-
-## UI Scale
-
-### Scaling
-Adjust the interface size:
-- **0.8×** — Compact
-- **1.0×** — Default
-- **1.2×** — Large
-- **1.4×** — Extra large
-
-### When to Scale Up
-- High-DPI displays
-- Large monitors
-- Accessibility needs
-
-### When to Scale Down
-- Small displays
-- More content visible
-- Lower resolution
+> The wiki previously listed `0.8× / 1.0× / 1.2× / 1.4×` presets — those do not exist. Both scales are sliders.
 
 ---
 
 ## Language
 
 ### Bilingual UI
-CyberLauncher supports:
-- **English**
-- **Spanish**
+CyberLauncher ships a full English / Spanish interface (`locales.ts`, instant switch, persisted in config + Backup export).
 
 ### Switching Language
-1. Go to Settings → General
-2. Select **Language**
-3. Choose English or Spanish
-4. Changes apply instantly
+1. Go to `Settings → GENERAL → INTERFACE LANGUAGE`
+2. `Select the display language for CyberLauncher menus and panels`
+3. Choose English or Español — changes apply instantly
 
 ### Translation Scope
-All UI elements are translated:
-- Menus and buttons
-- Settings labels
-- Tooltips
-- Notifications
-- Error messages
+Menus, buttons, settings labels, tooltips, hints (`'>' Terminal  •  [Tab] System`), notifications, confirmations, HUDs, terminal help, and update dialogs are all translated.
 
 ---
 
-## Animations
+## Animations (`Settings → SYSTEM`)
 
-### Animation Types
-| Animation | Description |
-|---|---|
-| **Window open** | Fade/scale in |
-| **Window close** | Fade/scale out |
-| **Hover effects** | Glow on hover |
-| **Transitions** | Smooth panel changes |
-
-### Animation Settings
 | Setting | Description |
 |---|---|
-| **Enable animations** | Master animation toggle |
-| **Animation speed** | Fast/normal/slow |
+| **VISUAL EFFECTS & ANIMATIONS** | `Enable fluid interface motions and premium holographic transitions` (master toggle) |
+
+Window open/close fades, hover glows, and panel transitions (Motion) all follow this single switch. There is no per-animation speed selector.
 
 ### Performance
 On lower-end systems:
-- Disable animations for better performance
-- Reduce blur effects
-- Lower background quality
+- Disable `VISUAL EFFECTS & ANIMATIONS`
+- Lower `BACKDROP BLUR LEVEL` (blur is the costliest effect)
+- Prefer **Solid** backgrounds over large images
