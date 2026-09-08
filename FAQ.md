@@ -93,6 +93,9 @@ Open it from the top-bar clock, footer date-time, or `⋯ → Task Scheduler`: q
 
 ## Troubleshooting
 
+### Windows shows a SmartScreen warning on install
+Expected for new releases until Windows builds enough reputation for the file — see [Installation & Setup](Installation-&-Setup#windows-smartscreen): click **More info**, then **Run anyway**.
+
 ### The launcher doesn't appear
 - Check if CyberLauncher is running (system tray — Windows may hide it behind the `^` overflow; see [Activation](Activation) tray-pin help)
 - Try the global shortcut again
