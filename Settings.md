@@ -99,9 +99,9 @@ Empty state: `No UWP applications cataloged yet. Click 'Scan Windows Store' abov
 
 ---
 
-## Resetting Things (No Global Factory Reset)
+## Resetting Things
 
-> ⚠️ There is **no** `Settings → General → Reset to Defaults` button in v1.9.1 despite what this page previously claimed. Resets are per-area:
+> There is no global factory-reset button in v1.9.1 — resets are per-area:
 
 | Target | How |
 |---|---|
