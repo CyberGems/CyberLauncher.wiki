@@ -70,11 +70,7 @@ Menus, buttons, settings labels, tooltips, hints (`'>' Terminal  •  [Tab] Syst
 
 ---
 
-## Animations
-
-> ⚠️ Verified against v1.9.1 code: there is **no user-facing animations toggle**. The strings `VISUAL EFFECTS & ANIMATIONS` / `Enable fluid interface motions and premium holographic transitions` exist in `src/locales.ts` (`sys_animations`) but are never rendered by `src/App.tsx` — no switch appears under `Settings → SYSTEM` or anywhere else, and no animations state exists. Window open/close fades, hover glows, and panel transitions (Motion) are always on.
-
-### Performance
-On lower-end systems there is no animation switch to flip; the effective levers are:
+## Performance Tips
+On lower-end systems:
 - Lower `BACKDROP BLUR LEVEL` (blur is the costliest effect)
 - Prefer **Solid** backgrounds over large images
