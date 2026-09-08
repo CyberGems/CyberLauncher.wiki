@@ -33,6 +33,15 @@ This guide covers installing CyberLauncher, building from source, and keeping it
 2. Optional: `Settings → SYSTEM → LAUNCH AUTO WITH WINDOWS` (+ `START MINIMIZED` for tray-only start)
 3. Optional: `Settings → BACKUP & DATA → Restore shortcuts` to seed Windows utilities
 
+### Windows SmartScreen
+
+Windows may show a SmartScreen warning the first time you run the CyberLauncher installer — this is expected until Windows builds enough reputation for the file.
+
+To continue:
+
+1. Click **More info**.
+2. Click **Run anyway**.
+
 ---
 
 ## Building from Source
