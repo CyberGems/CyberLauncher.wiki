@@ -7,7 +7,7 @@ General questions about CyberLauncher features, configuration, and troubleshooti
 ## General
 
 ### What is CyberLauncher?
-CyberLauncher is a full-screen, cyberpunk-themed application launcher for Windows (Electron + React + TypeScript). It works as a fast, keyboard-driven alternative to the traditional Start Menu — it runs alongside Windows without modifying system files — featuring fuzzy search and system-wide file indexing.
+CyberLauncher is a full-screen application launcher for Windows (Electron + React + TypeScript). It works as a fast, keyboard-driven alternative to the traditional Start Menu — it runs alongside Windows without modifying system files — featuring fuzzy search and system-wide file indexing.
 
 ### Is CyberLauncher free?
 Yes. CyberLauncher is completely free and open source under the GPLv3 license. There are no paid features, ads, or tracking. You can help keep it free [here](https://github.com/CyberGems/CyberLauncher#%EF%B8%8F-donate).
