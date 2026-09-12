@@ -26,10 +26,10 @@ Yes, except for auto-update checks and remote background-image URLs. Search, lau
 Fuzzy search matches results even with imperfect typing. For example, "chr" matches "Chrome", "Chroma", etc. Results are ranked by relevance and usage frequency (Most Used / Most Recent).
 
 ### Can I launch UWP (Windows Store) apps?
-Yes. CyberLauncher scans for UWP / MSIX apps, extracts clean icons from manifests, and launches them via AUMID. Go to `Settings → WS SCANNER → SCAN WINDOWS STORE`, then **IMPORT**. See [Launch & Search](Launch-&-Search).
+Yes. CyberLauncher scans for UWP / MSIX apps, extracts clean icons from manifests, and launches them via AUMID. Go to `Settings → WS SCANNER → SCAN WINDOWS STORE`, then **IMPORT**. See [Launch & Search](Launch-and-Search).
 
 ### What is Cyber Terminal (Console Mode)?
-Type `>` in the search box to execute shell commands directly (persistent directory, PowerShell/CMD engines, history with `↑/↓`). Built-ins: `help, clear, cd, explorer, wt, sys, apps, dir`. For example, `> notepad` opens Notepad. See [Launch & Search](Launch-&-Search).
+Type `>` in the search box to execute shell commands directly (persistent directory, PowerShell/CMD engines, history with `↑/↓`). Built-ins: `help, clear, cd, explorer, wt, sys, apps, dir`. For example, `> notepad` opens Notepad. See [Launch & Search](Launch-and-Search).
 
 ### Can I run apps as administrator?
 Yes, for executables only (`.exe`, `.bat`, `.cmd`, `.ps1`, `.msi`, `.lnk`). Right-click a result → Run as administrator, or set the per-app admin switch in the Add / Edit drawer. A UAC prompt confirms elevation.
@@ -84,17 +84,17 @@ Yes. `Settings → GENERAL → INTERFACE LANGUAGE` — applies instantly across 
 ## System Monitoring
 
 ### What system stats are shown?
-The **top bar** shows live RAM and CPU (click either for the `SYSTEM RESOURCES` HUD: memory used/total, cores, uptime, launch count). The `STORAGE` HUD shows free/total space per drive. The footer mirrors uptime, last-24h launches, and date-time. See [System & Monitoring](System-&-Monitoring).
+The **top bar** shows live RAM and CPU (click either for the `SYSTEM RESOURCES` HUD: memory used/total, cores, uptime, launch count). The `STORAGE` HUD shows free/total space per drive. The footer mirrors uptime, last-24h launches, and date-time. See [System & Monitoring](System-and-Monitoring).
 
 ### What is the Scheduler?
-Open it from the top-bar clock, footer date-time, or `⋯ → Task Scheduler`: queue a shortcut or console command with a minutes+seconds countdown (`SCHEDULE EXECUTION`), track live countdowns, cancel anytime. See [System & Monitoring](System-&-Monitoring).
+Open it from the top-bar clock, footer date-time, or `⋯ → Task Scheduler`: queue a shortcut or console command with a minutes+seconds countdown (`SCHEDULE EXECUTION`), track live countdowns, cancel anytime. See [System & Monitoring](System-and-Monitoring).
 
 ---
 
 ## Troubleshooting
 
 ### Windows shows a SmartScreen warning on install
-Expected for new releases until Windows builds enough reputation for the file — see [Installation & Setup](Installation-&-Setup#windows-smartscreen): click **More info**, then **Run anyway**.
+Expected for new releases until Windows builds enough reputation for the file — see [Installation & Setup](Installation-and-Setup#windows-smartscreen): click **More info**, then **Run anyway**.
 
 ### The launcher doesn't appear
 - Check if CyberLauncher is running (system tray — Windows may hide it behind the `^` overflow; see [Activation](Activation) tray-pin help)

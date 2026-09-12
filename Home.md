@@ -43,23 +43,23 @@ See [Changelog](https://github.com/CyberGems/CyberLauncher/releases) for full hi
 3. Press `Alt+Shift+L` (default) to open the launcher
 4. Start typing to search and launch applications
 
-> New install? See [Installation & Setup](Installation-&-Setup) for auto-start, data location (`%APPDATA%/CyberLauncher/cyber-launcher-config.json`), and build-from-source steps.
+> New install? See [Installation & Setup](Installation-and-Setup) for auto-start, data location (`%APPDATA%/CyberLauncher/cyber-launcher-config.json`), and build-from-source steps.
 
 ---
 
 ## Document Index
 
 ### Core Features
-- [Launch & Search](Launch-&-Search) — Fuzzy search, file indexing, UWP, Cyber Terminal
+- [Launch & Search](Launch-and-Search) — Fuzzy search, file indexing, UWP, Cyber Terminal
 - [Organization](Organization) — Categories, favorites, taskbar, history
 - [Activation](Activation) — Shortcuts, hot corners, multi-monitor
-- [System & Monitoring](System-&-Monitoring) — RAM, CPU, storage, scheduler, history
+- [System & Monitoring](System-and-Monitoring) — RAM, CPU, storage, scheduler, history
 
 ### Configuration
 - [Customization](Customization) — Backgrounds, blur, opacity, UI scale
 - [Settings](Settings) — All configurable options
 - [Keyboard Shortcuts](Keyboard-Shortcuts) — Complete shortcut reference
-- [Installation & Setup](Installation-&-Setup) — Install, build, auto-start
+- [Installation & Setup](Installation-and-Setup) — Install, build, auto-start
 
 ### Reference
 - [FAQ](FAQ) — Frequently asked questions

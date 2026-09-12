@@ -2,14 +2,14 @@
 
 ### [Home](Home)
 
-- [Launch & Search](Launch-&-Search)
+- [Launch & Search](Launch-and-Search)
 - [Organization](Organization)
 - [Activation](Activation)
-- [System & Monitoring](System-&-Monitoring)
+- [System & Monitoring](System-and-Monitoring)
 - [Customization](Customization)
 - [Settings](Settings)
 - [Keyboard Shortcuts](Keyboard-Shortcuts)
-- [Installation & Setup](Installation-&-Setup)
+- [Installation & Setup](Installation-and-Setup)
 - [FAQ](FAQ)
 
 ---

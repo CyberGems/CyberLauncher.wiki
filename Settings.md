@@ -67,7 +67,7 @@ See [Customization](Customization) for details.
 | **IMPORT** | Import listed apps into the library |
 | **Log** | `Starting Windows Store application scan...` → `Scan successfully completed` |
 
-Empty state: `No UWP applications cataloged yet. Click 'Scan Windows Store' above to begin.` See [Launch & Search](Launch-&-Search).
+Empty state: `No UWP applications cataloged yet. Click 'Scan Windows Store' above to begin.` See [Launch & Search](Launch-and-Search).
 
 ---
 

@@ -59,7 +59,7 @@ In-search hint: `↑↓ navigate  ·  ←→ menu  ·  Ctrl+←/→ filter  ·  
 | **↑ / ↓** | Cycle command history (persisted, up to 100, no consecutive duplicates) |
 | **Esc** or **Backspace** (empty) | Exit terminal mode |
 
-Built-ins: `help, clear, cd, explorer, wt, sys, apps, dir` — see [Launch & Search](Launch-&-Search).
+Built-ins: `help, clear, cd, explorer, wt, sys, apps, dir` — see [Launch & Search](Launch-and-Search).
 
 ---
 
