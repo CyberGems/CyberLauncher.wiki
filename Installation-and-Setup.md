@@ -21,12 +21,12 @@ This guide covers installing CyberLauncher, building from source, and keeping it
 1. Download `CyberLauncher-Setup-1.9.1.exe` from [Releases](https://github.com/CyberGems/CyberLauncher/releases/latest) (Windows 64-bit)
 2. Run the `.exe` (NSIS wizard, **Spanish-language installer**)
 3. Choose install directory when prompted (`allowToChangeInstallationDirectory`, elevation allowed)
-4. Finish — the app launches automatically (`runAfterFinish`)
+4. Finish; the app launches automatically (`runAfterFinish`)
 
 ### What the Installer Does
 - Installs the application + Start Menu shortcuts (NSIS standard)
 - Always creates a Desktop shortcut (`createDesktopShortcut: always`)
-- Runs the app after setup — it does **not** offer start-with-Windows during install (enable it later in-app)
+- Runs the app after setup, it does **not** offer start-with-Windows during install (enable it later in-app)
 
 ### First Run
 1. Press `Alt+Shift+L` to summon the launcher
@@ -35,7 +35,7 @@ This guide covers installing CyberLauncher, building from source, and keeping it
 
 ### Windows SmartScreen
 
-Windows may show a SmartScreen warning the first time you run the CyberLauncher installer — this is expected until Windows builds enough reputation for the file.
+Windows may show a SmartScreen warning the first time you run the CyberLauncher installer; this is expected until Windows builds enough reputation for the file.
 
 To continue:
 
@@ -94,7 +94,7 @@ npm run icons     # regenerate public/ icons (needs gitignored artifacts/ master
 
 ## Auto-Update (Manual Install Flow)
 
-Updates notify — they never force-install (`Notify when new versions are available without installing automatically`):
+Updates notify; they never force-install (`Notify when new versions are available without installing automatically`):
 
 1. Automatic background check (also triggerable from tray) → `An update is available ({version})`
 2. `About → Download update` → `Update {version} is ready to install`

@@ -1,6 +1,6 @@
 # Welcome to the CyberLauncher Wiki!
 
-**CyberLauncher** (current version: `v1.9.1`) is a full-screen desktop application launcher for Windows, built with Electron + React + TypeScript. It works as a fast, keyboard-driven alternative to the traditional Start Menu — it runs alongside Windows without modifying system files — featuring fuzzy search, system-wide file indexing, and a distinctive glassmorphic aesthetic with neon accents.
+**CyberLauncher** (current version: `v1.9.1`) is a full-screen desktop application launcher for Windows, built with Electron + React + TypeScript. It works as a fast, keyboard-driven alternative to the traditional Start Menu; it runs alongside Windows without modifying system files, featuring fuzzy search, system-wide file indexing, and a distinctive glassmorphic aesthetic with neon accents.
 
 Free and open source (GPLv3). No ads, no tracking.
 

@@ -17,7 +17,7 @@ Press `Alt+Shift+L` to toggle the launcher from any application.
 
 ### Recommendations
 - Include at least one modifier (Alt, Ctrl, Shift) to avoid clashing with typing
-- Some combinations are reserved by Windows or other apps — pick another if registration fails
+- Some combinations are reserved by Windows or other apps; pick another if registration fails
 
 ### Per-App Global Shortcuts
 Any shortcut can have its own system-wide hotkey:
@@ -74,7 +74,7 @@ Two independent toggles (`Settings → GENERAL` / `Settings → SYSTEM`):
 ### Keep Visible
 To keep the launcher visible:
 - Pin it (pin button → `Pin window (Keep on top)`; unpin → `Do not keep on top`)
-- Or disable both hide toggles — useful for reference or monitoring
+- Or disable both hide toggles; useful for reference or monitoring
 - Modal dialogs (Add / Edit, Settings, tray-pin tip) temporarily block hide-on-blur
 
 ---
@@ -97,7 +97,7 @@ Right-click the tray icon (native multi-size ICO, sharp on HiDPI):
 
 ### Keeping the Tray Icon Visible
 Windows hides new tray icons behind the overflow (`^`). CyberLauncher helps:
-- First-run tip: `Keep CyberLauncher visible in the tray — Windows hides new tray icons behind the overflow (^). Drag CyberLauncher onto the taskbar, or pin it in Windows Settings` (`Got it` / `Don't show again` / `Open Windows Settings`)
+- First-run tip: `Keep CyberLauncher visible in the tray, Windows hides new tray icons behind the overflow (^) — Drag CyberLauncher onto the taskbar, or pin it in Windows Settings` (`Got it` / `Don't show again` / `Open Windows Settings`)
 - `Settings → SYSTEM → Pin icon in Windows system tray` card (`Recommends and opens Windows settings to keep the tray icon always visible next to the system clock`) with `Open Settings` button
 - The button runs the bundled `open-taskbar-settings.exe` native helper (C# UI Automation, falls back to `ms-settings:taskbar`) to open the nested Windows taskbar-icon settings directly
 

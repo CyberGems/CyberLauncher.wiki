@@ -40,7 +40,7 @@ While you drag background sliders or change image / colors, blur is temporarily 
 | **BACKGROUND OPACITY** | `Control the background transparency of the launcher window` |
 | **Glass intensity** | Frosted-glass strength of panels (translucent backgrounds + neon accent glows); also drives image dimming |
 
-> There is no separate "dark overlay" slider and no accent-color picker — the neon cyan identity is fixed.
+> There is no separate "dark overlay" slider and no accent-color picker, the neon cyan identity is fixed.
 
 ---
 
@@ -51,7 +51,7 @@ While you drag background sliders or change image / colors, blur is temporarily 
 | **CARD SIZE GRID SCALE** | `Settings → GENERAL` | `Adjust grid scale to view more or fewer apps without scrolling` (card density) |
 | **INTERFACE SCALE** | `Settings → APPEARANCE` | `Adjust the global rendering scale of CyberLauncher UI` (whole-interface render scale) |
 
-> The wiki previously listed `0.8× / 1.0× / 1.2× / 1.4×` presets — those do not exist. Both scales are sliders.
+> The wiki previously listed `0.8× / 1.0× / 1.2× / 1.4×` presets, those do not exist. Both scales are sliders.
 
 ---
 
@@ -63,7 +63,7 @@ CyberLauncher ships a full English / Spanish interface (`locales.ts`, instant sw
 ### Switching Language
 1. Go to `Settings → GENERAL → INTERFACE LANGUAGE`
 2. `Select the display language for CyberLauncher menus and panels`
-3. Choose English or Español — changes apply instantly
+3. Choose English or Español; changes apply instantly
 
 ### Translation Scope
 Menus, buttons, settings labels, tooltips, hints (`'>' Terminal  •  [Tab] System`), notifications, confirmations, HUDs, terminal help, and update dialogs are all translated.

@@ -7,13 +7,13 @@ General questions about CyberLauncher features, configuration, and troubleshooti
 ## General
 
 ### What is CyberLauncher?
-CyberLauncher is a full-screen application launcher for Windows (Electron + React + TypeScript). It works as a fast, keyboard-driven alternative to the traditional Start Menu — it runs alongside Windows without modifying system files — featuring fuzzy search and system-wide file indexing.
+CyberLauncher is a full-screen application launcher for Windows (Electron + React + TypeScript). It works as a fast, keyboard-driven alternative to the traditional Start Menu; it runs alongside Windows without modifying system files, featuring fuzzy search and system-wide file indexing.
 
 ### Is CyberLauncher free?
 Yes. CyberLauncher is completely free and open source under the GPLv3 license. There are no paid features, ads, or tracking. You can help keep it free [here](https://github.com/CyberGems/CyberLauncher#%EF%B8%8F-donate).
 
 ### Does CyberLauncher replace the Windows Start Menu?
-No. CyberLauncher runs alongside the Start Menu. You can use both — press `Alt+Shift+L` for CyberLauncher and `Win` for Start Menu.
+No. CyberLauncher runs alongside the Start Menu. You can use both: press `Alt+Shift+L` for CyberLauncher and `Win` for Start Menu.
 
 ### Does CyberLauncher work offline?
 Yes, except for auto-update checks and remote background-image URLs. Search, launch, scheduler, and monitoring are fully local.
@@ -35,7 +35,7 @@ Type `>` in the search box to execute shell commands directly (persistent direct
 Yes, for executables only (`.exe`, `.bat`, `.cmd`, `.ps1`, `.msi`, `.lnk`). Right-click a result → Run as administrator, or set the per-app admin switch in the Add / Edit drawer. A UAC prompt confirms elevation.
 
 ### How do I add custom files or folders?
-Drag and drop `.exe` or `.lnk` files from Explorer onto the launcher (`DROP TO ADD APP`). Folders cannot be added by drag & drop — authorize them under `Settings → SEARCH ENGINE → AUTHORIZED DIRECTORIES TO INDEX`. See [Organization](Organization).
+Drag and drop `.exe` or `.lnk` files from Explorer onto the launcher (`DROP TO ADD APP`). Folders cannot be added by drag & drop; authorize them under `Settings → SEARCH ENGINE → AUTHORIZED DIRECTORIES TO INDEX`. See [Organization](Organization).
 
 ---
 
@@ -77,7 +77,7 @@ Yes. `Settings → APPEARANCE → BACKGROUND TYPE → Image`, then pick a preset
 Two sliders: `Settings → GENERAL → CARD SIZE GRID SCALE` (card density) and `Settings → APPEARANCE → INTERFACE SCALE` (global zoom). There are no fixed `0.8×–1.4×` presets.
 
 ### Can I switch between English and Spanish?
-Yes. `Settings → GENERAL → INTERFACE LANGUAGE` — applies instantly across menus, HUDs, terminal help, and dialogs.
+Yes. `Settings → GENERAL → INTERFACE LANGUAGE`; applies instantly across menus, HUDs, terminal help, and dialogs.
 
 ---
 
@@ -94,7 +94,7 @@ Open it from the top-bar clock, footer date-time, or `⋯ → Task Scheduler`: q
 ## Troubleshooting
 
 ### Windows shows a SmartScreen warning on install
-Expected for new releases until Windows builds enough reputation for the file — see [Installation & Setup](Installation-and-Setup#windows-smartscreen): click **More info**, then **Run anyway**.
+Expected for new releases until Windows builds enough reputation for the file; see [Installation & Setup](Installation-and-Setup#windows-smartscreen): click **More info**, then **Run anyway**.
 
 ### The launcher doesn't appear
 - Check if CyberLauncher is running (system tray — Windows may hide it behind the `^` overflow; see [Activation](Activation) tray-pin help)
@@ -102,7 +102,7 @@ Expected for new releases until Windows builds enough reputation for the file �
 - Check if the shortcut conflicts with another app (`Settings → GENERAL`)
 
 ### The global shortcut doesn't work
-- Some apps capture keys first — try a different combination
+- Some apps capture keys first; try a different combination
 - Shortcuts registered by a non-elevated app don't fire while an elevated (admin) window is focused; running CyberLauncher as administrator helps in that case
 - Re-register via `Settings → GENERAL → TOGGLE ACTIVATION SHORTCUT`
 
@@ -139,7 +139,7 @@ Open an issue on [GitHub Issues](https://github.com/CyberGems/CyberLauncher/issu
 4. Submit a pull request with a clear description
 
 ### How can I help with translations?
-UI strings live in `src/locales.ts` (English + Spanish objects — new languages follow the same `TranslationKey` pattern). Submit a PR with your translation.
+UI strings live in `src/locales.ts` (English + Spanish objects, new languages follow the same `TranslationKey` pattern). Submit a PR with your translation.
 
 ### How can I donate?
 See the [Donate section](https://github.com/CyberGems/CyberLauncher#%EF%B8%8F-donate) on the main README.

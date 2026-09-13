@@ -101,7 +101,7 @@ Empty state: `No UWP applications cataloged yet. Click 'Scan Windows Store' abov
 
 ## Resetting Things
 
-> There is no global factory-reset button in v1.9.1 — resets are per-area:
+> There is no global factory-reset button in v1.9.1; resets are per-area:
 
 | Target | How |
 |---|---|

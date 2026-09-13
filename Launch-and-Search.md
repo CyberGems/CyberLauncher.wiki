@@ -53,7 +53,7 @@ As you type in the search box:
 
 ### Run as Administrator
 Launch apps with elevated privileges (executables only):
-- Context-menu action **Run as administrator** — shown only for executable types (`.exe`, `.bat`, `.cmd`, `.ps1`, `.msi`, `.lnk`), never for folders
+- Context-menu action **Run as administrator**, shown only for executable types (`.exe`, `.bat`, `.cmd`, `.ps1`, `.msi`, `.lnk`), never for folders
 - Or configure per-app admin mode with the amber switch in the Add / Edit drawer
 - UAC prompt appears for confirmation
 
@@ -129,14 +129,14 @@ Type `>` in the search box to enter Terminal mode (`Type a command... (dir, sys,
 ### Built-in Commands
 Type `help` inside the terminal for the interactive list:
 ```
-help      — Show interactive command help
-clear     — Clear screen logs
-cd        — Change folder (e.g. cd .., cd C:\ruta, D:)
-explorer  — Open Windows Explorer in current folder
-wt        — Open external Windows Terminal / PowerShell in active path
-sys       — Show system metrics (CPU, RAM, Uptime)
-apps      — Show configured shortcut count and summary
-dir       — List directory contents
+help     — Show interactive command help
+clear    — Clear screen logs
+cd       — Change folder (e.g. cd .., cd C:\ruta, D:)
+explorer — Open Windows Explorer in current folder
+wt       — Open external Windows Terminal / PowerShell in active path
+sys      — Show system metrics (CPU, RAM, Uptime)
+apps     — Show configured shortcut count and summary
+dir      — List directory contents
 ```
 
 ### Examples

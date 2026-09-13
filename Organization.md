@@ -82,8 +82,8 @@ Pin apps for quick access:
 
 ### Adding Apps via Drag & Drop
 Drag files from Explorer onto the launcher overlay (`DROP TO ADD APP`):
-- `.exe` files — info + icon extracted automatically
-- `.lnk` files — shortcut target resolved and imported
+- `.exe` files: info + icon extracted automatically
+- `.lnk` files: shortcut target resolved and imported
 
 > Folders cannot be added by drag & drop. To include folders in search, authorize them under `Settings → SEARCH ENGINE → AUTHORIZED DIRECTORIES TO INDEX`.
 
@@ -133,7 +133,7 @@ Backup your setup:
 Restore from backup:
 1. Go to `Settings → BACKUP & DATA`
 2. Under `Import Configuration` (`Restore a previous settings backup (.json)`) press **Import**
-3. Select the export file — all organization is restored
+3. Select the export file; all organization is restored
 
 ### Export Format
 - Single JSON file (`%APPDATA%/CyberLauncher/cyber-launcher-config.json` by default)

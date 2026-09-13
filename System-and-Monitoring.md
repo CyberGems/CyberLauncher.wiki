@@ -1,6 +1,6 @@
 # System & Monitoring
 
-CyberLauncher includes real-time system monitoring, storage information, an execution scheduler, and execution history — all as HUD overlays.
+CyberLauncher includes real-time system monitoring, storage information, an execution scheduler, and execution history, all as HUD overlays.
 
 All three HUDs are also reachable from `More options (⋯)`: `System Diagnostics (HUD)`, `Storage Diagnostics`, `Task Scheduler`.
 
@@ -42,7 +42,7 @@ Lists detected system drives:
 
 ## Execution Scheduler (`SCHEDULER`)
 
-Opened from the top-bar clock, footer date-time (`System time & date — Click for Task Scheduler`), or `⋯ → Task Scheduler`.
+Opened from the top-bar clock — footer date-time (`System time & date — Click for Task Scheduler`), or `⋯ → Task Scheduler`.
 
 ### Scheduling a Task (`NEW SCHEDULED TASK`)
 `Run a shortcut or command after a countdown.`
@@ -82,7 +82,7 @@ Each record shows icon, name, **PATH**, relative **TIME** (`Just now`, `{m}m ago
 | **Remove** | `Remove execution record from history` per item |
 | **CLEAR MEMORY** | Wipe the whole history |
 
-> There are no max-items / retention-period settings and no in-history text filter. The curated views live in the main panel: **MOST USED** (by total count, `Reset most used`) and **MOST RECENT** (by last launch, `Remove from recents` / `Reset most recent`) — see [Organization](Organization).
+> There are no max-items / retention-period settings and no in-history text filter. The curated views live in the main panel: **MOST USED** (by total count, `Reset most used`) and **MOST RECENT** (by last launch, `Remove from recents` / `Reset most recent`); see [Organization](Organization).
 
 ---
 
