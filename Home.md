@@ -4,7 +4,7 @@
 
 <h1 align="center">Welcome to the CyberLauncher Wiki!</h1>
 
-**CyberLauncher** (current version: `v1.9.1`) is a full-screen desktop application launcher for Windows, built with Electron + React + TypeScript. It works as a fast, keyboard-driven alternative to the traditional Start Menu; it runs alongside Windows without modifying system files, featuring fuzzy search, system-wide file indexing, and a distinctive glassmorphic aesthetic with neon accents.
+**CyberLauncher** (current version: `v1.9.1`) is a Windows application launcher with hot corners, scheduler, system monitor, glassmorphic UI, and integrated terminal, built with Electron + React + TypeScript. It runs alongside Windows without modifying system files, featuring instant fuzzy search, system-wide file indexing, and UWP app support.
 
 Free and open source (GPLv3). No ads, no tracking.
 
@@ -54,10 +54,10 @@ See [Changelog](https://github.com/CyberGems/CyberLauncher/releases) for full hi
 ## Document Index
 
 ### Core Features
-- [Launch & Search](Launch-and-Search) — Fuzzy search, file indexing, UWP, Cyber Terminal
-- [Organization](Organization) — Categories, favorites, taskbar, history
-- [Activation](Activation) — Shortcuts, hot corners, multi-monitor
-- [System & Monitoring](System-and-Monitoring) — RAM, CPU, storage, scheduler, history
+- [Launch & Search](Launch-and-Search): Fuzzy search, file indexing, UWP, Cyber Terminal
+- [Organization](Organization): Categories, favorites, taskbar, history
+- [Activation](Activation): Shortcuts, hot corners, multi-monitor
+- [System & Monitoring](System-and-Monitoring): RAM, CPU, storage, scheduler, history
 
 ### Configuration
 - [Customization](Customization) — Backgrounds, blur, opacity, UI scale
