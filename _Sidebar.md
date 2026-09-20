@@ -2,6 +2,9 @@
 
 ### [Home](Home)
 
+**Start Here**
+- [How Do You Use CyberLauncher?](How-Do-You-Use)
+
 - [Launch & Search](Launch-and-Search)
 - [Organization](Organization)
 - [Activation](Activation)

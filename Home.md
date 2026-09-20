@@ -10,6 +10,8 @@ Free and open source (GPLv3). No ads, no tracking.
 
 Here you can learn about the functions and detailed usage of CyberLauncher.
 
+> New here? Start with [How do you use CyberLauncher?](How-Do-You-Use) for simple everyday examples.
+
 ---
 
 ## Key Features at a Glance
@@ -52,6 +54,9 @@ See [Changelog](https://github.com/CyberGems/CyberLauncher/releases) for full hi
 ---
 
 ## Document Index
+
+### Start Here
+- [How Do You Use CyberLauncher?](How-Do-You-Use) — Simple everyday examples for new users
 
 ### Core Features
 - [Launch & Search](Launch-and-Search): Fuzzy search, file indexing, UWP, Cyber Terminal
