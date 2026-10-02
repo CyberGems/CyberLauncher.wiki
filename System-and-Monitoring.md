@@ -86,6 +86,37 @@ Each record shows icon, name, **PATH**, relative **TIME** (`Just now`, `{m}m ago
 
 ---
 
+## System Power Hub
+
+Located in the footer, the Power Hub provides direct access to core system power commands with a safety confirmation modal:
+- **Shutdown**: Powered off cleanly via system commands
+- **Restart**: Safely reboot your computer
+- **Sleep**: Put system into low-power standby
+- **Lock**: Instantly lock Windows workstation
+
+Each power action prompts a **10-second cancelable countdown** with immediate execution or cancel options to prevent accidental clicks.
+
+---
+
+## Automated Backups (`BACKUP & DATA`)
+
+CyberLauncher includes a scheduled automatic backup engine alongside manual JSON export/import:
+- **Automatic snapshots**: Periodically saves your shortcuts, categories, and settings
+- **Retention policy**: Automatically rotates and retains past snapshots without cluttering storage
+- **Location**: Backups are stored safely within `%APPDATA%/CyberLauncher/backups`
+- **Restore**: Easy point-and-click restoration from any previous automatic backup snapshot
+
+---
+
+## Standalone Desktop Alerts
+
+Scheduled tasks and imminent countdowns feature dedicated desktop overlay alerts:
+- Renders in an independent, lightweight desktop window
+- Alerts remain visible and alert you even when the main launcher panel is hidden or minimized to tray
+- Visual countdown with progress tracking and direct cancel option
+
+---
+
 ## Clock, Uptime & Launch Counter
 
 | Location | Control |

@@ -1,6 +1,6 @@
 # Keyboard Shortcuts
 
-Complete reference for CyberLauncher shortcuts, verified against v1.9.1 (`src/App.tsx` key handlers + `search_nav_hint`).
+Complete reference for CyberLauncher shortcuts, verified against v1.10.0 (`src/App.tsx` key handlers + `search_nav_hint`).
 
 General rule: `Ctrl` below also works as `Cmd` where applicable; numpad digits work for number shortcuts.
 
@@ -14,6 +14,21 @@ General rule: `Ctrl` below also works as `Cmd` where applicable; numpad digits w
 | **Per-app hotkey** | Launch that specific app from anywhere | Yes, per shortcut (Add / Edit drawer → hotkey field, registered via `globalShortcut`) |
 
 Examples: `Alt+Shift+C` → Chrome, `Alt+Shift+V` → VS Code, `Alt+Shift+T` → Terminal.
+
+---
+
+## Command Palette & Navigation
+
+| Shortcut | Action |
+|---|---|
+| **Ctrl+K** | Open Command Palette (search actions, toggle views, open settings) |
+| **Ctrl+Shift+B** | Toggle left sidebar (collapse / expand category icon rail) |
+| **Ctrl+B** | Toggle right sidebar (collapse / expand most-used panel) |
+| **Ctrl+,** | Open Settings modal |
+| **Ctrl+.** | Open More options menu |
+| **Ctrl+P** | Toggle Always on Top (pin / unpin) |
+| **Ctrl+M** | Minimize / Hide to tray |
+| **F1** | Open About dialog |
 
 ---
 
@@ -47,6 +62,17 @@ In-search hint: `↑↓ navigate  ·  ←→ menu  ·  Ctrl+←/→ filter  ·  
 | **Ctrl+2** or **Ctrl+L** | List view |
 
 (The `+` shown next to Add-category also hints `Ctrl+Shift+N`.)
+
+---
+
+## HUD & Monitoring Toggles
+
+| Shortcut | Action |
+|---|---|
+| **Ctrl+H** | Toggle System HUD (CPU, RAM, Disk) |
+| **Ctrl+D** | Toggle Storage HUD |
+| **Ctrl+T** | Toggle Clock HUD |
+| **Ctrl+U** | Open Update notice / About |
 
 ---
 

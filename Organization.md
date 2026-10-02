@@ -89,8 +89,8 @@ Drag files from Explorer onto the launcher overlay (`DROP TO ADD APP`):
 
 ### Reordering
 Drag to reorder:
-- Launcher taskbar items
-- Favorites order
+- **Fluid live reordering**: Animated real-time rearrangement for launcher taskbar items and favorites
+- Cursor grab feedback (`grabbing` state) and outside-click dead-spot protection
 
 ---
 
@@ -98,6 +98,7 @@ Drag to reorder:
 
 ### Left Sidebar
 - Category list with speed-dial hotkeys (`Alt+1…9`, `Alt+0`)
+- **Collapsible Rail Mode**: Collapse into a compact 52px icon rail with `Ctrl+Shift+B` or on hover, with smooth fade mask transitions
 - Collapsible statistics block (`Show / Hide statistics`): total registered apps, total categories, total launches
 
 ### Main Panel
