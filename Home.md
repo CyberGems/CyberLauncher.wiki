@@ -4,7 +4,7 @@
 
 <h1 align="center">Welcome to the CyberLauncher Wiki!</h1>
 
-**CyberLauncher** (current version: `v1.9.1`) is a Windows application launcher with hot corners, scheduler, system monitor, glassmorphic UI, and integrated terminal, built with Electron + React + TypeScript. It runs alongside Windows without modifying system files, featuring instant fuzzy search, system-wide file indexing, and UWP app support.
+**CyberLauncher** (current version: `v1.11.0`) is a Windows application launcher with hot corners, scheduler, system monitor, glassmorphic UI, and integrated terminal, built with Electron + React + TypeScript. It runs alongside Windows without modifying system files, featuring instant fuzzy search, system-wide file indexing, and UWP app support.
 
 Free and open source (GPLv3). No ads, no tracking.
 
@@ -18,25 +18,25 @@ Here you can learn about the functions and detailed usage of CyberLauncher.
 
 | Feature | Description |
 |---|---|
-| **Launch & Search** | Fuzzy search, system-wide file indexing, UWP / MSIX support (AUMID), Cyber Terminal (`>`) |
-| **Organization** | Color-coded categories, favorites, taskbar pins, Most Used / Most Recent history, drag-to-reorder |
+| **Launch & Search** | Fuzzy search, system-wide file indexing, UWP / MSIX support (AUMID), Cyber Terminal (`>`), Command Palette (`Ctrl+K`) |
+| **Organization** | Color-coded categories, collapsible sidebar rail (`Ctrl+B`), favorites, taskbar pins, Most Used / Most Recent history, drag-to-reorder |
 | **Activation** | Customizable global shortcut (`Alt+Shift+L` by default), hot corners, multi-monitor (`Follow cursor`), auto-hide on blur |
-| **System & Monitoring** | Real-time RAM / CPU / disk HUD, storage-drives HUD, execution history |
-| **Scheduler** | Schedule app launches or console commands with a countdown timer (via clock HUD) |
+| **System & Monitoring** | Real-time RAM / CPU / disk HUD, storage-drives HUD, system power hub with safety countdown, execution history |
+| **Scheduler** | Schedule app launches or console commands with chronometer and standalone desktop alerts |
 | **Customization** | Background images, gradients, solid colors, backdrop blur, opacity, UI scale, bilingual EN / ES |
 
 ---
 
-## What's New in v1.9.0 / v1.9.1
+## What's New in v1.11.0
 
-- **Tray parity:** `Most recent` submenu in the tray mirrors the main-panel list.
-- **Update notice:** release-notes peek with direct GitHub release link; manual download / install flow.
-- **Cyber Terminal:** persistent working directory, dual shell engine, command history (`dir`, `sys`, `help`).
-- **WS Scanner:** UWP / MSIX import with clean icons (no shortcut badges) and full-height results log.
-- **Icon maintenance:** per-app and mass refresh with on-disk orphan cleanup + silent auto-check on startup.
-- **Backup & Data:** new settings tab to export / import the full JSON config (apps, categories, shortcuts, indexer, scheduler tasks).
-- **Footer & panels:** right-panel collapse, collapsible sidebar stats, footer context menus (hide uptime / launches / date-time), 24h launch tracker.
-- **Tray & HiDPI:** native multi-size ICO tray rendering, brand icon + Help submenu, direct Windows taskbar-icon settings helper.
+- **Redesigned Thematic Installer:** Custom 2.5D orbital banner artwork, header branding, and onboarding welcome screen for new installs.
+- **Skip Update Option:** Suppress update alerts for a specific version directly from toasts or the About modal.
+- **Bilingual Release Notes Peek:** In-app release highlights preview in English or Spanish matching the active interface language.
+- **Silent Background Auto-Updates:** Seamless background update installations on restart without interrupting desktop workflow.
+- **Collapsible Sidebar Rail:** Ultra-compact 52px category rail with `Ctrl+B` toggle and smooth expansion on hover.
+- **Command Palette (`Ctrl+K`):** Fast keyboard-driven launcher actions and settings navigation.
+- **Power Hub & Safeguard:** 10-second cancelable confirmation countdown for shutdown, reboot, sleep, and lock.
+- **Desktop Scheduler Alerts:** Imminent countdowns and launch toasts delivered in dedicated standalone desktop notifications.
 
 See [Changelog](https://github.com/CyberGems/CyberLauncher/releases) for full history.
 
@@ -44,7 +44,7 @@ See [Changelog](https://github.com/CyberGems/CyberLauncher/releases) for full hi
 
 ## Getting Started
 
-1. Download `CyberLauncher-Setup-1.9.1.exe` (Windows 64-bit) from [Releases](https://github.com/CyberGems/CyberLauncher/releases/latest)
+1. Download `CyberLauncher-Setup-1.11.0.exe` (Windows 64-bit) from [Releases](https://github.com/CyberGems/CyberLauncher/releases/latest)
 2. Run the installer (NSIS, creates a desktop shortcut)
 3. Press `Alt+Shift+L` (default) to open the launcher
 4. Start typing to search and launch applications

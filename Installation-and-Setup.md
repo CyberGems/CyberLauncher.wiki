@@ -1,6 +1,6 @@
 # Installation & Setup
 
-This guide covers installing CyberLauncher, building from source, and keeping it up to date (current version `v1.9.1`).
+This guide covers installing CyberLauncher, building from source, and keeping it up to date (current version `v1.11.0`).
 
 ---
 
@@ -18,8 +18,8 @@ This guide covers installing CyberLauncher, building from source, and keeping it
 ## Installation Methods
 
 ### Installer (Recommended)
-1. Download `CyberLauncher-Setup-1.9.1.exe` from [Releases](https://github.com/CyberGems/CyberLauncher/releases/latest) (Windows 64-bit)
-2. Run the `.exe` (NSIS wizard, **Spanish-language installer**)
+1. Download `CyberLauncher-Setup-1.11.0.exe` from [Releases](https://github.com/CyberGems/CyberLauncher/releases/latest) (Windows 64-bit)
+2. Run the `.exe` (Thematic NSIS wizard with custom branding and welcome page)
 3. Choose install directory when prompted (`allowToChangeInstallationDirectory`, elevation allowed)
 4. Finish; the app launches automatically (`runAfterFinish`)
 
@@ -92,14 +92,16 @@ npm run icons     # regenerate public/ icons (needs gitignored artifacts/ master
 
 ---
 
-## Auto-Update (Manual Install Flow)
+## Auto-Update Flow
 
-Updates notify; they never force-install (`Notify when new versions are available without installing automatically`):
+Updates notify; they never force-install:
 
-1. Automatic background check (also triggerable from tray) → `An update is available ({version})`
-2. `About → Download update` → `Update {version} is ready to install`
-3. `About → Install and restart`
-4. The update notice shows a `What's new` release-notes peek (`Current` vs `Latest` versions) with `View release page` linking to GitHub
+1. Automatic background check (also triggerable from tray or About modal) → `An update is available ({version})`
+2. Preview changes with the bilingual release-notes peek (in English or Spanish matching your app language).
+3. Choose your action:
+   - **Download update / Install on restart:** The update downloads in the background and installs silently on restart.
+   - **Skip this version:** Suppress all further update notifications for the current release until a newer one arrives.
+4. The update notice shows a `What's new` peek with a direct link to the GitHub release page.
 
 ### Manual Update
 - `About → Check for updates`, or download `CyberLauncher-Setup-{version}.exe` from [Releases](https://github.com/CyberGems/CyberLauncher/releases) and install over the existing copy (config is preserved)
