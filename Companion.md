@@ -12,7 +12,7 @@ CyberBot is enabled by default. Open **Settings → CYBERBOT** to change its beh
 
 ## Personalize CyberBot
 
-- Set an optional name for occasional personalized greetings.
+- Set the name CyberBot uses for you in occasional personalized greetings.
 - Choose its starting corner and drag it to move it.
 - Choose full interaction or minimal interaction. Minimal mode keeps critical alerts and scheduled-task countdowns.
 - Set local quiet hours. The schedule can cross midnight, for example 22:00–07:00.
@@ -38,7 +38,7 @@ CyberBot está activado de forma predeterminada. Abre **Ajustes → CYBERBOT** p
 
 ### Personalización y avisos
 
-- Elige un nombre opcional para recibir saludos personalizados de vez en cuando.
+- Elige cómo te llama CyberBot en sus saludos personalizados de vez en cuando.
 - Define la esquina inicial y arrastra a CyberBot para moverlo.
 - Elige interacción completa o mínima. El modo mínimo conserva las alertas críticas y las cuentas regresivas de tareas programadas.
 - Configura el horario silencioso con hora local. Puede cruzar la medianoche, por ejemplo, de 22:00 a 07:00.

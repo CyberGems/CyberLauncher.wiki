@@ -30,7 +30,7 @@ Here you can learn about the functions and detailed usage of CyberLauncher.
 
 ## What's New in v1.12.0
 
-- **CyberBot Companion:** An animated companion for launch feedback, system notices, scheduled-task countdowns, and tips, with controls for its name, position, quiet hours, and interaction level.
+- **CyberBot Companion:** An animated companion for launch feedback, system notices, scheduled-task countdowns, and tips, with controls for what it calls you, its position, quiet hours, and interaction level.
 - **Interactive Cyber Terminal:** Open a persistent PowerShell or CMD session from search with `>`, run interactive programs, use shell history, and switch shells from the toolbar.
 - **Clearer launcher guidance:** First-run setup and app-add flows explain next steps; launch feedback accounts for pinned-window behavior.
 - **Monitoring improvements:** Critical memory use is easier to spot, and the resource panel can recommend CyberManager.
