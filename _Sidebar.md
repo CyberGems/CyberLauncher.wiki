@@ -3,6 +3,7 @@
 ### [Home](Home)
 
 **Start Here**
+- [Companion](Companion)
 - [How Do You Use CyberLauncher?](How-Do-You-Use)
 
 - [Launch & Search](Launch-and-Search)

@@ -1,6 +1,6 @@
 # Settings
 
-Configuration lives in the Settings dialog (gear icon), organized into 6 tabs: `GENERAL`, `APPEARANCE`, `SYSTEM`, `BACKUP & DATA`, `WS SCANNER`, `SEARCH ENGINE`. Everything persists to `%APPDATA%/CyberLauncher/cyber-launcher-config.json` and is included in Backup export.
+Configuration lives in the Settings dialog (gear icon), organized into 7 tabs: `GENERAL`, `APPEARANCE`, `SYSTEM`, `CYBERBOT`, `BACKUP & DATA`, `WS SCANNER`, `SEARCH ENGINE`. Everything persists to `%APPDATA%/CyberLauncher/cyber-launcher-config.json` and is included in Backup export. CyberBot options are documented in [Companion](Companion).
 
 ---
 

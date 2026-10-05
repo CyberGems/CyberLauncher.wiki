@@ -4,7 +4,7 @@
 
 <h1 align="center">Welcome to the CyberLauncher Wiki!</h1>
 
-**CyberLauncher** (current version: `v1.11.0`) is a Windows application launcher with hot corners, scheduler, system monitor, glassmorphic UI, and integrated terminal, built with Electron + React + TypeScript. It runs alongside Windows without modifying system files, featuring instant fuzzy search, system-wide file indexing, and UWP app support.
+**CyberLauncher** (current version: `v1.12.0`) is a Windows application launcher with hot corners, scheduler, system monitor, glassmorphic UI, and integrated terminal, built with Electron + React + TypeScript. It runs alongside Windows without modifying system files, featuring instant fuzzy search, system-wide file indexing, and UWP app support.
 
 Free and open source (GPLv3). No ads, no tracking.
 
@@ -22,21 +22,18 @@ Here you can learn about the functions and detailed usage of CyberLauncher.
 | **Organization** | Color-coded categories, collapsible sidebar rail (`Ctrl+B`), favorites, taskbar pins, Most Used / Most Recent history, drag-to-reorder |
 | **Activation** | Customizable global shortcut (`Alt+Shift+L` by default), hot corners, multi-monitor (`Follow cursor`), auto-hide on blur |
 | **System & Monitoring** | Real-time RAM / CPU / disk HUD, storage-drives HUD, system power hub with safety countdown, execution history |
+| **Companion** | CyberBot's animated messages, launch feedback, system notices, tips, quiet hours, and backup banners |
 | **Scheduler** | Schedule app launches or console commands with chronometer and standalone desktop alerts |
 | **Customization** | Background images, gradients, solid colors, backdrop blur, opacity, UI scale, bilingual EN / ES |
 
 ---
 
-## What's New in v1.11.0
+## What's New in v1.12.0
 
-- **Redesigned Thematic Installer:** Custom 2.5D orbital banner artwork, header branding, and onboarding welcome screen for new installs.
-- **Skip Update Option:** Suppress update alerts for a specific version directly from toasts or the About modal.
-- **Bilingual Release Notes Peek:** In-app release highlights preview in English or Spanish matching the active interface language.
-- **Silent Background Auto-Updates:** Seamless background update installations on restart without interrupting desktop workflow.
-- **Collapsible Sidebar Rail:** Ultra-compact 52px category rail with `Ctrl+B` toggle and smooth expansion on hover.
-- **Command Palette (`Ctrl+K`):** Fast keyboard-driven launcher actions and settings navigation.
-- **Power Hub & Safeguard:** 10-second cancelable confirmation countdown for shutdown, reboot, sleep, and lock.
-- **Desktop Scheduler Alerts:** Imminent countdowns and launch toasts delivered in dedicated standalone desktop notifications.
+- **CyberBot Companion:** An animated companion for launch feedback, system notices, scheduled-task countdowns, and tips, with controls for its name, position, quiet hours, and interaction level.
+- **Interactive Cyber Terminal:** Open a persistent PowerShell or CMD session from search with `>`, run interactive programs, use shell history, and switch shells from the toolbar.
+- **Clearer launcher guidance:** First-run setup and app-add flows explain next steps; launch feedback accounts for pinned-window behavior.
+- **Monitoring improvements:** Critical memory use is easier to spot, and the resource panel can recommend CyberManager.
 
 See [Changelog](https://github.com/CyberGems/CyberLauncher/releases) for full history.
 
@@ -44,7 +41,7 @@ See [Changelog](https://github.com/CyberGems/CyberLauncher/releases) for full hi
 
 ## Getting Started
 
-1. Download `CyberLauncher-Setup-1.11.0.exe` (Windows 64-bit) from [Releases](https://github.com/CyberGems/CyberLauncher/releases/latest)
+1. Download `CyberLauncher-Setup-1.12.0.exe` (Windows 64-bit) from [Releases](https://github.com/CyberGems/CyberLauncher/releases/latest)
 2. Run the installer (NSIS, creates a desktop shortcut)
 3. Press `Alt+Shift+L` (default) to open the launcher
 4. Start typing to search and launch applications
@@ -63,6 +60,7 @@ See [Changelog](https://github.com/CyberGems/CyberLauncher/releases) for full hi
 - [Organization](Organization): Categories, favorites, taskbar, history
 - [Activation](Activation): Shortcuts, hot corners, multi-monitor
 - [System & Monitoring](System-and-Monitoring): RAM, CPU, storage, scheduler, history
+- [Companion](Companion): CyberBot settings, quiet hours, behavior, and notifications
 
 ### Configuration
 - [Customization](Customization) — Backgrounds, blur, opacity, UI scale
