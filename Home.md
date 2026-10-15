@@ -4,7 +4,7 @@
 
 <h1 align="center">Welcome to the CyberLauncher Wiki!</h1>
 
-**CyberLauncher** (current version: `v1.12.0`) is a Windows application launcher with hot corners, scheduler, system monitor, glassmorphic UI, and integrated terminal, built with Electron + React + TypeScript. It runs alongside Windows without modifying system files, featuring instant fuzzy search, system-wide file indexing, and UWP app support.
+**CyberLauncher** (current version: `v1.13.0`) is a Windows application launcher with hot corners, scheduler, system monitor, glassmorphic UI, and integrated terminal, built with Electron + React + TypeScript. It runs alongside Windows without modifying system files, featuring instant fuzzy search, system-wide file indexing, and UWP app support.
 
 Free and open source (GPLv3). No ads, no tracking.
 
@@ -28,12 +28,19 @@ Here you can learn about the functions and detailed usage of CyberLauncher.
 
 ---
 
-## What's New in v1.12.0
+## What's New in v1.13.0
 
-- **CyberBot Companion:** An animated companion for launch feedback, system notices, scheduled-task countdowns, and tips, with controls for what it calls you, its position, quiet hours, and interaction level.
-- **Interactive Cyber Terminal:** Open a persistent PowerShell or CMD session from search with `>`, run interactive programs, use shell history, and switch shells from the toolbar.
-- **Clearer launcher guidance:** First-run setup and app-add flows explain next steps; launch feedback accounts for pinned-window behavior.
-- **Monitoring improvements:** Critical memory use is easier to spot, and the resource panel can recommend CyberManager.
+- **Refined CyberBot:** Shared layered design, typed messages with a speaking equalizer, restrained reflections and focus/scan hover reactions.
+- **Purposeful behavior:** Richer idle eyes, occasional useful status screens, calmer sleep, delayed retirement in dialogs and the terminal, and a farewell when disabling.
+- **Inline names and useful returns:** Save a name in the invitation bubble, reopen it explicitly, and receive varied contextual return gestures instead of repeated last-app reminders.
+- **More reliable app activation:** Microsoft Store apps, including WhatsApp, no longer report a failure after opening successfully.
+
+### En español
+
+- **CyberBot refinado:** Diseño compartido con profundidad visual, texto progresivo con ecualizador, reflejos sutiles y reacciones de enfoque y escaneo.
+- **Comportamiento útil:** Ojos más variados, pantallas informativas ocasionales, sueño más tranquilo, retirada en diálogos y terminal, y despedida al desactivarlo.
+- **Nombre inline y regresos contextuales:** Guarda el nombre en el globo, reabre la invitación y recibe gestos variados al regresar sin repetir la última app.
+- **Aperturas más confiables:** Las apps de Microsoft Store, incluido WhatsApp, dejan de mostrar un error después de abrirse correctamente.
 
 See [Changelog](https://github.com/CyberGems/CyberLauncher/releases) for full history.
 
@@ -41,7 +48,7 @@ See [Changelog](https://github.com/CyberGems/CyberLauncher/releases) for full hi
 
 ## Getting Started
 
-1. Download `CyberLauncher-Setup-1.12.0.exe` (Windows 64-bit) from [Releases](https://github.com/CyberGems/CyberLauncher/releases/latest)
+1. Download `CyberLauncher-Setup-1.13.0.exe` (Windows 64-bit) from [Releases](https://github.com/CyberGems/CyberLauncher/releases/latest)
 2. Run the installer (NSIS, creates a desktop shortcut)
 3. Press `Alt+Shift+L` (default) to open the launcher
 4. Start typing to search and launch applications

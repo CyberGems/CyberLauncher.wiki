@@ -1,49 +1,63 @@
 # Companion: CyberBot
 
-CyberBot is CyberLauncher's animated, floating companion inside the launcher. It shares short, context-aware messages about app launches, system notices, scheduled-task countdowns, greetings, and tips. It uses built-in messages; it is not a conversational chatbot.
+CyberBot is CyberLauncher's optional animated companion. Its layered avatar appears inside the launcher and in floating desktop notices, sharing built-in contextual messages about app launches, system notices, scheduled tasks and tips.
 
-## What CyberBot does
+## Messages and appearance
 
-- Shows contextual messages and animated expressions while the launcher is open.
-- Gives launch feedback and surfaces selected system and scheduled-task notices.
-- Rests after 90 seconds without launcher activity, then wakes when you interact again.
+Text appears progressively with a typing caret; the chest equalizer runs while the message is being written. Important notices have priority over incidental commentary, and persistent notices keep their writing progress and reading time when you return.
 
-CyberBot is enabled by default. Open **Settings → CYBERBOT** to change its behavior or turn it off.
+The avatar uses subtle reflections and alternating focus/scan hover reactions. Dragging banks the body in the movement direction; automatic lateral travel uses the same tilt and settles on arrival. Reduced motion disables ambient and travel animations.
 
-## Personalize CyberBot
+## Names and preferences
 
-- Set the name CyberBot uses for you in occasional personalized greetings.
-- Choose its starting corner and drag it to move it.
-- Choose full interaction or minimal interaction. Minimal mode keeps critical alerts and scheduled-task countdowns.
-- Set local quiet hours. The schedule can cross midnight, for example 22:00–07:00.
-- Choose immediate cursor evasion or a warning before CyberBot moves aside.
+Open **Settings → CYBERBOT** to choose the starting corner, immediate cursor evasion or advance warning, full/minimal interaction, local quiet hours and backup banners. You can also drag the bot to reposition it.
 
-During quiet hours, greetings, tips, and ordinary status notices stay silent. Critical alerts and scheduled-task countdowns can still appear. Backup banners can show notices when CyberBot is disabled or its speech bubble cannot fit. Critical alerts retain Windows notifications even when visual channels are off.
+The optional name invitation has an inline input: type your name and save it without opening Settings. You can postpone or decline the invitation. To test it again, remove the saved name; when the name is empty, **Ask me again** in Settings explicitly reopens the invitation after you return to the launcher.
 
-To change these options, open CyberLauncher, select the **Settings** gear, then choose the **CYBERBOT** tab. Settings persist with your launcher configuration.
+Quiet hours can cross midnight. Ordinary greetings, tips and status notices are suppressed during quiet hours or minimal interaction. Critical alerts, scheduled-task countdowns and acknowledgements of direct actions can still appear. Backup banners show notices when the bot is disabled or its bubble cannot fit; critical alerts retain Windows notifications when visual channels are off.
+
+## Idle behavior and returning
+
+- Composed idle expressions favor horizontal eyes, the logo and focused round eyes. Terminal appears every second selection round and curiosity every third.
+- An occasional screen shows actual launcher information: app/favorite counts, today's launches, the activation shortcut, version and pending tasks. Its transformation respects the floor when the bot has been moved vertically.
+- Normal idle behavior may briefly retire or sleep. Activity wakes the normal idle cycle. Sleeping stops levitation and gently tilts the head.
+- Returning gives a brief scan or sensor gesture. Longer absences may receive varied, occasional greetings or relevant information about an upcoming task.
+
+## Dialogs, terminal and disabling
+
+After its contextual message ends, CyberBot waits three seconds before retiring while a dialog or the terminal remains open. Pointer or keyboard activity inside that context does not bring it back. Closing the context waits 1.5 seconds before starting its return; important notices can bring it into view sooner.
+
+Both the quick toggle and Settings disable CyberBot immediately and save the preference. If visible, it writes **See you later.** and exits through its portal. If already hidden, retiring or without room for speech, it stays hidden and shows a brief disabled confirmation beside the control. Reenabling during the farewell cancels the pending exit.
 
 ---
 
 ## En español
 
-CyberBot es el compañero animado y flotante de CyberLauncher. Comparte mensajes breves y contextuales al abrir apps, avisos del sistema, cuentas regresivas de tareas programadas, saludos y consejos. Usa mensajes integrados; no es un chatbot conversacional.
+CyberBot es el compañero animado opcional de CyberLauncher. El avatar con profundidad visual aparece dentro del lanzador y en los avisos flotantes, con mensajes contextuales integrados sobre aperturas de apps, avisos del sistema, tareas programadas y consejos.
 
-### Qué hace CyberBot
+### Mensajes y apariencia
 
-- Muestra mensajes contextuales y gestos animados mientras el lanzador está abierto.
-- Confirma aperturas de apps y presenta algunos avisos del sistema o de tareas programadas.
-- Descansa tras 90 segundos sin actividad en el lanzador y despierta cuando vuelves a interactuar.
+El texto se escribe progresivamente con caret y el ecualizador del cuerpo permanece activo durante la escritura. Los avisos importantes tienen prioridad sobre los comentarios ocasionales; los avisos persistentes conservan su progreso y tiempo de lectura al regresar.
 
-CyberBot está activado de forma predeterminada. Abre **Ajustes → CYBERBOT** para cambiar su comportamiento o desactivarlo.
+El avatar usa reflejos sutiles y reacciones de enfoque y escaneo alternadas. Al arrastrarlo se inclina según la dirección; el desplazamiento lateral automático usa esa misma inclinación y recupera la postura al llegar. El movimiento reducido desactiva las animaciones ambientales y de desplazamiento.
 
-### Personalización y avisos
+### Nombre y preferencias
 
-- Elige cómo te llama CyberBot en sus saludos personalizados de vez en cuando.
-- Define la esquina inicial y arrastra a CyberBot para moverlo.
-- Elige interacción completa o mínima. El modo mínimo conserva las alertas críticas y las cuentas regresivas de tareas programadas.
-- Configura el horario silencioso con hora local. Puede cruzar la medianoche, por ejemplo, de 22:00 a 07:00.
-- Permite que se aparte enseguida al acercar el cursor o activa un aviso previo.
+Abre **Configuración → CYBERBOT** para elegir esquina inicial, evasión inmediata o con aviso previo, interacción completa/mínima, horario silencioso y banners de respaldo. También puedes arrastrar el bot para reposicionarlo.
 
-Durante el horario silencioso, los saludos, consejos y avisos de estado comunes quedan en silencio. Las alertas críticas y las cuentas regresivas pueden seguir apareciendo. Los banners de respaldo muestran avisos cuando CyberBot está desactivado o su globo no cabe. Las alertas críticas conservan las notificaciones de Windows aunque se desactiven los canales visuales.
+La invitación opcional permite escribir y guardar tu nombre directamente en el globo. Puedes posponerla o rechazarla. Para probarla de nuevo, elimina el nombre guardado; cuando esté vacío, **Preguntarme de nuevo** en Configuración reabre la invitación al volver al lanzador.
 
-Para cambiar las opciones, abre CyberLauncher, selecciona el engranaje de **Ajustes** y elige la pestaña **CYBERBOT**. Los ajustes se guardan con la configuración del lanzador.
+El horario silencioso puede cruzar la medianoche. En ese horario o con interacción mínima se suprimen saludos, consejos y avisos comunes. Las alertas críticas, cuentas regresivas y confirmaciones de acciones directas pueden seguir apareciendo. Los banners muestran avisos cuando el bot está desactivado o el globo no cabe; las alertas críticas conservan las notificaciones de Windows aunque se apaguen los canales visuales.
+
+### Reposo y regresos
+
+- La rotación favorece ojos horizontales, logo y ojos redondos enfocados. Terminal participa en una de cada dos rondas y Curioso en una de cada tres.
+- La pantalla ocasional muestra datos reales: apps/favoritos, aperturas del día, atajo de activación, versión y tareas pendientes. La transformación respeta el piso si cambiaste la altura del bot.
+- Durante la inactividad puede retirarse brevemente o dormir. La actividad despierta el ciclo de reposo normal. Al dormir deja de levitar e inclina suavemente la cabeza.
+- Al regresar hace un gesto breve de escaneo o sensores. Las ausencias largas pueden recibir saludos ocasionales variados o información útil sobre una tarea próxima.
+
+### Diálogos, terminal y desactivación
+
+Cuando termina su mensaje contextual, CyberBot espera tres segundos antes de retirarse mientras un diálogo o la terminal estén abiertos. La actividad del cursor o teclado dentro de ese contexto no lo hace volver. Al cerrarlo, espera 1,5 segundos antes de iniciar el regreso; los avisos importantes pueden traerlo antes.
+
+El toggle rápido y Configuración lo desactivan y guardan la preferencia inmediatamente. Si está visible, escribe **Hasta luego.** y sale por el portal. Si ya está oculto, retirándose o no tiene espacio para hablar, permanece oculto y muestra una confirmación breve junto al control. Reactivarlo durante la despedida cancela la salida pendiente.
