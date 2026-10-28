@@ -52,6 +52,7 @@ See [Customization](Customization) for details.
 ## BACKUP & DATA (`Manage configuration backups, data storage, and cache optimization`)
 | Section | Contents |
 |---|---|
+| **AUTOMATIC BACKUPS** | `Enable automatic backups` toggle, backup interval in hours, retention copies (`1, 3, 5, or 7 copies`, default: 3), and custom destination folder picker with quick reset |
 | **BACKUP COPIES** | `Export Configuration` (`Save your apps and settings to a JSON file`) / `Import Configuration` (`Restore a previous settings backup (.json)`) — covers apps, categories, favorites, taskbar, theme, shortcuts, indexer, scheduler tasks |
 | **CACHE MAINTENANCE → ICON MAINTENANCE** | `Refresh all icons` (`Re-extracts icons from modified or updated applications and removes orphaned files from disk cache`, `Icons updated! ({count} renewed, {cleaned} orphans removed)`) + `AUTO-CHECK ICONS ON STARTUP` (silent background renewal) |
 | **STORAGE & DIAGNOSTICS** | Data-folder info and diagnostics (pairs with `About → Copy diagnostics`) |
