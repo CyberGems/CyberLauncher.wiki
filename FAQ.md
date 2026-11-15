@@ -2,7 +2,7 @@
 
 # Frequently Asked Questions
 
-General questions about CyberLauncher features, configuration, and troubleshooting (current version `v1.9.1`).
+General questions about CyberLauncher features, configuration, and troubleshooting (current version `v1.15.0`).
 
 ---
 

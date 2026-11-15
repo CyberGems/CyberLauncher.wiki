@@ -2,7 +2,7 @@
 
 # Installation & Setup
 
-This guide covers installing CyberLauncher, building from source, and keeping it up to date (current version `v1.12.0`).
+This guide covers installing CyberLauncher, building from source, and keeping it up to date (current version `v1.15.0`).
 
 ---
 

@@ -2,7 +2,7 @@
 
 # Instalación y configuración
 
-Esta guía explica cómo instalar CyberLauncher, compilarlo desde el código fuente y mantenerlo actualizado (versión actual `v1.12.0`).
+Esta guía explica cómo instalar CyberLauncher, compilarlo desde el código fuente y mantenerlo actualizado (versión actual `v1.15.0`).
 
 ---
 
