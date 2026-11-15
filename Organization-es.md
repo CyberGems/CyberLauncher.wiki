@@ -139,8 +139,8 @@ Restaura desde una copia:
 3. Selecciona el archivo exportado; se restaura toda la organización
 
 ### Formato de exportación
-- Un único archivo JSON (`%APPDATA%/CyberLauncher/cyber-launcher-config.json` por defecto)
-- Cubre apps, categorías, favoritos, anclajes de la barra, ajustes de tema, atajos, configuración del indexador y tareas programadas
+- Un único archivo JSON elegido en un diálogo de guardado (nombre por defecto `cyber-launcher-backup-AAAA-MM-DD.json`)
+- Cubre apps (con iconos personalizados incrustados), categorías, favoritos, anclajes de la barra, ajustes de tema (incluidos fondos personalizados), atajos y ajustes del lanzador
 - Legible, editable a mano y compartible entre equipos
 
 La misma pestaña aloja también las secciones `MANTENIMIENTO DE CACHÉ` (caché de iconos) y `ALMACENAMIENTO Y DIAGNÓSTICO`.

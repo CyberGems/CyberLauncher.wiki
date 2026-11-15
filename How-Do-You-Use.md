@@ -86,7 +86,7 @@ You want an app or a reminder to pop up at a specific time.
 2. Pick the app or command and set a countdown.
 3. The clock HUD counts down and launches it for you.
 
-Tip: export your full setup from Settings, Backup and Data, so a new PC feels like home in one import.
+Tip: export your apps and settings from Settings, Backup and Data, so a new PC feels familiar in one import.
 
 Learn more: [System & Monitoring](System-and-Monitoring), [Organization](Organization)
 

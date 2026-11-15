@@ -55,7 +55,7 @@ Consulta [Personalización](Customization-es) para más detalles.
 | Sección | Contenido |
 |---|---|
 | **COPIAS AUTOMÁTICAS** | Interruptor `Activar copias automáticas`, intervalo en horas, copias conservadas (`1, 3, 5 o 7 copias`, por defecto: 3) y selector de carpeta de destino con reinicio rápido |
-| **COPIAS DE SEGURIDAD** | `Exportar configuración` (`Guarda tus apps y ajustes en un archivo JSON`) / `Importar configuración` (`Restaura una copia de ajustes anterior (.json)`): cubre apps (con iconos personalizados incrustados), categorías, favoritos, barra, tema (incluidos fondos personalizados), atajos, indexador y tareas programadas |
+| **COPIAS DE SEGURIDAD** | `Exportar configuración` (`Guarda tus apps y ajustes en un archivo JSON`) / `Importar configuración` (`Restaura una copia de ajustes anterior (.json)`): cubre apps (con iconos personalizados incrustados), categorías, favoritos, barra, tema (incluidos fondos personalizados), atajos y ajustes del lanzador |
 | **MANTENIMIENTO DE CACHÉ → MANTENIMIENTO DE ICONOS** | `Actualizar todos los iconos` (`Vuelve a extraer iconos de aplicaciones modificadas o actualizadas y elimina archivos huérfanos de la caché en disco`, `¡Iconos actualizados! ({count} renovados, {cleaned} huérfanos eliminados)`) + `COMPROBAR ICONOS AL INICIAR AUTOMÁTICAMENTE` (renovación silenciosa en segundo plano) |
 | **ALMACENAMIENTO Y DIAGNÓSTICO** | Información de la carpeta de datos y diagnóstico (se complementa con `Acerca de → Copiar diagnóstico`) |
 | **Accesos directos de Windows por defecto** | `Añade accesos a utilidades esenciales de Windows (Calculadora, Paint, Configuración, Explorador de archivos, PowerShell Admin, etc.) a la barra y a favoritos` — botón `Restaurar accesos` |
@@ -91,7 +91,7 @@ Estado vacío: `Aún no hay aplicaciones UWP catalogadas. Pulsa 'Escanear Window
 
 | Archivo | Propósito |
 |---|---|
-| `cyber-launcher-config.json` | Todos los ajustes, apps, categorías, atajos y tareas programadas (exportable) |
+| `cyber-launcher-config.json` | Todos los ajustes, apps, categorías, favoritos, anclajes de la barra e historial de aperturas |
 | `indexer_settings.json` | Ajustes del servicio indexador |
 | `window-state.json` | Límites y estado de la ventana |
 | `icon-cache/` | Iconos de apps extraídos (los huérfanos se limpian con Mantenimiento de iconos) |

@@ -64,7 +64,7 @@ La vista lateral **TAREAS** muestra un reloj analógico en cristal oscuro con la
 
 Notas:
 - Se pueden encolar varias tareas; mientras hay alguna pendiente, el proceso de interfaz permanece despierto en la bandeja
-- Las tareas programadas se incluyen en la exportación / importación de `Configuración → COPIAS Y DATOS`
+- Las tareas programadas viven en la sesión de la app: se conservan mientras CyberLauncher esté en ejecución (incluida la bandeja) y no se guardan en disco ni se incluyen en las exportaciones, así que cerrar la app las descarta
 
 ### Casos de uso
 - Abrir apps de trabajo tras un retardo
