@@ -48,9 +48,11 @@ Opened from the top-bar clock — footer date-time (`System time & date — Clic
 
 ### Scheduling a Task (`NEW SCHEDULED TASK`)
 `Run a shortcut or command after a countdown.`
-1. Pick the type: **SHORTCUT** (`SELECT SHORTCUT` from your library) or **CONSOLE CMD** (free command text)
+1. Pick the type: **SHORTCUT** (`SELECT SHORTCUT` with inline search box across your shortcuts and categories) or **CONSOLE CMD** (free command text)
 2. Set **WAIT TIMEOUT** in Minutes + Seconds
 3. Press **SCHEDULE EXECUTION** (`Launch X` / `Console: "cmd..."` queued)
+
+The side **TASKS** view displays a dark-glass analog clock with the CyberLauncher emblem watermark and an integrated digital readout alongside queued countdowns.
 
 ### Active Tasks (`ACTIVE SCHEDULED TASKS`)
 | Element | Description |

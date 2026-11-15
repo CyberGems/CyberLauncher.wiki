@@ -11,10 +11,10 @@ CyberLauncher provides flexible organization tools: color-coded categories, favo
 ### Built-in Categories
 | Category | Description |
 |---|---|
-| **All** | Every registered shortcut (pinned system entry, cannot be edited or deleted) |
+| **All Items** | Every registered shortcut (pinned system entry, cannot be edited or deleted) |
 | **Uncategorized** | Default bucket for new imports (`Alt+0`, cannot be edited or deleted) |
-| **FAVORITES** | Pinned favorite apps (main-panel section) |
-| **ALL APPS** | Full library (main-panel section) |
+| **FAVORITES** | Pinned favorite shortcuts (collapsible main-panel section) |
+| **ALL ITEMS** | Full library (main-panel section with `LayoutGrid` icon, or colored category dot when filtered) |
 | **MOST USED** | Ranked by total launch count, with context-menu reset |
 | **MOST RECENT** | Ordered by last launch, with per-item remove + list reset |
 
@@ -54,9 +54,9 @@ Pin apps for quick access:
 
 ### Favorites Behavior
 - Favorites always rank first in search
-- Dedicated FAVORITES section in the main panel
+- Dedicated **FAVORITES** section in the main panel: click its `★ FAVORITES` header to collapse or expand it cleanly (showing a count pill only while collapsed, persisted across sessions)
 - Persist across sessions (stored in `%APPDATA%/CyberLauncher/cyber-launcher-config.json`)
-- Portable between machines via `Settings → BACKUP & DATA → Export / Import`
+- Portable between machines via `Settings → BACKUP & DATA → Export / Import` (with custom icons and wallpapers embedded)
 
 ---
 
@@ -104,7 +104,7 @@ Drag to reorder:
 - Collapsible statistics block (`Show / Hide statistics`): total registered apps, total categories, total launches
 
 ### Main Panel
-Sections: **FAVORITES / ALL APPS / MOST USED / MOST RECENT**, with:
+Sections: **FAVORITES / ALL ITEMS / MOST USED / MOST RECENT**, with:
 - Grid view (`Ctrl+1`) / List view (`Ctrl+2`)
 - A–Z / Z–A sort toggle (`Sort: A-Z (Click for Z-A)`)
 

@@ -39,9 +39,9 @@ See [Customization](Customization) for details.
 | **LAUNCH AUTO WITH WINDOWS** | `Launch CyberLauncher automatically when you log into Windows` |
 | **START MINIMIZED** | `When launching with Windows, open to the tray without showing the window` |
 | **Hide on Background Click** | `Clicking the launcher's background area automatically hides it to system tray` |
-| **Hide on Blur / Focus Loss** | `Clicking outside of the launcher window automatically minimizes it` |
+| **Hide on Blur / Focus Loss** | `Clicking outside of the launcher window automatically minimizes it` (disabled by default on new installs; launcher hides after launching an item unless pinned) |
 | **Pin icon in Windows system tray** | Card that opens Windows taskbar-icon settings via the native helper (`Open Settings`) |
-| **Reset View State on Launch** | `When opening the launcher, clears search/filter/scroll and sets category to 'ALL' (once per open)` |
+| **Reset View State on Launch** | `When opening the launcher, clears search/filter/scroll and sets category to 'All Items' (once per open)` |
 | **Show digital clock in top bar** | `Displays digital time in the header next to CPU and RAM monitors` |
 | **Show system uptime in footer** | Footer uptime segment |
 | **Show launch counter in footer** | Last-24h launches segment |
@@ -55,7 +55,7 @@ See [Customization](Customization) for details.
 | Section | Contents |
 |---|---|
 | **AUTOMATIC BACKUPS** | `Enable automatic backups` toggle, backup interval in hours, retention copies (`1, 3, 5, or 7 copies`, default: 3), and custom destination folder picker with quick reset |
-| **BACKUP COPIES** | `Export Configuration` (`Save your apps and settings to a JSON file`) / `Import Configuration` (`Restore a previous settings backup (.json)`) — covers apps, categories, favorites, taskbar, theme, shortcuts, indexer, scheduler tasks |
+| **BACKUP COPIES** | `Export Configuration` (`Save your apps and settings to a JSON file`) / `Import Configuration` (`Restore a previous settings backup (.json)`) — covers apps (with embedded custom icons), categories, favorites, taskbar, theme (including custom wallpapers), shortcuts, indexer, scheduler tasks |
 | **CACHE MAINTENANCE → ICON MAINTENANCE** | `Refresh all icons` (`Re-extracts icons from modified or updated applications and removes orphaned files from disk cache`, `Icons updated! ({count} renewed, {cleaned} orphans removed)`) + `AUTO-CHECK ICONS ON STARTUP` (silent background renewal) |
 | **STORAGE & DIAGNOSTICS** | Data-folder info and diagnostics (pairs with `About → Copy diagnostics`) |
 | **Default Windows Shortcuts** | `Adds shortcuts to essential Windows utilities (Calculator, Paint, Settings, File Explorer, PowerShell Admin, etc.) to the taskbar and favorites` — `Restore shortcuts` button |
@@ -67,7 +67,7 @@ See [Customization](Customization) for details.
 |---|---|
 | **SCAN WINDOWS STORE** | `Automatically discover and catalog UWP applications installed in your system` |
 | **Search box** | `Search in the Windows Store...` |
-| **IMPORT** | Import listed apps into the library |
+| **IMPORT** | Opens the import confirmation highlighting the app icon and name; remembers the chosen target category during the session |
 | **Log** | `Starting Windows Store application scan...` → `Scan successfully completed` |
 
 Empty state: `No UWP applications cataloged yet. Click 'Scan Windows Store' above to begin.` See [Launch & Search](Launch-and-Search).

@@ -6,7 +6,7 @@
 
 <h1 align="center">¡Bienvenido al wiki de CyberLauncher!</h1>
 
-**CyberLauncher** (versión actual: `v1.13.0`) es un lanzador de aplicaciones para Windows con esquinas activas, programador, monitor del sistema, interfaz de cristal y terminal integrada, construido con Electron + React + TypeScript. Convive con Windows sin modificar archivos del sistema y ofrece búsqueda difusa instantánea, indexación de archivos en todo el sistema y compatibilidad con apps UWP.
+**CyberLauncher** (versión actual: `v1.14.0`) es un lanzador de aplicaciones para Windows con esquinas activas, programador, monitor del sistema, interfaz de cristal y terminal integrada, construido con Electron + React + TypeScript. Convive con Windows sin modificar archivos del sistema y ofrece búsqueda difusa instantánea, indexación de archivos en todo el sistema y compatibilidad con apps UWP.
 
 Gratuito y de código abierto (GPLv3). Sin anuncios ni seguimiento.
 
@@ -21,8 +21,8 @@ Aquí puedes consultar las funciones y el uso detallado de CyberLauncher.
 | Función | Descripción |
 |---|---|
 | **Lanzamiento y búsqueda** | Búsqueda difusa, indexación de archivos en todo el sistema, compatibilidad UWP / MSIX (AUMID), Cyber Terminal (`>`), Paleta de comandos (`Ctrl+K`) |
-| **Organización** | Categorías con colores, raíl de barra lateral plegable (`Ctrl+B`), favoritos, anclajes a la barra inferior, historial Más usados / Más recientes y reordenación arrastrando |
-| **Activación** | Atajo global personalizable (`Alt+Shift+L` por defecto), esquinas activas, varios monitores (`Seguir cursor`) y ocultado automático al perder el foco |
+| **Organización** | Categorías con colores, vista `Todo`, barra lateral plegable (`Ctrl+B`), sección de favoritos plegable, anclajes en la barra inferior, historial Más usados / Más recientes y reordenación arrastrando |
+| **Activación** | Atajo global personalizable (`Alt+Shift+L` por defecto), esquinas activas, varios monitores (`Seguir cursor`) y ocultado opcional al perder el foco |
 | **Sistema y monitorización** | HUD de RAM / CPU / disco en tiempo real, HUD de unidades de almacenamiento, centro de energía del sistema con cuenta atrás de seguridad e historial de ejecuciones |
 | **Compañero** | Mensajes animados de CyberBot, respuesta a las aperturas, avisos del sistema, consejos, horario silencioso y banners de copias de seguridad |
 | **Programador** | Programa aperturas de apps o comandos de consola con cronómetro y avisos de escritorio independientes |
@@ -30,19 +30,17 @@ Aquí puedes consultar las funciones y el uso detallado de CyberLauncher.
 
 ---
 
-## Novedades de la v1.13.0
+## Novedades de la v1.14.0
 
-- **CyberBot refinado:** Diseño compartido con profundidad visual, texto progresivo con ecualizador, reflejos sutiles y reacciones de enfoque y escaneo.
-- **Comportamiento útil:** Ojos más variados, pantallas informativas ocasionales, sueño más tranquilo, retirada en diálogos y terminal, y despedida al desactivarlo.
-- **Nombre inline y regresos contextuales:** Guarda el nombre en el globo, reabre la invitación y recibe gestos variados al regresar sin repetir la última app.
-- **Aperturas más confiables:** Las apps de Microsoft Store, incluido WhatsApp, dejan de mostrar un error después de abrirse correctamente.
+- **Copias portables entre equipos:** Los respaldos automáticos (3 copias por defecto) y manuales incrustan iconos personalizados y fondos locales para restaurar todo intacto incluso en otro PC.
+- **Configuración inicial más fluida y Asistente CyberBot:** Asistente bilingüe con accesos iniciales listos (5 categorías, 5 favoritos, 5 anclajes en barra) y activación opcional de CyberBot, además de globos unificados y brillo moderado en modales.
+- **Organización y programador refinados:** Icono en la cabecera `TODO` y categorías, sección `FAVORITOS` plegable con contador, recuperación o borrado de accesos no encontrados, ocultar al perder foco desactivado por defecto, memoria de categoría en UWP, buscador inline en el programador y reloj analógico rediseñado.
 
 ### In English
 
-- **Refined CyberBot:** Shared layered design, typed messages with a speaking equalizer, restrained reflections and focus/scan hover reactions.
-- **Purposeful behavior:** Richer idle eyes, occasional useful status screens, calmer sleep, delayed retirement in dialogs and the terminal, and a farewell when disabling.
-- **Inline names and useful returns:** Save a name in the invitation bubble, reopen it explicitly, and receive varied contextual return gestures instead of repeated last-app reminders.
-- **More reliable app activation:** Microsoft Store apps, including WhatsApp, no longer report a failure after opening successfully.
+- **Portable backups across PCs:** Automatic (3 retained copies by default) and manual backups embed custom local icons and wallpapers, so restoring works intact even on another machine.
+- **Smoother onboarding and CyberBot Assistant:** Bilingual first-run setup with curated starter items (5 categories, 5 favorites, 5 taskbar shortcuts) and optional CyberBot Assistant opt-in, plus unified command bubbles and calmed modal glow.
+- **Refined organization & scheduler:** `All Items` section header icons, collapsible `FAVORITES` header with count badge, missing target recovery/delete modal, hide-on-blur off by default, UWP category memory, inline scheduler shortcut search, and redesigned analog clock dial.
 
 Consulta el [Historial de cambios](https://github.com/CyberGems/CyberLauncher/releases) para ver todas las versiones.
 

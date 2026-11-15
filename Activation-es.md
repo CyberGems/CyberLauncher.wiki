@@ -70,8 +70,8 @@ Dos interruptores independientes (`Configuración → GENERAL` / `Configuración
 | Opción | Descripción |
 |---|---|
 | **Ocultar al hacer clic en el fondo** | `Al hacer clic en el fondo del lanzador se oculta automáticamente en la bandeja del sistema` |
-| **Ocultar al perder el foco** | `Oculta el lanzador al instante al hacer clic fuera de su ventana` / `Al hacer clic fuera de la ventana del lanzador se minimiza automáticamente` |
-| **Reiniciar estado de la vista al abrir** | `Al abrir el lanzador, borra búsqueda/filtro/desplazamiento y pone la categoría en 'TODAS' (una vez por apertura)` |
+| **Ocultar al perder el foco** | `Oculta el lanzador al instante al hacer clic fuera de su ventana` / `Al hacer clic fuera de la ventana del lanzador se minimiza automáticamente` (desactivado por defecto en instalaciones nuevas) |
+| **Reiniciar estado de la vista al abrir** | `Al abrir el lanzador, borra búsqueda/filtro/desplazamiento y pone la categoría en 'Todo' (una vez por apertura)` |
 
 ### Mantener visible
 Para que el lanzador siga visible:

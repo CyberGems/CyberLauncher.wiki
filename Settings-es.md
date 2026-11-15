@@ -39,9 +39,9 @@ Consulta [Personalización](Customization-es) para más detalles.
 | **ABRIR AUTOMÁTICAMENTE CON WINDOWS** | `Abre CyberLauncher automáticamente al iniciar sesión en Windows` |
 | **INICIAR MINIMIZADO** | `Al abrir con Windows, va a la bandeja sin mostrar la ventana` |
 | **Ocultar al hacer clic en el fondo** | `Al hacer clic en el fondo del lanzador se oculta automáticamente en la bandeja del sistema` |
-| **Ocultar al perder el foco** | `Al hacer clic fuera de la ventana del lanzador se minimiza automáticamente` |
+| **Ocultar al perder el foco** | `Al hacer clic fuera de la ventana del lanzador se minimiza automáticamente` (desactivado por defecto en instalaciones nuevas; el lanzador se oculta al abrir un acceso salvo que esté anclado) |
 | **Anclar icono en la bandeja del sistema de Windows** | Tarjeta que abre la configuración de iconos de la barra de tareas mediante el auxiliar nativo (`Abrir Configuración`) |
-| **Reiniciar estado de la vista al abrir** | `Al abrir el lanzador, borra búsqueda/filtro/desplazamiento y pone la categoría en 'TODAS' (una vez por apertura)` |
+| **Reiniciar estado de la vista al abrir** | `Al abrir el lanzador, borra búsqueda/filtro/desplazamiento y pone la categoría en 'Todo' (una vez por apertura)` |
 | **Mostrar reloj digital en la barra superior** | `Muestra la hora digital en la cabecera junto a los monitores de CPU y RAM` |
 | **Mostrar tiempo de actividad en el pie** | Segmento de tiempo de actividad del pie |
 | **Mostrar contador de aperturas en el pie** | Segmento de aperturas de las últimas 24 h |
@@ -55,7 +55,7 @@ Consulta [Personalización](Customization-es) para más detalles.
 | Sección | Contenido |
 |---|---|
 | **COPIAS AUTOMÁTICAS** | Interruptor `Activar copias automáticas`, intervalo en horas, copias conservadas (`1, 3, 5 o 7 copias`, por defecto: 3) y selector de carpeta de destino con reinicio rápido |
-| **COPIAS DE SEGURIDAD** | `Exportar configuración` (`Guarda tus apps y ajustes en un archivo JSON`) / `Importar configuración` (`Restaura una copia de ajustes anterior (.json)`): cubre apps, categorías, favoritos, barra, tema, atajos, indexador y tareas programadas |
+| **COPIAS DE SEGURIDAD** | `Exportar configuración` (`Guarda tus apps y ajustes en un archivo JSON`) / `Importar configuración` (`Restaura una copia de ajustes anterior (.json)`): cubre apps (con iconos personalizados incrustados), categorías, favoritos, barra, tema (incluidos fondos personalizados), atajos, indexador y tareas programadas |
 | **MANTENIMIENTO DE CACHÉ → MANTENIMIENTO DE ICONOS** | `Actualizar todos los iconos` (`Vuelve a extraer iconos de aplicaciones modificadas o actualizadas y elimina archivos huérfanos de la caché en disco`, `¡Iconos actualizados! ({count} renovados, {cleaned} huérfanos eliminados)`) + `COMPROBAR ICONOS AL INICIAR AUTOMÁTICAMENTE` (renovación silenciosa en segundo plano) |
 | **ALMACENAMIENTO Y DIAGNÓSTICO** | Información de la carpeta de datos y diagnóstico (se complementa con `Acerca de → Copiar diagnóstico`) |
 | **Accesos directos de Windows por defecto** | `Añade accesos a utilidades esenciales de Windows (Calculadora, Paint, Configuración, Explorador de archivos, PowerShell Admin, etc.) a la barra y a favoritos` — botón `Restaurar accesos` |
@@ -67,7 +67,7 @@ Consulta [Personalización](Customization-es) para más detalles.
 |---|---|
 | **ESCANEAR WINDOWS STORE** | `Descubre y cataloga automáticamente las aplicaciones UWP instaladas en tu sistema` |
 | **Cuadro de búsqueda** | `Buscar en la Windows Store...` |
-| **IMPORTAR** | Importa las apps listadas a la biblioteca |
+| **IMPORTAR** | Abre la confirmación destacando icono y nombre de la app; recuerda la categoría elegida durante la sesión |
 | **Registro** | `Iniciando escaneo de aplicaciones de la Windows Store...` → `Escaneo completado correctamente` |
 
 Estado vacío: `Aún no hay aplicaciones UWP catalogadas. Pulsa 'Escanear Windows Store' arriba para empezar.` Consulta [Lanzamiento y búsqueda](Launch-and-Search-es).

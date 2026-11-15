@@ -11,10 +11,10 @@ CyberLauncher ofrece herramientas de organización flexibles: categorías con co
 ### Categorías integradas
 | Categoría | Descripción |
 |---|---|
-| **Todas** | Todos los accesos registrados (entrada del sistema anclada, no se puede editar ni borrar) |
+| **Todo** | Todos los accesos registrados (entrada del sistema anclada, no se puede editar ni borrar) |
 | **Sin categoría** | Destino por defecto de las importaciones nuevas (`Alt+0`, no se puede editar ni borrar) |
-| **FAVORITOS** | Apps favoritas ancladas (sección del panel principal) |
-| **TODAS LAS APPS** | Biblioteca completa (sección del panel principal) |
+| **FAVORITOS** | Accesos favoritos anclados (sección plegable del panel principal) |
+| **TODO** | Biblioteca completa (sección del panel principal con icono `LayoutGrid`, o punto de color al filtrar una categoría) |
 | **MÁS USADOS** | Ordenadas por número total de aperturas, con reinicio desde el menú contextual |
 | **MÁS RECIENTES** | Ordenadas por última apertura, con quitar por elemento y reinicio de lista |
 
@@ -54,9 +54,9 @@ Ancla apps para acceder rápido:
 
 ### Comportamiento de los favoritos
 - Siempre aparecen primero en la búsqueda
-- Sección FAVORITOS dedicada en el panel principal
+- Sección **FAVORITOS** dedicada en el panel principal: haz clic en su cabecera `★ FAVORITOS` para contraerla o expandirla discretamente (mostrando el contador solo cuando está contraída, persistido entre sesiones)
 - Se conservan entre sesiones (en `%APPDATA%/CyberLauncher/cyber-launcher-config.json`)
-- Se pueden llevar a otro equipo con `Configuración → COPIAS Y DATOS → Exportar / Importar`
+- Se pueden llevar a otro equipo con `Configuración → COPIAS Y DATOS → Exportar / Importar` (incrustando iconos personalizados y fondos locales)
 
 ---
 
@@ -104,7 +104,7 @@ Arrastra para cambiar el orden:
 - Bloque de estadísticas plegable (`Mostrar / Ocultar estadísticas`): total de apps registradas, categorías y aperturas
 
 ### Panel principal
-Secciones: **FAVORITOS / TODAS LAS APPS / MÁS USADOS / MÁS RECIENTES**, con:
+Secciones: **FAVORITOS / TODO / MÁS USADOS / MÁS RECIENTES**, con:
 - Vista de cuadrícula (`Ctrl+1`) / Vista de lista (`Ctrl+2`)
 - Alternancia de ordenación A–Z / Z–A (`Orden: A-Z (clic para Z-A)`)
 

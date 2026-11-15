@@ -48,9 +48,11 @@ Se abre desde el reloj de la barra superior, la fecha y hora del pie (`Hora y fe
 
 ### Programar una tarea (`NUEVA TAREA PROGRAMADA`)
 `Ejecuta un acceso o comando tras una cuenta atrás.`
-1. Elige el tipo: **ACCESO DIRECTO** (`SELECCIONAR ACCESO` de tu biblioteca) o **COMANDO DE CONSOLA** (texto libre)
+1. Elige el tipo: **ACCESO** (`SELECCIONAR ACCESO` con buscador inline entre tus accesos y categorías) o **CONSOLA CMD** (texto libre)
 2. Pon el **TIEMPO DE ESPERA** en Minutos + Segundos
-3. Pulsa **PROGRAMAR EJECUCIÓN** (`Abrir X` / `Consola: "cmd..."` en cola)
+3. Pulsa **PROGRAMAR EJECUCIÓN** (`Lanzar X` / `Consola: "cmd..."` en cola)
+
+La vista lateral **TAREAS** muestra un reloj analógico en cristal oscuro con la marca de agua del icono de CyberLauncher y lectura digital integrada junto a las cuentas atrás activas.
 
 ### Tareas activas (`TAREAS PROGRAMADAS ACTIVAS`)
 | Elemento | Descripción |

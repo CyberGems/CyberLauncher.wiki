@@ -70,8 +70,8 @@ Two independent toggles (`Settings → GENERAL` / `Settings → SYSTEM`):
 | Setting | Description |
 |---|---|
 | **Hide on Background Click** | `Clicking the launcher's background area automatically hides it to system tray` |
-| **Hide on Blur / Focus Loss** | `Hide the launcher instantly when you click outside its window` / `Clicking outside of the launcher window automatically minimizes it` |
-| **Reset View State on Launch** | `When opening the launcher, clears search/filter/scroll and sets category to 'ALL' (once per open)` |
+| **Hide on Blur / Focus Loss** | `Hide the launcher instantly when you click outside its window` / `Clicking outside of the launcher window automatically minimizes it` (disabled by default on new installs) |
+| **Reset View State on Launch** | `When opening the launcher, clears search/filter/scroll and sets category to 'All Items' (once per open)` |
 
 ### Keep Visible
 To keep the launcher visible:
