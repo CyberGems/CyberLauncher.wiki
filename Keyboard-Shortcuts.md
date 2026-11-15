@@ -1,3 +1,5 @@
+**English** · [Español](Keyboard-Shortcuts-es)
+
 # Keyboard Shortcuts
 
 Complete reference for CyberLauncher shortcuts, verified against v1.10.0 (`src/App.tsx` key handlers + `search_nav_hint`).

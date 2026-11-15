@@ -1,3 +1,5 @@
+**English** · [Español](Companion-es)
+
 # Companion: CyberBot
 
 CyberBot is CyberLauncher's optional animated companion. Its layered avatar appears inside the launcher and in floating desktop notices, sharing built-in contextual messages about app launches, system notices, scheduled tasks and tips.

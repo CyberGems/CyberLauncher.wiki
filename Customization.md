@@ -1,3 +1,5 @@
+**English** · [Español](Customization-es)
+
 # Customization
 
 CyberLauncher offers background, glass, scale, language, and animation options (`Settings → APPEARANCE`, `GENERAL`, `SYSTEM`).

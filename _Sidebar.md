@@ -1,11 +1,27 @@
 ## CyberLauncher Wiki
 
+<details>
+<summary>Español — índice</summary>
+
+### [Inicio](Home-es)
+
+- [Compañero: CyberBot](Companion-es)
+- [¿Cómo se usa CyberLauncher?](How-Do-You-Use-es)
+- [Lanzamiento y búsqueda](Launch-and-Search-es)
+- [Organización](Organization-es)
+- [Activación](Activation-es)
+- [Sistema y monitorización](System-and-Monitoring-es)
+- [Personalización](Customization-es)
+- [Configuración](Settings-es)
+- [Atajos de teclado](Keyboard-Shortcuts-es)
+- [Instalación y configuración](Installation-and-Setup-es)
+- [Preguntas frecuentes](FAQ-es)
+</details>
+
 ### [Home](Home)
 
-**Start Here**
 - [Companion](Companion)
 - [How Do You Use CyberLauncher?](How-Do-You-Use)
-
 - [Launch & Search](Launch-and-Search)
 - [Organization](Organization)
 - [Activation](Activation)

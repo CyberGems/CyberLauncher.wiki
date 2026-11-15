@@ -1,3 +1,5 @@
+**English** · [Español](Installation-and-Setup-es)
+
 # Installation & Setup
 
 This guide covers installing CyberLauncher, building from source, and keeping it up to date (current version `v1.12.0`).

@@ -1,3 +1,5 @@
+**English** · [Español](System-and-Monitoring-es)
+
 # System & Monitoring
 
 CyberLauncher includes real-time system monitoring, storage information, an execution scheduler, and execution history, all as HUD overlays.

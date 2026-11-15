@@ -1,3 +1,5 @@
+**English** · [Español](Organization-es)
+
 # Organization
 
 CyberLauncher provides flexible organization tools: color-coded categories, favorites, taskbar pins, Most Used / Most Recent history, and drag-to-reorder.

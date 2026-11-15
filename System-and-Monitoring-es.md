@@ -1,0 +1,134 @@
+[English](System-and-Monitoring) · **Español**
+
+# Sistema y monitorización
+
+CyberLauncher incluye monitorización del sistema en tiempo real, información de almacenamiento, un programador de ejecuciones y un historial de ejecuciones, todo como HUD superpuestos.
+
+Los tres HUD también se abren desde `Más opciones (⋯)`: `Diagnóstico del sistema (HUD)`, `Diagnóstico de almacenamiento`, `Programador de tareas`.
+
+---
+
+## Monitor del sistema
+
+### Barra superior
+La barra superior muestra indicadores en vivo:
+| Elemento | Descripción |
+|---|---|
+| **RAM** | Uso de memoria (usada / total GB); un clic abre el HUD |
+| **CPU** | Utilización del procesador + número de núcleos; un clic abre el HUD |
+| **Reloj** | Reloj digital opcional (`Configuración → SISTEMA → Mostrar reloj digital en la barra superior`); se oculta solo en pantallas estrechas |
+
+### HUD de recursos del sistema (`RECURSOS DEL SISTEMA`)
+| Sección | Contenido |
+|---|---|
+| **RENDIMIENTO** | `Memoria (RAM)` con `Usada: X GB` / `Total: Y GB`, `Procesador` con `{n} núcleos`, `Tiempo de actividad` |
+| **INFO** | `Aperturas de hoy` (contador de aperturas), `Atajo de activación` (atajo actual), `Plataforma` (Windows) |
+
+Las barras de progreso cambian de color según la carga. El contador de aperturas cubre las **últimas 24 horas** (`Aperturas en las últimas 24 horas`) y se refleja en el pie.
+
+---
+
+## HUD de almacenamiento (`ALMACENAMIENTO`)
+
+### Información de unidades (`UNIDADES`)
+Lista las unidades del sistema detectadas:
+- `Unidad {letra}` con `Libre: X GB` / `Total: Y GB`
+- Porcentaje de uso con barra de progreso
+- Estado `Analizando unidades...` mientras se enumeran
+
+### Configuración (`CONFIGURACIÓN`)
+- `Carpeta de datos`: ruta a `%APPDATA%/CyberLauncher` (configuración + caché de iconos)
+- Botón `Abrir carpeta` para mostrarla en el Explorador
+
+---
+
+## Programador de ejecuciones (`PROGRAMADOR`)
+
+Se abre desde el reloj de la barra superior, la fecha y hora del pie (`Hora y fecha del sistema — Clic para el Programador de tareas`) o `⋯ → Programador de tareas`.
+
+### Programar una tarea (`NUEVA TAREA PROGRAMADA`)
+`Ejecuta un acceso o comando tras una cuenta atrás.`
+1. Elige el tipo: **ACCESO DIRECTO** (`SELECCIONAR ACCESO` de tu biblioteca) o **COMANDO DE CONSOLA** (texto libre)
+2. Pon el **TIEMPO DE ESPERA** en Minutos + Segundos
+3. Pulsa **PROGRAMAR EJECUCIÓN** (`Abrir X` / `Consola: "cmd..."` en cola)
+
+### Tareas activas (`TAREAS PROGRAMADAS ACTIVAS`)
+| Elemento | Descripción |
+|---|---|
+| **Contador** | `{n} ACTIVAS` ejecuciones pendientes |
+| **Fila** | `Ejecutable local` o `Comando: ...` + **Cuenta atrás** en vivo |
+| **Cancelar** | `Cancelar ejecución` por tarea |
+| **Estado** | Alternancia `Mostrar / Ocultar tareas`; `No hay ejecuciones pendientes en cola` cuando está vacía |
+
+Notas:
+- Se pueden encolar varias tareas; mientras hay alguna pendiente, el proceso de interfaz permanece despierto en la bandeja
+- Las tareas programadas se incluyen en la exportación / importación de `Configuración → COPIAS Y DATOS`
+
+### Casos de uso
+- Abrir apps de trabajo tras un retardo
+- Ejecutar comandos de consola con temporizador
+- Abrir apps de reuniones antes de una llamada
+- Ejecuciones retardadas de `dir` / `sys` / scripts mediante comandos de Cyber Terminal
+
+---
+
+## Historial de ejecuciones (`HISTORIAL DE EJECUCIONES`)
+
+El HUD `Abrir historial de ejecuciones` registra todo lo que abres (guardado en `cyber_launch_history`):
+
+Cada registro muestra icono, nombre, **RUTA**, **TIEMPO** relativo (`Ahora mismo`, `hace {m}m`, `hace {h}h`, `hace {d}d`) y tipo (`Aplicación`, `App de la Windows Store`, `Archivo`, `Carpeta`).
+
+| Acción | Descripción |
+|---|---|
+| **Volver a abrir** | Haz clic en un registro para abrir el elemento de nuevo |
+| **Quitar** | `Quitar registro de ejecución del historial` por elemento |
+| **BORRAR MEMORIA** | Borra todo el historial |
+
+> No hay ajustes de máximo de elementos ni de período de conservación, ni filtro de texto dentro del historial. Las vistas seleccionadas están en el panel principal: **MÁS USADOS** (por recuento total, `Reiniciar más usados`) y **MÁS RECIENTES** (por última apertura, `Quitar de recientes` / `Reiniciar más recientes`); consulta [Organización](Organization-es).
+
+---
+
+## Centro de energía del sistema
+
+Situado en el pie, el Centro de energía da acceso directo a los comandos básicos de energía con un modal de confirmación de seguridad:
+- **Apagar**: apagado limpio mediante comandos del sistema
+- **Reiniciar**: reinicio seguro del equipo
+- **Suspender**: pone el sistema en espera de bajo consumo
+- **Bloquear**: bloquea al instante la sesión de Windows
+
+Cada acción de energía abre una **cuenta atrás cancelable de 10 segundos**, con opciones de ejecución inmediata o cancelación para evitar clics accidentales.
+
+---
+
+## Copias de seguridad automáticas (`COPIAS Y DATOS`)
+
+CyberLauncher incluye un motor de copias automáticas programadas junto a la exportación/importación manual de JSON:
+- **Instantáneas automáticas**: guarda periódicamente tus accesos, categorías y ajustes
+- **Política de retención**: rota y conserva las instantáneas anteriores sin llenar el almacenamiento
+- **Ubicación**: las copias se guardan de forma segura en `%APPDATA%/CyberLauncher/backups`
+- **Restauración**: restauración sencilla con un clic desde cualquier instantánea automática anterior
+
+---
+
+## Avisos de escritorio independientes
+
+Las tareas programadas y las cuentas atrás inminentes cuentan con avisos superpuestos dedicados:
+- Se dibujan en una ventana de escritorio independiente y ligera
+- Los avisos siguen visibles y te alertan aunque el panel principal esté oculto o minimizado en la bandeja
+- Cuenta atrás visual con seguimiento del progreso y opción directa de cancelación
+
+---
+
+## Reloj, tiempo de actividad y contador de aperturas
+
+| Ubicación | Control |
+|---|---|
+| **Reloj de cabecera** | `Configuración → SISTEMA → Mostrar reloj digital en la barra superior` (`Muestra la hora digital en la cabecera junto a los monitores de CPU y RAM`) |
+| **Tiempo de actividad en el pie** | `Mostrar tiempo de actividad en el pie` (`Tiempo de actividad del sistema`, tooltip `Tiempo de actividad del sistema`) |
+| **Aperturas en el pie** | `Mostrar contador de aperturas en el pie` (`Aperturas en las últimas 24 horas`) |
+| **Fecha y hora en el pie** | `Mostrar fecha y hora en el pie` (`Fecha actual`); un clic abre el Programador de tareas |
+
+Cada segmento del pie también se puede ocultar con clic derecho (`Ocultar tiempo de actividad` / `Ocultar contador de aperturas` / `Ocultar fecha y hora`, además de `Ajustes del pie...`).
+
+### Diagnóstico
+`Acerca de → Copiar diagnóstico` (`Diagnóstico copiado`) copia información del entorno y la versión para los informes de errores. El comando `sys` de Cyber Terminal muestra CPU / RAM / tiempo de actividad en línea.

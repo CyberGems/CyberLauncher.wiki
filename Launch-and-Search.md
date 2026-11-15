@@ -1,3 +1,5 @@
+**English** · [Español](Launch-and-Search-es)
+
 # Launch & Search
 
 CyberLauncher provides instant application launching with fuzzy search, system-wide file indexing, and multiple launch modes (Launcher / System / Terminal).

@@ -1,3 +1,5 @@
+**English** · [Español](Activation-es)
+
 # Activation
 
 CyberLauncher offers multiple ways to summon the launcher: global shortcut, per-app shortcuts, hot corners, multi-monitor support, and the system tray.
