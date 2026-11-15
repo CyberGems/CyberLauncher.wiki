@@ -2,7 +2,7 @@
 
 # Keyboard Shortcuts
 
-Complete reference for CyberLauncher shortcuts, verified against v1.10.0 (`src/App.tsx` key handlers + `search_nav_hint`).
+Complete reference for CyberLauncher shortcuts, verified against v1.15.0 (`src/App.tsx` key handlers + `search_nav_hint`).
 
 General rule: `Ctrl` below also works as `Cmd` where applicable; numpad digits work for number shortcuts.
 
@@ -13,7 +13,7 @@ General rule: `Ctrl` below also works as `Cmd` where applicable; numpad digits w
 | Shortcut | Action | Configurable |
 |---|---|---|
 | **Alt+Shift+L** | Toggle launcher | Yes (`Settings → GENERAL → TOGGLE ACTIVATION SHORTCUT`) |
-| **Ctrl+Alt+B** | Open CyberBot command prompt | Yes (`Settings → CYBERBOT → CYBERBOT SHORTCUT`) |
+| **Alt+Shift+B** | Open CyberBot command prompt | Yes (`Settings → CYBERBOT → CYBERBOT SHORTCUT`) |
 | **Per-app hotkey** | Launch that specific app from anywhere | Yes, per shortcut (Add / Edit drawer → hotkey field, registered via `globalShortcut`) |
 
 Examples: `Alt+Shift+C` → Chrome, `Alt+Shift+V` → VS Code, `Alt+Shift+T` → Terminal.

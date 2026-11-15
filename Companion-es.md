@@ -12,7 +12,7 @@ El avatar usa reflejos sutiles y reacciones alternadas de enfoque y escaneo al p
 
 ## Paleta rápida interactiva de comandos
 
-Al hacer clic en CyberBot o pulsar el atajo global (**Ctrl+Alt+B**, configurable en Configuración) aparece una paleta rápida de comandos anclada justo encima del compañero. Permite buscar acciones del lanzador, abrir apps, ejecutar controles de energía o acceder a los ajustes, con ordenación inteligente, insignias de atajos y chips resaltados.
+Al hacer clic en CyberBot o pulsar el atajo global (**Alt+Shift+B**, configurable en Configuración) aparece una paleta rápida de comandos anclada justo encima del compañero. Permite buscar acciones del lanzador, abrir apps, ejecutar controles de energía o acceder a los ajustes, con ordenación inteligente, insignias de atajos y chips resaltados.
 
 ## Nombre y preferencias
 
@@ -46,7 +46,7 @@ Text appears progressively with a typing caret; the chest equalizer runs while t
 
 ### Interactive command prompt
 
-Clicking CyberBot or pressing the global shortcut (**Ctrl+Alt+B**, configurable in Settings) summons a sleek command prompt anchored right above the companion. Search launcher actions, launch apps, trigger power controls, or access settings with smart ranking, hotkey badges, and chip highlights.
+Clicking CyberBot or pressing the global shortcut (**Alt+Shift+B**, configurable in Settings) summons a sleek command prompt anchored right above the companion. Search launcher actions, launch apps, trigger power controls, or access settings with smart ranking, hotkey badges, and chip highlights.
 
 ### Names and preferences
 

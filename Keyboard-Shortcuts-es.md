@@ -2,7 +2,7 @@
 
 # Atajos de teclado
 
-Referencia completa de los atajos de CyberLauncher, verificada contra v1.10.0 (manejadores de teclas de `src/App.tsx` + `search_nav_hint`).
+Referencia completa de los atajos de CyberLauncher, verificada contra v1.15.0 (manejadores de teclas de `src/App.tsx` + `search_nav_hint`).
 
 Regla general: `Ctrl` también funciona como `Cmd` donde procede; los dígitos del teclado numérico sirven para los atajos numéricos.
 
@@ -13,7 +13,7 @@ Regla general: `Ctrl` también funciona como `Cmd` donde procede; los dígitos d
 | Atajo | Acción | Configurable |
 |---|---|---|
 | **Alt+Shift+L** | Muestra u oculta el lanzador | Sí (`Configuración → GENERAL → ATAJO DE ACTIVACIÓN`) |
-| **Ctrl+Alt+B** | Abre la paleta de comandos de CyberBot | Sí (`Configuración → CYBERBOT → ATAJO DE CYBERBOT`) |
+| **Alt+Shift+B** | Abre la paleta de comandos de CyberBot | Sí (`Configuración → CYBERBOT → ATAJO DE CYBERBOT`) |
 | **Atajo por app** | Abre esa app concreta desde cualquier lugar | Sí, por acceso (panel Añadir / Editar → campo de atajo, registrado mediante `globalShortcut`) |
 
 Ejemplos: `Alt+Shift+C` → Chrome, `Alt+Shift+V` → VS Code, `Alt+Shift+T` → Terminal.
