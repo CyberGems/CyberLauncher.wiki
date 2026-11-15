@@ -92,13 +92,14 @@ Each record shows icon, name, **PATH**, relative **TIME** (`Just now`, `{m}m ago
 
 ## System Power Hub
 
-Located in the footer, the Power Hub provides direct access to core system power commands with a safety confirmation modal:
+Located in the footer, the Power Hub provides direct access to core system power commands:
 - **Shutdown**: Powered off cleanly via system commands
 - **Restart**: Safely reboot your computer
 - **Sleep**: Put system into low-power standby
+- **Sign out**: Close the current Windows session
 - **Lock**: Instantly lock Windows workstation
 
-Each power action prompts a **10-second cancelable countdown** with immediate execution or cancel options to prevent accidental clicks.
+Each action opens a scheduling modal to **apply immediately or after a delay** (`5 / 10 / 15 / 30 / 60 minutes`), with an optional force-close of running apps for shutdown, restart, and sign-out. Scheduled actions show a floating countdown chip with **Apply now** and **Cancel** buttons; the countdown is saved in the configuration, so it pauses while CyberLauncher is closed and resumes on the next launch (expired schedules are cancelled, never fired on startup).
 
 ---
 

@@ -92,13 +92,14 @@ Cada registro muestra icono, nombre, **RUTA**, **TIEMPO** relativo (`Ahora mismo
 
 ## Centro de energía del sistema
 
-Situado en el pie, el Centro de energía da acceso directo a los comandos básicos de energía con un modal de confirmación de seguridad:
+Situado en el pie, el Centro de energía da acceso directo a los comandos básicos de energía:
 - **Apagar**: apagado limpio mediante comandos del sistema
 - **Reiniciar**: reinicio seguro del equipo
 - **Suspender**: pone el sistema en espera de bajo consumo
+- **Cerrar sesión**: cierra la sesión actual de Windows
 - **Bloquear**: bloquea al instante la sesión de Windows
 
-Cada acción de energía abre una **cuenta atrás cancelable de 10 segundos**, con opciones de ejecución inmediata o cancelación para evitar clics accidentales.
+Cada acción abre un modal de programación para **aplicarla de inmediato o tras un retardo** (`5 / 10 / 15 / 30 / 60 minutos`), con cierre forzado opcional de apps en apagado, reinicio y cierre de sesión. Las acciones programadas muestran un chip flotante de cuenta atrás con botones **Aplicar ahora** y **Cancelar**; la cuenta atrás se guarda en la configuración, así que se pausa al cerrar CyberLauncher y se reanuda en la siguiente apertura (las programaciones vencidas se cancelan, nunca se disparan al arrancar).
 
 ---
 
