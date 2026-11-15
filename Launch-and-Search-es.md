@@ -2,15 +2,14 @@
 
 # Lanzamiento y búsqueda
 
-CyberLauncher ofrece apertura instantánea de aplicaciones con búsqueda difusa, indexación de archivos en todo el sistema y varios modos de lanzamiento (Lanzador / Sistema / Terminal).
+CyberLauncher ofrece apertura instantánea de aplicaciones con búsqueda difusa, indexación de archivos en todo el sistema y dos alcances de búsqueda (Cyber / Sistema).
 
-Las pistas del cuadro de búsqueda rotan automáticamente:
+El texto de ayuda del cuadro de búsqueda refleja el alcance activo; `Tab` alterna entre ellos:
 
-| Modo | Texto de ayuda | Pista |
+| Alcance | Texto de ayuda | Alternar alcance |
 |---|---|---|
-| Lanzador (normal) | `Buscar en CyberLauncher...` | `'>' Terminal  •  [Tab] Sistema` |
-| Sistema (`Tab`) | `Buscar en todo el sistema...` | `[Tab] Volver al Lanzador` |
-| Terminal (`>`) | `Escribe un comando... (dir, sys, help)` | `[Intro] Ejecutar  •  [Esc] Salir` |
+| Lanzador (Cyber) | `Buscar en CyberLauncher...` | `Tab` pasa a la búsqueda de Sistema |
+| Sistema | `Buscar en todo el sistema...` | `Tab` vuelve a la búsqueda del Lanzador |
 
 Navegación: `↑↓ navegar  ·  ←→ menú  ·  Ctrl+←/→ filtrar  ·  Intro abrir  ·  Esc cierra el menú`.
 
@@ -118,44 +117,29 @@ CyberLauncher detecta apps UWP / MSIX (`Configuración → ESCÁNER WS`):
 
 ---
 
-## Cyber Terminal (modo consola)
+## Cyber Terminal
 
-Escribe `>` en el cuadro de búsqueda para entrar en el modo Terminal (`Escribe un comando... (dir, sys, help)`). También está disponible en `Más opciones (⋯) → Cyber Terminal`.
+Abre una sesión real de PowerShell / CMD dentro del panel. Ábrela con `Ctrl+J`, el botón de terminal de la barra superior, `Más opciones (⋯) → Cyber Terminal` o la Paleta de comandos (`Ctrl+K`). Ciérrala con `Ctrl+J` de nuevo o con `Alt+Q`.
 
-### Comandos de shell
-- Directorio de trabajo (CWD) persistente entre comandos
-- Motor de doble shell: **PowerShell** / **CMD** intercambiables
-- Ejecuta cualquier comando de shell, script por lotes o comando del sistema de Windows
-- Navegación `cd` corregida (`cd ..`, `cd C:\ruta`, `D:`), con el prompt separado de la salida
-
-### Comandos integrados
-Escribe `help` dentro de la terminal para ver la lista interactiva:
-```
-help     — Muestra la ayuda interactiva de comandos
-clear    — Borra los registros de pantalla
-cd       — Cambia de carpeta (p. ej. cd .., cd C:\ruta, D:)
-explorer — Abre el Explorador de Windows en la carpeta actual
-wt       — Abre Windows Terminal / PowerShell externo en la ruta activa
-sys      — Muestra métricas del sistema (CPU, RAM, tiempo de actividad)
-apps     — Muestra el recuento y resumen de accesos configurados
-dir      — Lista el contenido del directorio
-```
+### Sesiones
+- Sesiones PTY persistentes con shells reales: **PowerShell** / **CMD**, intercambiables desde la barra o con `Alt+1` / `Alt+2`
+- Todo lo que escribes va al shell: comandos nativos, argumentos, tuberías, scripts por lotes y programas interactivos
+- Historial nativo del shell con `↑` / `↓`
+- `Alt+I` interrumpe el comando en primer plano (como `Ctrl+C`)
+- `Alt+C` / `Alt+V` copiar / pegar; `Ctrl+Shift+C` / `Ctrl+Shift+V` copiar selección / pegar
+- `Alt+O` abre la carpeta de la sesión en el Explorador; `Alt+E` abre una terminal externa en la carpeta actual
+- `Alt+L` limpia la pantalla; `Alt+R` reinicia una sesión finalizada
+- `Esc` envía Escape al shell
 
 ### Ejemplos
 ```
-> notepad
-> calc
-> dir
-> sys
-> help
+notepad
+calc
+dir
+git status
 ```
 
-### Funciones
-- Historial de comandos con las flechas `↑/↓`
-- Botones `COPIAR SALIDA`, `LIMPIAR PANTALLA` y de finalización de proceso
-- Botón `Abrir terminal externa (wt)`
-- `[Intro] Ejecutar  •  [Esc] Salir` (`Retroceso` con la entrada vacía también sale)
-- Gestión de errores con respuesta al usuario
+Se ejecutan exactamente igual que en una ventana independiente de PowerShell o CMD.
 
 ---
 

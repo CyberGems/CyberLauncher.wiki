@@ -30,8 +30,8 @@ Fuzzy search matches results even with imperfect typing. For example, "chr" matc
 ### Can I launch UWP (Windows Store) apps?
 Yes. CyberLauncher scans for UWP / MSIX apps, extracts clean icons from manifests, and launches them via AUMID. Go to `Settings → WS SCANNER → SCAN WINDOWS STORE`, then **IMPORT**. See [Launch & Search](Launch-and-Search).
 
-### What is Cyber Terminal (Console Mode)?
-Type `>` in the search box to execute shell commands directly (persistent directory, PowerShell/CMD engines, history with `↑/↓`). Built-ins: `help, clear, cd, explorer, wt, sys, apps, dir`. For example, `> notepad` opens Notepad. See [Launch & Search](Launch-and-Search).
+### What is Cyber Terminal?
+Open a real PowerShell or CMD session inside the panel with `Ctrl+J` (also the top-bar terminal button, `More options (⋯) → Cyber Terminal`, or the Command Palette). It is a persistent PTY session: native shell history (`↑/↓`), shell switching (`Alt+1` / `Alt+2`), and full support for interactive programs. For example, typing `notepad` opens Notepad. See [Launch & Search](Launch-and-Search).
 
 ### Can I run apps as administrator?
 Yes, for executables only (`.exe`, `.bat`, `.cmd`, `.ps1`, `.msi`, `.lnk`). Right-click a result → Run as administrator, or set the per-app admin switch in the Add / Edit drawer. A UAC prompt confirms elevation.

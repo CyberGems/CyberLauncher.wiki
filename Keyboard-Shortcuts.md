@@ -29,6 +29,7 @@ Examples: `Alt+Shift+C` → Chrome, `Alt+Shift+V` → VS Code, `Alt+Shift+T` →
 | **Ctrl+B** | Toggle right sidebar (collapse / expand most-used panel) |
 | **Ctrl+,** | Open Settings modal |
 | **Ctrl+.** | Open More options menu |
+| **F10** | Toggle More options menu |
 | **Ctrl+P** | Toggle Always on Top (pin / unpin) |
 | **Ctrl+M** | Minimize / Hide to tray |
 | **F1** | Open About dialog |
@@ -47,7 +48,7 @@ Examples: `Alt+Shift+C` → Chrome, `Alt+Shift+V` → VS Code, `Alt+Shift+T` →
 | **Esc** | Close menu first, then clear search, then hide launcher (priority chain) |
 | **Tab** | Enter System search (`Search system-wide...`); press again to return to Launcher |
 | **Ctrl+F** | Focus search box and select its contents |
-| **Backspace** | Delete character; on empty terminal input, exits terminal mode |
+| **Backspace** | Delete character; while Cyber Terminal is open, keys are sent to the shell |
 
 In-search hint: `↑↓ navigate  ·  ←→ menu  ·  Ctrl+←/→ filter  ·  Enter open  ·  Esc closes menu`.
 
@@ -79,16 +80,25 @@ In-search hint: `↑↓ navigate  ·  ←→ menu  ·  Ctrl+←/→ filter  ·  
 
 ---
 
-## Cyber Terminal (`>`)
+## Cyber Terminal (Ctrl+J)
 
 | Shortcut | Action |
 |---|---|
-| **>** (first character) | Enter terminal mode (`Type a command... (dir, sys, help)`) |
-| **Enter** | Execute command |
-| **↑ / ↓** | Cycle command history (persisted, up to 100, no consecutive duplicates) |
-| **Esc** or **Backspace** (empty) | Exit terminal mode |
+| **Ctrl+J** | Open / close Cyber Terminal (also: top-bar terminal button, `More options (⋯) → Cyber Terminal`, or Command Palette) |
+| **Enter** | Send the command line to the active shell |
+| **↑ / ↓** | Cycle the shell's own command history |
+| **Alt+1 / Alt+2** | Switch to PowerShell / CMD |
+| **Alt+I** | Interrupt the foreground command (Ctrl+C) |
+| **Alt+C / Alt+V** | Copy / paste |
+| **Ctrl+Shift+C / Ctrl+Shift+V** | Copy selection / paste |
+| **Alt+O** | Open the session folder in Explorer |
+| **Alt+E** | Open an external terminal in the current folder |
+| **Alt+L** | Clear the screen |
+| **Alt+R** | Restart an exited session |
+| **Alt+Q** | Close Cyber Terminal |
+| **Esc** | Send Escape to the shell |
 
-Built-ins: `help, clear, cd, explorer, wt, sys, apps, dir`, see [Launch & Search](Launch-and-Search).
+Everything you type goes to a real PowerShell / CMD session (PTY). See [Launch & Search](Launch-and-Search).
 
 ---
 

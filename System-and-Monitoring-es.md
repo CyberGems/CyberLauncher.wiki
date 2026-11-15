@@ -70,7 +70,7 @@ Notas:
 - Abrir apps de trabajo tras un retardo
 - Ejecutar comandos de consola con temporizador
 - Abrir apps de reuniones antes de una llamada
-- Ejecuciones retardadas de `dir` / `sys` / scripts mediante comandos de Cyber Terminal
+- Ejecuciones retardadas de comandos del shell o scripts mediante Cyber Terminal
 
 ---
 
@@ -133,4 +133,4 @@ Las tareas programadas y las cuentas atrás inminentes cuentan con avisos superp
 Cada segmento del pie también se puede ocultar con clic derecho (`Ocultar tiempo de actividad` / `Ocultar contador de aperturas` / `Ocultar fecha y hora`, además de `Ajustes del pie...`).
 
 ### Diagnóstico
-`Acerca de → Copiar diagnóstico` (`Diagnóstico copiado`) copia información del entorno y la versión para los informes de errores. El comando `sys` de Cyber Terminal muestra CPU / RAM / tiempo de actividad en línea.
+`Acerca de → Copiar diagnóstico` (`Diagnóstico copiado`) copia información del entorno y la versión para los informes de errores. El HUD del sistema (`Ctrl+H`) muestra el uso de CPU, RAM y disco en línea, y el pie puede mostrar el tiempo de actividad del sistema.

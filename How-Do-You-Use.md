@@ -66,13 +66,13 @@ Learn more: [Organization](Organization)
 
 ## 5. Run quick commands without opening a terminal
 
-You need `notepad`, a folder listing, or a quick system check.
+You need `notepad`, a folder listing, or a quick shell command.
 
-1. Open CyberLauncher and type `>` to enter Terminal mode.
-2. Type something like `notepad`, `calc`, `dir`, or `sys` for system metrics.
+1. Open Cyber Terminal with `Ctrl+J` (or `More options (⋯) → Cyber Terminal`).
+2. Type something like `notepad`, `calc`, or `dir`; it goes to the real PowerShell / CMD session.
 3. Press **Enter** to run it. Use up and down arrows to repeat previous commands.
 
-Tip: `help` inside the terminal shows every built-in command.
+Tip: `Alt+1` / `Alt+2` switch between PowerShell and CMD; `Alt+Q` closes the terminal.
 
 Learn more: [Launch & Search](Launch-and-Search)
 

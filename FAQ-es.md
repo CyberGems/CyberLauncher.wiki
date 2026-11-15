@@ -30,8 +30,8 @@ La búsqueda difusa encuentra resultados incluso si escribes de forma imperfecta
 ### ¿Puedo abrir apps UWP (Windows Store)?
 Sí. CyberLauncher detecta apps UWP / MSIX, extrae iconos limpios de los manifiestos y las abre mediante AUMID. Ve a `Configuración → ESCÁNER WS → ESCANEAR WINDOWS STORE` y después pulsa **IMPORTAR**. Consulta [Lanzamiento y búsqueda](Launch-and-Search-es).
 
-### ¿Qué es Cyber Terminal (modo consola)?
-Escribe `>` en el cuadro de búsqueda para ejecutar comandos de shell directamente (directorio persistente, motores PowerShell/CMD, historial con `↑/↓`). Integrados: `help, clear, cd, explorer, wt, sys, apps, dir`. Por ejemplo, `> notepad` abre el Bloc de notas. Consulta [Lanzamiento y búsqueda](Launch-and-Search-es).
+### ¿Qué es Cyber Terminal?
+Abre una sesión real de PowerShell o CMD dentro del panel con `Ctrl+J` (también el botón de terminal de la barra superior, `Más opciones (⋯) → Cyber Terminal` o la Paleta de comandos). Es una sesión PTY persistente: historial nativo del shell (`↑/↓`), cambio de shell (`Alt+1` / `Alt+2`) y soporte completo de programas interactivos. Por ejemplo, escribir `notepad` abre el Bloc de notas. Consulta [Lanzamiento y búsqueda](Launch-and-Search-es).
 
 ### ¿Puedo ejecutar apps como administrador?
 Sí, solo para ejecutables (`.exe`, `.bat`, `.cmd`, `.ps1`, `.msi`, `.lnk`). Clic derecho en un resultado → Ejecutar como administrador, o activa el interruptor de administrador por app en el panel Añadir / Editar. Un aviso de UAC confirma la elevación.

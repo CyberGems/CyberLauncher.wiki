@@ -70,7 +70,7 @@ Notes:
 - Launch work apps after a delay
 - Run console commands on a timer
 - Open meeting apps before calls
-- Delayed `dir` / `sys` / script runs via Cyber Terminal commands
+- Delayed shell commands or script runs via Cyber Terminal
 
 ---
 
@@ -133,4 +133,4 @@ Scheduled tasks and imminent countdowns feature dedicated desktop overlay alerts
 Each footer segment can also be hidden via right-click (`Hide system uptime` / `Hide launch counter` / `Hide date and time`, plus `Footer settings...`).
 
 ### Diagnostics
-`About → Copy diagnostics` (`Diagnostics copied`) copies environment + version info for bug reports. The Cyber Terminal `sys` command prints CPU / RAM / uptime inline.
+`About → Copy diagnostics` (`Diagnostics copied`) copies environment + version info for bug reports. The System HUD (`Ctrl+H`) shows CPU, RAM and disk usage inline, and the footer can display system uptime.

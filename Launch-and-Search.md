@@ -2,15 +2,14 @@
 
 # Launch & Search
 
-CyberLauncher provides instant application launching with fuzzy search, system-wide file indexing, and multiple launch modes (Launcher / System / Terminal).
+CyberLauncher provides instant application launching with fuzzy search, system-wide file indexing, and two search scopes (Cyber / System).
 
-Search-box hints rotate automatically:
+The search box placeholder reflects the active scope; `Tab` toggles between them:
 
-| Mode | Placeholder | Hint |
+| Scope | Placeholder | Scope toggle |
 |---|---|---|
-| Launcher (normal) | `Search in CyberLauncher...` | `'>' Terminal  •  [Tab] System` |
-| System (`Tab`) | `Search system-wide...` | `[Tab] Return to Launcher` |
-| Terminal (`>`) | `Type a command... (dir, sys, help)` | `[Enter] Execute  •  [Esc] Exit` |
+| Launcher (Cyber) | `Search in CyberLauncher...` | `Tab` switches to System search |
+| System | `Search system-wide...` | `Tab` returns to Launcher search |
 
 Navigation: `↑↓ navigate  ·  ←→ menu  ·  Ctrl+←/→ filter  ·  Enter open  ·  Esc closes menu`.
 
@@ -118,44 +117,29 @@ CyberLauncher scans for UWP / MSIX apps (`Settings → WS SCANNER`):
 
 ---
 
-## Cyber Terminal (Console Mode)
+## Cyber Terminal
 
-Type `>` in the search box to enter Terminal mode (`Type a command... (dir, sys, help)`). Also available from `More options (⋯) → Cyber Terminal`.
+Open a real PowerShell / CMD session inside the panel. Open it with `Ctrl+J`, the top-bar terminal button, `More options (⋯) → Cyber Terminal`, or the Command Palette (`Ctrl+K`). Close it with `Ctrl+J` again or `Alt+Q`.
 
-### Shell Commands
-- Persistent working directory (CWD) across commands
-- Dual shell engine: **PowerShell** / **CMD** switchable
-- Execute any shell command, batch script, or Windows system command
-- `cd` navigation fixed (`cd ..`, `cd C:\ruta`, `D:`), prompt decoupled from output
-
-### Built-in Commands
-Type `help` inside the terminal for the interactive list:
-```
-help     — Show interactive command help
-clear    — Clear screen logs
-cd       — Change folder (e.g. cd .., cd C:\ruta, D:)
-explorer — Open Windows Explorer in current folder
-wt       — Open external Windows Terminal / PowerShell in active path
-sys      — Show system metrics (CPU, RAM, Uptime)
-apps     — Show configured shortcut count and summary
-dir      — List directory contents
-```
+### Sessions
+- Persistent PTY sessions with real shells: **PowerShell** / **CMD**, switchable from the toolbar or with `Alt+1` / `Alt+2`
+- Everything typed goes to the shell: native commands, arguments, pipes, batch scripts, and interactive programs
+- Native shell history with `↑` / `↓`
+- `Alt+I` interrupts the foreground command (like `Ctrl+C`)
+- `Alt+C` / `Alt+V` copy / paste; `Ctrl+Shift+C` / `Ctrl+Shift+V` copy selection / paste
+- `Alt+O` opens the session folder in Explorer; `Alt+E` opens an external terminal in the current folder
+- `Alt+L` clears the screen; `Alt+R` restarts an exited session
+- `Esc` sends Escape to the shell
 
 ### Examples
 ```
-> notepad
-> calc
-> dir
-> sys
-> help
+notepad
+calc
+dir
+git status
 ```
 
-### Features
-- Command history with `↑/↓` arrows
-- `COPY OUTPUT`, `CLEAR SCREEN`, kill-process button
-- `Open external terminal (wt)` button
-- `[Enter] Execute  •  [Esc] Exit` (`Backspace` on empty input also exits)
-- Error handling with feedback
+These run exactly as they would in a standalone PowerShell or CMD window.
 
 ---
 

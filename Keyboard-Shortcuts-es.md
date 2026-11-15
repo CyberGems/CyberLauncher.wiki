@@ -29,6 +29,7 @@ Ejemplos: `Alt+Shift+C` → Chrome, `Alt+Shift+V` → VS Code, `Alt+Shift+T` →
 | **Ctrl+B** | Alterna la barra lateral derecha (pliega / despliega el panel de más usados) |
 | **Ctrl+,** | Abre el modal de Configuración |
 | **Ctrl+.** | Abre el menú Más opciones |
+| **F10** | Alterna el menú Más opciones |
 | **Ctrl+P** | Alterna Siempre encima (anclar / desanclar) |
 | **Ctrl+M** | Minimiza / oculta en la bandeja |
 | **F1** | Abre el diálogo Acerca de |
@@ -47,7 +48,7 @@ Ejemplos: `Alt+Shift+C` → Chrome, `Alt+Shift+V` → VS Code, `Alt+Shift+T` →
 | **Esc** | Cierra primero el menú, después borra la búsqueda y por último oculta el lanzador (cadena de prioridad) |
 | **Tab** | Entra en la búsqueda de Sistema (`Buscar en todo el sistema...`); púlsalo de nuevo para volver al Lanzador |
 | **Ctrl+F** | Enfoca el cuadro de búsqueda y selecciona su contenido |
-| **Retroceso** | Borra un carácter; con la entrada de terminal vacía, sale del modo Terminal |
+| **Retroceso** | Borra un carácter; con Cyber Terminal abierta, las teclas van al shell |
 
 Pista durante la búsqueda: `↑↓ navegar  ·  ←→ menú  ·  Ctrl+←/→ filtrar  ·  Intro abrir  ·  Esc cierra el menú`.
 
@@ -79,16 +80,25 @@ Pista durante la búsqueda: `↑↓ navegar  ·  ←→ menú  ·  Ctrl+←/→ 
 
 ---
 
-## Cyber Terminal (`>`)
+## Cyber Terminal (Ctrl+J)
 
 | Atajo | Acción |
 |---|---|
-| **>** (primer carácter) | Entra en modo Terminal (`Escribe un comando... (dir, sys, help)`) |
-| **Intro** | Ejecuta el comando |
-| **↑ / ↓** | Recorre el historial de comandos (persistente, hasta 100, sin duplicados consecutivos) |
-| **Esc** o **Retroceso** (vacío) | Sale del modo Terminal |
+| **Ctrl+J** | Abre / cierra Cyber Terminal (también: botón de terminal de la barra superior, `Más opciones (⋯) → Cyber Terminal` o la Paleta de comandos) |
+| **Intro** | Envía la línea de comandos al shell activo |
+| **↑ / ↓** | Recorre el historial propio del shell |
+| **Alt+1 / Alt+2** | Cambia a PowerShell / CMD |
+| **Alt+I** | Interrumpe el comando en primer plano (Ctrl+C) |
+| **Alt+C / Alt+V** | Copiar / pegar |
+| **Ctrl+Shift+C / Ctrl+Shift+V** | Copiar selección / pegar |
+| **Alt+O** | Abre la carpeta de la sesión en el Explorador |
+| **Alt+E** | Abre una terminal externa en la carpeta actual |
+| **Alt+L** | Limpia la pantalla |
+| **Alt+R** | Reinicia una sesión finalizada |
+| **Alt+Q** | Cierra Cyber Terminal |
+| **Esc** | Envía Escape al shell |
 
-Integrados: `help, clear, cd, explorer, wt, sys, apps, dir`; consulta [Lanzamiento y búsqueda](Launch-and-Search-es).
+Todo lo que escribes va a una sesión real de PowerShell / CMD (PTY). Consulta [Lanzamiento y búsqueda](Launch-and-Search-es).
 
 ---
 
