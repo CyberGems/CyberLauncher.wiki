@@ -20,8 +20,8 @@ Here you can learn about the functions and detailed usage of CyberLauncher.
 
 | Feature | Description |
 |---|---|
-| **Launch & Search** | Fuzzy search, system-wide file indexing, UWP / MSIX support (AUMID), Cyber Terminal (`>`), Command Palette (`Ctrl+K`) |
-| **Organization** | Color-coded categories, `All Items` view, collapsible sidebar rail (`Ctrl+B`), collapsible favorites bar, taskbar pins, Most Used / Most Recent history, drag-to-reorder |
+| **Launch & Search** | Fuzzy search, system-wide file indexing, UWP / MSIX support (AUMID), Cyber Terminal (`Ctrl+J`), Command Palette (`Ctrl+K`) |
+| **Organization** | Color-coded categories, `All Items` view, collapsible sidebar rail (`Ctrl+Shift+B`), collapsible favorites bar, taskbar pins, Most Used / Most Recent history, drag-to-reorder |
 | **Activation** | Customizable global shortcut (`Alt+Shift+L` by default), hot corners, multi-monitor (`Follow cursor`), optional auto-hide on blur |
 | **System & Monitoring** | Real-time RAM / CPU / disk HUD, storage-drives HUD, system power hub with safety countdown, execution history |
 | **Companion** | CyberBot's animated messages, launch feedback, system notices, tips, quiet hours, and backup banners |
