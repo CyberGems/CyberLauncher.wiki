@@ -99,7 +99,7 @@ Situado en el pie, el Centro de energía da acceso directo a los comandos básic
 - **Cerrar sesión**: cierra la sesión actual de Windows
 - **Bloquear**: bloquea al instante la sesión de Windows
 
-Cada acción abre un modal de programación para **aplicarla de inmediato o tras un retardo** (`5 / 10 / 15 / 30 / 60 minutos`), con cierre forzado opcional de apps en apagado, reinicio y cierre de sesión. Las acciones programadas muestran un chip flotante de cuenta atrás con botones **Aplicar ahora** y **Cancelar**; la cuenta atrás se guarda en la configuración, así que se pausa al cerrar CyberLauncher y se reanuda en la siguiente apertura (las programaciones vencidas se cancelan, nunca se disparan al arrancar).
+Cada acción abre un modal de programación (cerrable con su X de la esquina) para **aplicarla de inmediato o tras un retardo** — con presets de `5 / 10 / 15 / 30 minutos` y un campo de minutos personalizados — junto al cierre forzado opcional de apps en apagado, reinicio y cierre de sesión. Las acciones programadas muestran un chip flotante de cuenta atrás con botones **Aplicar ahora** y **Cancelar**; la cuenta atrás se guarda en la configuración, así que se pausa al cerrar CyberLauncher y se reanuda en la siguiente apertura (las programaciones vencidas se cancelan, nunca se disparan al arrancar). Al ocultar la ventana en la bandeja con una programación pendiente, Windows muestra un aviso recordando que la cuenta atrás sigue corriendo.
 
 ---
 

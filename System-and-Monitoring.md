@@ -99,7 +99,7 @@ Located in the footer, the Power Hub provides direct access to core system power
 - **Sign out**: Close the current Windows session
 - **Lock**: Instantly lock Windows workstation
 
-Each action opens a scheduling modal to **apply immediately or after a delay** (`5 / 10 / 15 / 30 / 60 minutes`), with an optional force-close of running apps for shutdown, restart, and sign-out. Scheduled actions show a floating countdown chip with **Apply now** and **Cancel** buttons; the countdown is saved in the configuration, so it pauses while CyberLauncher is closed and resumes on the next launch (expired schedules are cancelled, never fired on startup).
+Each action opens a scheduling modal (closable with its corner X) to **apply immediately or after a delay** — presets of `5 / 10 / 15 / 30 minutes` plus a custom minutes field — with an optional force-close of running apps for shutdown, restart, and sign-out. Scheduled actions show a floating countdown chip with **Apply now** and **Cancel** buttons; the countdown is saved in the configuration, so it pauses while CyberLauncher is closed and resumes on the next launch (expired schedules are cancelled, never fired on startup). Hiding the window to the tray with a pending schedule raises a Windows notification reminding you that the countdown keeps running.
 
 ---
 
