@@ -34,7 +34,7 @@ Yes. CyberLauncher scans for UWP / MSIX apps, extracts clean icons from manifest
 Open a real PowerShell or CMD session inside the panel with `Ctrl+J` (also the top-bar terminal button, `More options (⋯) → Cyber Terminal`, or the Command Palette). It is a persistent PTY session: native shell history (`↑/↓`), shell switching (`Alt+1` / `Alt+2`), and full support for interactive programs. For example, typing `notepad` opens Notepad. See [Launch & Search](Launch-and-Search).
 
 ### Can I run apps as administrator?
-Yes, for executables only (`.exe`, `.bat`, `.cmd`, `.ps1`, `.msi`, `.lnk`). Right-click a result → Run as administrator, or set the per-app admin switch in the Add / Edit drawer. A UAC prompt confirms elevation.
+Yes, for executables only (`.exe`, `.bat`, `.cmd`, `.ps1`, `.msi`, `.lnk`). Hover an executable result in system search and click the shield button that appears, or set the per-app admin switch in the Add / Edit drawer. A UAC prompt confirms elevation.
 
 ### How do I add custom files or folders?
 Drag and drop `.exe` or `.lnk` files from Explorer onto the launcher (`DROP TO ADD APP`). Folders cannot be added by drag & drop; authorize them under `Settings → SEARCH ENGINE → AUTHORIZED DIRECTORIES TO INDEX`. See [Organization](Organization).

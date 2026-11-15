@@ -34,7 +34,7 @@ Sí. CyberLauncher detecta apps UWP / MSIX, extrae iconos limpios de los manifie
 Abre una sesión real de PowerShell o CMD dentro del panel con `Ctrl+J` (también el botón de terminal de la barra superior, `Más opciones (⋯) → Cyber Terminal` o la Paleta de comandos). Es una sesión PTY persistente: historial nativo del shell (`↑/↓`), cambio de shell (`Alt+1` / `Alt+2`) y soporte completo de programas interactivos. Por ejemplo, escribir `notepad` abre el Bloc de notas. Consulta [Lanzamiento y búsqueda](Launch-and-Search-es).
 
 ### ¿Puedo ejecutar apps como administrador?
-Sí, solo para ejecutables (`.exe`, `.bat`, `.cmd`, `.ps1`, `.msi`, `.lnk`). Clic derecho en un resultado → Ejecutar como administrador, o activa el interruptor de administrador por app en el panel Añadir / Editar. Un aviso de UAC confirma la elevación.
+Sí, solo para ejecutables (`.exe`, `.bat`, `.cmd`, `.ps1`, `.msi`, `.lnk`). Pasa el cursor sobre un resultado ejecutable de la búsqueda del sistema y pulsa el botón de escudo que aparece, o activa el interruptor de administrador por app en el panel Añadir / Editar. Un aviso de UAC confirma la elevación.
 
 ### ¿Cómo añado archivos o carpetas personalizados?
 Arrastra y suelta archivos `.exe` o `.lnk` del Explorador sobre el lanzador (`SUELTA PARA AÑADIR APP`). Las carpetas no se pueden añadir arrastrando; autorízalas en `Configuración → MOTOR DE BÚSQUEDA → DIRECTORIOS AUTORIZADOS PARA INDEXAR`. Consulta [Organización](Organization-es).

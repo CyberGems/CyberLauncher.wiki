@@ -54,7 +54,7 @@ A medida que escribes en el cuadro de búsqueda:
 
 ### Ejecutar como administrador
 Abre apps con privilegios elevados (solo ejecutables):
-- Acción de menú contextual **Ejecutar como administrador**, disponible solo para tipos ejecutables (`.exe`, `.bat`, `.cmd`, `.ps1`, `.msi`, `.lnk`), nunca para carpetas
+- Sitúa el cursor sobre un resultado ejecutable de la búsqueda del sistema (`.exe`, `.bat`, `.cmd`, `.ps1`, `.msi`, `.lnk`) y pulsa el botón de **escudo** que aparece
 - O configura el modo administrador por app con el interruptor ámbar del panel Añadir / Editar
 - Aparece el aviso de UAC para confirmar
 

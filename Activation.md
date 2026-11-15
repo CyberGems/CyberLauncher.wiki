@@ -34,7 +34,8 @@ Any shortcut can have its own system-wide hotkey:
 ### How Hot Corners Work
 Move your cursor into an enabled screen corner to summon the launcher:
 - No keyboard required
-- Detection is restricted to the active monitor (v1.9.x)
+- Detection is restricted to the active monitor
+- Smart full-screen suppression: corners on a monitor playing a full-screen video or game are ignored (`Disable in full screen` setting), while other monitors keep responding normally
 - Stabilized activation with safe re-hide (no accidental toggling)
 
 ### Configuration (`Settings → GENERAL → SCREEN CORNER HOTSPOTS ACTIVATION`)
@@ -42,8 +43,9 @@ Move your cursor into an enabled screen corner to summon the launcher:
 |---|---|
 | **Active Corners** | Select one or more corners (`Select one or more screen corners to activate the launcher when hovering the cursor`) |
 | **Activation Delay Time** | Milliseconds before activation (`Prevents accidental trigger activations`) |
+| **Disable in full screen** | Ignores corners of a monitor that has an application, game, or video in full screen |
 
-Suggested values: `0 ms` instant, ~`200 ms` short delay, ~`500 ms` forgiving. After launching an app via hotspot, re-entering the corner is allowed again and the right panel collapses (v1.9.x flow).
+Suggested values: `0 ms` instant, ~`200 ms` short delay, ~`500 ms` forgiving. After launching an app via hotspot, re-entering the corner is allowed again and the right panel collapses.
 
 ---
 
@@ -89,13 +91,18 @@ Only one instance of CyberLauncher runs:
 - Switching apps hides the launcher to tray (focus-loss hide)
 - Minimize button sends it to the tray (`Minimize to system tray`)
 
-### Tray Menu (v1.9.x)
-Right-click the tray icon (native multi-size ICO, sharp on HiDPI):
-- **Brand header** with app icon
-- **Most recent** submenu — mirrors the main-panel `MOST RECENT` list
-- New shortcut / Settings / About actions
-- **Help** submenu — Documentation & Wiki, FAQ, Changelog, Website
-- **Donate**, update check, Quit
+### Tray Menu
+Left-click the tray icon toggles the launcher. Right-click opens CyberLauncher's own acrylic-styled popup menu (a custom suite-standard window, not the native Windows menu):
+- **Brand header** with app icon and version (click opens About)
+- Status line (`On screen · Visible` / `In tray · Hidden`)
+- `Show Launcher` / `Hide Launcher`, with the activation shortcut shown
+- New shortcut / Settings
+- **Recent Shortcuts** list, with a quick view-all entry
+- **Help** section: Pin icon to taskbar, FAQ, Changelog, Official Website, Donate, About CyberLauncher, Check for updates
+- **More from CyberGems**: quick links to the rest of the suite
+- Exit
+
+The tray icon itself is a native multi-size ICO, sharp on HiDPI.
 
 ### Keeping the Tray Icon Visible
 Windows hides new tray icons behind the overflow (`^`). CyberLauncher helps:

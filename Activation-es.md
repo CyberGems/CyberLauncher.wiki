@@ -34,7 +34,8 @@ Cada acceso puede tener su propio atajo de sistema:
 ### Cómo funcionan
 Lleva el cursor a una esquina activada de la pantalla para invocar el lanzador:
 - Sin necesidad de teclado
-- La detección se limita al monitor activo (v1.9.x)
+- La detección se limita al monitor activo
+- Supresión inteligente en pantalla completa: las esquinas de un monitor con video o juego a pantalla completa se ignoran (opción `Desactivar en pantalla completa`), mientras los demás monitores siguen respondiendo con normalidad
 - Activación estabilizada con re-ocultado seguro (sin alternancias accidentales)
 
 ### Configuración (`Configuración → GENERAL → ACTIVACIÓN POR ESQUINAS DE PANTALLA`)
@@ -42,8 +43,9 @@ Lleva el cursor a una esquina activada de la pantalla para invocar el lanzador:
 |---|---|
 | **Esquinas activas** | Selecciona una o más esquinas (`Selecciona una o más esquinas de pantalla para activar el lanzador al situar el cursor`) |
 | **Retardo de activación** | Milisegundos antes de activarse (`Evita activaciones accidentales`) |
+| **Desactivar en pantalla completa** | Ignora las esquinas de un monitor que tenga una aplicación, juego o video en pantalla completa |
 
-Valores sugeridos: `0 ms` instantáneo, ~`200 ms` retardo corto, ~`500 ms` más permisivo. Después de abrir una app desde una esquina, se puede volver a entrar en ella y el panel derecho se pliega (flujo v1.9.x).
+Valores sugeridos: `0 ms` instantáneo, ~`200 ms` retardo corto, ~`500 ms` más permisivo. Después de abrir una app desde una esquina, se puede volver a entrar en ella y el panel derecho se pliega.
 
 ---
 
@@ -89,13 +91,18 @@ Solo se ejecuta una instancia de CyberLauncher:
 - Al cambiar de app, el lanzador se oculta en la bandeja (ocultado por pérdida de foco)
 - El botón de minimizar lo envía a la bandeja (`Minimizar a la bandeja del sistema`)
 
-### Menú de la bandeja (v1.9.x)
-Clic derecho en el icono de la bandeja (ICO nativo multiresolución, nítido en HiDPI):
-- **Cabecera de marca** con el icono de la app
-- Submenú **Más recientes**, que refleja la lista `MÁS RECIENTES` del panel principal
-- Acciones Nuevo acceso / Configuración / Acerca de
-- Submenú **Ayuda**: Documentación y Wiki, FAQ, Historial de cambios, Sitio web
-- **Donar**, comprobación de actualizaciones y Salir
+### Menú de la bandeja
+Un clic izquierdo en el icono de la bandeja alterna el lanzador. El clic derecho abre el menú emergente acrílico propio de CyberLauncher (una ventana personalizada con el estilo de la suite, no el menú nativo de Windows):
+- **Cabecera de marca** con el icono de la app y la versión (abre Acerca de al pulsarla)
+- Línea de estado (`En pantalla · Visible` / `En bandeja · Oculto`)
+- `Mostrar Launcher` / `Ocultar Launcher`, con el atajo de activación visible
+- Nuevo acceso / Configuración
+- Lista de **Accesos Recientes**, con entrada rápida para ver todos
+- Sección **Ayuda**: Fijar icono en la barra, FAQ, Registro de cambios, Sitio web oficial, Donar, Acerca de CyberLauncher, Buscar actualizaciones
+- **Más de CyberGems**: enlaces rápidos al resto de la suite
+- Salir
+
+El icono de la bandeja en sí es un ICO nativo multiresolución, nítido en HiDPI.
 
 ### Mantener visible el icono de la bandeja
 Windows oculta los iconos nuevos detrás del desbordamiento (`^`). CyberLauncher ayuda:

@@ -54,7 +54,7 @@ As you type in the search box:
 
 ### Run as Administrator
 Launch apps with elevated privileges (executables only):
-- Context-menu action **Run as administrator**, shown only for executable types (`.exe`, `.bat`, `.cmd`, `.ps1`, `.msi`, `.lnk`), never for folders
+- Hover an executable result in system search (`.exe`, `.bat`, `.cmd`, `.ps1`, `.msi`, `.lnk`) and click the **shield** button that appears
 - Or configure per-app admin mode with the amber switch in the Add / Edit drawer
 - UAC prompt appears for confirmation
 
