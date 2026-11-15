@@ -56,7 +56,7 @@ See [Customization](Customization) for details.
 |---|---|
 | **AUTOMATIC BACKUPS** | `Enable automatic backups` toggle, backup interval in hours, retention copies (`1, 3, 5, or 7 copies`, default: 3), and custom destination folder picker with quick reset |
 | **BACKUP COPIES** | `Export Configuration` (`Save your apps and settings to a JSON file`) / `Import Configuration` (`Restore a previous settings backup (.json)`) — covers apps (with embedded custom icons), categories, favorites, taskbar, theme (including custom wallpapers), shortcuts, launcher settings, indexer configuration, and scheduler tasks |
-| **CACHE MAINTENANCE → ICON MAINTENANCE** | `Refresh all icons` (`Re-extracts icons from modified or updated applications and removes orphaned files from disk cache`, `Icons updated! ({count} renewed, {cleaned} orphans removed)`) + `AUTO-CHECK ICONS ON STARTUP` (silent background renewal) |
+| **CACHE MAINTENANCE → ICON MAINTENANCE** | `Refresh all icons` (`Re-extracts icons from modified or updated applications and removes orphaned files from disk cache`, `Icons updated! ({count} renewed, {cleaned} orphans removed)`) + `AUTO-CHECK ICONS ON STARTUP` (silent background renewal) + `VERIFY MICROSOFT STORE APPS AT STARTUP` (checks whether the UWP packages behind your shortcuts are still installed and warns you with their names before you click one that is gone) |
 | **STORAGE & DIAGNOSTICS** | Data-folder info and diagnostics (pairs with `About → Copy diagnostics`) |
 | **Default Windows Shortcuts** | `Adds shortcuts to essential Windows utilities (Calculator, Paint, Settings, File Explorer, PowerShell Admin, etc.) to the taskbar and favorites` — `Restore shortcuts` button |
 
