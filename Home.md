@@ -6,7 +6,7 @@
 
 <h1 align="center">Welcome to the CyberLauncher Wiki!</h1>
 
-**CyberLauncher** (current version: `v1.14.0`) is a Windows application launcher with hot corners, scheduler, system monitor, glassmorphic UI, and integrated terminal, built with Electron + React + TypeScript. It runs alongside Windows without modifying system files, featuring instant fuzzy search, system-wide file indexing, and UWP app support.
+**CyberLauncher** (current version: `v1.15.0`) is a Windows application launcher with hot corners, scheduler, system monitor, glassmorphic UI, and integrated terminal, built with Electron + React + TypeScript. It runs alongside Windows without modifying system files, featuring instant fuzzy search, system-wide file indexing, and UWP app support.
 
 Free and open source (GPLv3). No ads, no tracking.
 
@@ -30,7 +30,7 @@ Here you can learn about the functions and detailed usage of CyberLauncher.
 
 ---
 
-## What's New in v1.14.0
+## What's New in v1.15.0
 
 - **Portable backups across PCs:** Automatic (3 retained copies by default) and manual backups embed custom local icons and wallpapers, so restoring works intact even on another machine.
 - **Smoother onboarding and CyberBot Assistant:** Bilingual first-run setup with curated starter items (5 categories, 5 favorites, 5 taskbar shortcuts) and optional CyberBot Assistant opt-in, plus unified command bubbles and calmed modal glow.
@@ -48,7 +48,7 @@ See [Changelog](https://github.com/CyberGems/CyberLauncher/releases) for full hi
 
 ## Getting Started
 
-1. Download `CyberLauncher-Setup-1.13.0.exe` (Windows 64-bit) from [Releases](https://github.com/CyberGems/CyberLauncher/releases/latest)
+1. Download `CyberLauncher-Setup-1.15.0.exe` (Windows 64-bit) from [Releases](https://github.com/CyberGems/CyberLauncher/releases/latest)
 2. Run the installer (NSIS, creates a desktop shortcut)
 3. Press `Alt+Shift+L` (default) to open the launcher
 4. Start typing to search and launch applications

@@ -6,7 +6,7 @@
 
 <h1 align="center">¡Bienvenido al wiki de CyberLauncher!</h1>
 
-**CyberLauncher** (versión actual: `v1.14.0`) es un lanzador de aplicaciones para Windows con esquinas activas, programador, monitor del sistema, interfaz de cristal y terminal integrada, construido con Electron + React + TypeScript. Convive con Windows sin modificar archivos del sistema y ofrece búsqueda difusa instantánea, indexación de archivos en todo el sistema y compatibilidad con apps UWP.
+**CyberLauncher** (versión actual: `v1.15.0`) es un lanzador de aplicaciones para Windows con esquinas activas, programador, monitor del sistema, interfaz de cristal y terminal integrada, construido con Electron + React + TypeScript. Convive con Windows sin modificar archivos del sistema y ofrece búsqueda difusa instantánea, indexación de archivos en todo el sistema y compatibilidad con apps UWP.
 
 Gratuito y de código abierto (GPLv3). Sin anuncios ni seguimiento.
 
@@ -30,7 +30,7 @@ Aquí puedes consultar las funciones y el uso detallado de CyberLauncher.
 
 ---
 
-## Novedades de la v1.14.0
+## Novedades de la v1.15.0
 
 - **Copias portables entre equipos:** Los respaldos automáticos (3 copias por defecto) y manuales incrustan iconos personalizados y fondos locales para restaurar todo intacto incluso en otro PC.
 - **Configuración inicial más fluida y Asistente CyberBot:** Asistente bilingüe con accesos iniciales listos (5 categorías, 5 favoritos, 5 anclajes en barra) y activación opcional de CyberBot, además de globos unificados y brillo moderado en modales.
@@ -48,7 +48,7 @@ Consulta el [Historial de cambios](https://github.com/CyberGems/CyberLauncher/re
 
 ## Primeros pasos
 
-1. Descarga `CyberLauncher-Setup-1.13.0.exe` (Windows 64 bits) desde [Versiones](https://github.com/CyberGems/CyberLauncher/releases/latest)
+1. Descarga `CyberLauncher-Setup-1.15.0.exe` (Windows 64 bits) desde [Versiones](https://github.com/CyberGems/CyberLauncher/releases/latest)
 2. Ejecuta el instalador (NSIS, crea un acceso directo en el escritorio)
 3. Pulsa `Alt+Shift+L` (por defecto) para abrir el lanzador
 4. Empieza a escribir para buscar y abrir aplicaciones

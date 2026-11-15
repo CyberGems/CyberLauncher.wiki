@@ -20,7 +20,7 @@ This guide covers installing CyberLauncher, building from source, and keeping it
 ## Installation Methods
 
 ### Installer (Recommended)
-1. Download `CyberLauncher-Setup-1.12.0.exe` from [Releases](https://github.com/CyberGems/CyberLauncher/releases/latest) (Windows 64-bit)
+1. Download `CyberLauncher-Setup-1.15.0.exe` from [Releases](https://github.com/CyberGems/CyberLauncher/releases/latest) (Windows 64-bit)
 2. Run the `.exe` (Thematic NSIS wizard with custom branding and welcome page)
 3. Choose install directory when prompted (`allowToChangeInstallationDirectory`, elevation allowed)
 4. Finish; the app launches automatically (`runAfterFinish`)
