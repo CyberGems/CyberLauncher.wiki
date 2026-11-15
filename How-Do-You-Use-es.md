@@ -86,7 +86,7 @@ Quieres que una app o un recordatorio aparezca a una hora concreta.
 2. Elige la app o el comando y pon una cuenta atrás.
 3. El reloj HUD cuenta atrás y lo abre por ti.
 
-Consejo: exporta tus apps y ajustes desde Configuración, Copias y datos, para que un PC nuevo se sienta familiar con una sola importación.
+Consejo: exporta toda tu configuración desde Configuración, Copias y datos, para que un PC nuevo se sienta como casa con una sola importación.
 
 Más información: [Sistema y monitorización](System-and-Monitoring-es), [Organización](Organization-es)
 

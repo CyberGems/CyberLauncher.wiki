@@ -140,7 +140,8 @@ Restore from backup:
 
 ### Export Format
 - Single JSON file chosen in a save dialog (default name `cyber-launcher-backup-YYYY-MM-DD.json`)
-- Covers apps (with embedded custom icons), categories, favorites, taskbar pins, theme settings (including custom wallpapers), shortcuts, and launcher settings
+- Covers apps (with embedded custom icons), categories, favorites, taskbar pins, theme settings (including custom wallpapers), shortcuts, launcher settings, indexer configuration, and scheduler tasks
+- Scheduler task countdowns resume on the next launch after a restore
 - Human-readable, editable manually, shareable between machines
 
 The same tab also hosts `CACHE MAINTENANCE` (icon cache) and `STORAGE & DIAGNOSTICS` sections.

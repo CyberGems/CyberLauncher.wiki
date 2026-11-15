@@ -64,7 +64,7 @@ The side **TASKS** view displays a dark-glass analog clock with the CyberLaunche
 
 Notes:
 - Multiple tasks can be queued; while any are pending the renderer stays awake in the tray
-- Scheduler tasks live in the app session: they are kept while CyberLauncher runs (including in the tray) and are not saved to disk or included in exports, so closing the app clears them
+- Scheduler tasks are saved in the configuration and included in `Settings → BACKUP & DATA` export / import and in automatic backups; countdowns pause while CyberLauncher is closed and resume on the next launch
 
 ### Use Cases
 - Launch work apps after a delay
