@@ -140,7 +140,7 @@ Restaura desde una copia:
 
 ### Formato de exportación
 - Un único archivo JSON elegido en un diálogo de guardado (nombre por defecto `cyber-launcher-backup-AAAA-MM-DD.json`)
-- Cubre apps (con iconos personalizados incrustados), categorías, favoritos, anclajes de la barra, ajustes de tema (incluidos fondos personalizados), atajos, ajustes del lanzador, configuración del indexador y tareas programadas
+- Cubre apps (con iconos personalizados incrustados), categorías, favoritos, anclajes de la barra, ajustes de tema (incluidos fondos personalizados), atajos, ajustes del lanzador, configuración del indexador y tareas programadas. Nota: la configuración del indexador y las tareas programadas se incluyen en la exportación a partir de la próxima versión; la exportación de v1.15.0 aún no las incluye
 - Las cuentas atrás de las tareas programadas se reanudan en la siguiente apertura tras una restauración
 - Legible, editable a mano y compartible entre equipos
 
