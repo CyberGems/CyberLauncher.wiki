@@ -103,15 +103,9 @@ Each action opens a scheduling modal (closable with its corner X) to **apply imm
 
 ---
 
-## Automated Backups (`BACKUP & DATA`)
+## Automated Backups
 
-CyberLauncher includes a scheduled automatic backup engine alongside manual JSON export/import:
-- **Automatic snapshots**: Periodically saves your shortcuts, categories, and settings
-- **Retention policy**: Automatically rotates and retains past snapshots without cluttering storage
-- **Location**: Backups are stored safely within `%APPDATA%/CyberLauncher/backups`
-- **Restore**: Easy point-and-click restoration from any previous automatic backup snapshot
-
----
+The backup engine, export and restore are documented in [Backup](Backup).
 
 ## Standalone Desktop Alerts
 

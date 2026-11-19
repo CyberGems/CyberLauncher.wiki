@@ -126,22 +126,4 @@ Muestra el tiempo de actividad del sistema, el contador de aperturas (**últimas
 
 ## Importar / Exportar
 
-### Exportar configuración
-Haz una copia de tu configuración:
-1. Ve a `Configuración → COPIAS Y DATOS`
-2. En `Exportar configuración` (`Guarda tus apps y ajustes en un archivo JSON`) pulsa **Exportar**
-3. Elige la ubicación de guardado
-
-### Importar configuración
-Restaura desde una copia:
-1. Ve a `Configuración → COPIAS Y DATOS`
-2. En `Importar configuración` (`Restaura una copia de ajustes anterior (.json)`) pulsa **Importar**
-3. Selecciona el archivo exportado; se restaura toda la organización
-
-### Formato de exportación
-- Un único archivo JSON elegido en un diálogo de guardado (nombre por defecto `cyber-launcher-backup-AAAA-MM-DD.json`)
-- Cubre apps (con iconos personalizados incrustados), categorías, favoritos, anclajes de la barra, ajustes de tema (incluidos fondos personalizados), atajos, ajustes del lanzador, configuración del indexador y tareas programadas
-- Las cuentas atrás de las tareas programadas se reanudan en la siguiente apertura tras una restauración
-- Legible, editable a mano y compartible entre equipos
-
-La misma pestaña aloja también las secciones `MANTENIMIENTO DE CACHÉ` (caché de iconos) y `ALMACENAMIENTO Y DIAGNÓSTICO`.
+La exportación e importación de configuración están documentadas en [Copias de seguridad](Backup-es).

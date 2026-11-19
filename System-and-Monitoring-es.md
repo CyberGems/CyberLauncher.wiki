@@ -103,15 +103,9 @@ Cada acción abre un modal de programación (cerrable con su X de la esquina) pa
 
 ---
 
-## Copias de seguridad automáticas (`COPIAS Y DATOS`)
+## Copias de seguridad automáticas
 
-CyberLauncher incluye un motor de copias automáticas programadas junto a la exportación/importación manual de JSON:
-- **Instantáneas automáticas**: guarda periódicamente tus accesos, categorías y ajustes
-- **Política de retención**: rota y conserva las instantáneas anteriores sin llenar el almacenamiento
-- **Ubicación**: las copias se guardan de forma segura en `%APPDATA%/CyberLauncher/backups`
-- **Restauración**: restauración sencilla con un clic desde cualquier instantánea automática anterior
-
----
+El motor de copias, la exportación y la restauración están documentados en [Copias de seguridad](Backup-es).
 
 ## Avisos de escritorio independientes
 

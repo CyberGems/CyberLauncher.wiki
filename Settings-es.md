@@ -52,9 +52,10 @@ Consulta [Personalización](Customization-es) para más detalles.
 ---
 
 ## COPIAS Y DATOS (`Gestiona copias de configuración, almacenamiento de datos y optimización de caché`)
+
+Las copias automáticas, la exportación e importación manual, la retención y la restauración están documentadas en [Copias de seguridad](Backup-es).
 | Sección | Contenido |
 |---|---|
-| **COPIAS AUTOMÁTICAS** | Interruptor `Activar copias automáticas`, intervalo en horas, copias conservadas (`1, 3, 5 o 7 copias`, por defecto: 3) y selector de carpeta de destino con reinicio rápido |
 | **COPIAS DE SEGURIDAD** | `Exportar configuración` (`Guarda tus apps y ajustes en un archivo JSON`) / `Importar configuración` (`Restaura una copia de ajustes anterior (.json)`): cubre apps (con iconos personalizados incrustados), categorías, favoritos, barra, tema (incluidos fondos personalizados), atajos, ajustes del lanzador, configuración del indexador y tareas programadas |
 | **MANTENIMIENTO DE CACHÉ → MANTENIMIENTO DE ICONOS** | `Actualizar todos los iconos` (`Vuelve a extraer iconos de aplicaciones modificadas o actualizadas y elimina archivos huérfanos de la caché en disco`, `¡Iconos actualizados! ({count} renovados, {cleaned} huérfanos eliminados)`) + `COMPROBAR ICONOS AL INICIAR AUTOMÁTICAMENTE` (renovación silenciosa en segundo plano) + `VERIFICAR ACCESOS ROTOS AL INICIAR` (comprueba en segundo plano si los destinos detrás de tus accesos, incluidos los paquetes de la Microsoft Store, siguen disponibles y avisa con sus nombres) |
 | **ALMACENAMIENTO Y DIAGNÓSTICO** | Información de la carpeta de datos y diagnóstico (se complementa con `Acerca de → Copiar diagnóstico`) |

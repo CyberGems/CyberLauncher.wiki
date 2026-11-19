@@ -126,22 +126,4 @@ Shows system uptime, launch counter (**last 24 hours**, not calendar day), and d
 
 ## Import / Export
 
-### Export Configuration
-Backup your setup:
-1. Go to `Settings → BACKUP & DATA`
-2. Under `Export Configuration` (`Save your apps and settings to a JSON file`) press **Export**
-3. Choose save location
-
-### Import Configuration
-Restore from backup:
-1. Go to `Settings → BACKUP & DATA`
-2. Under `Import Configuration` (`Restore a previous settings backup (.json)`) press **Import**
-3. Select the export file; all organization is restored
-
-### Export Format
-- Single JSON file chosen in a save dialog (default name `cyber-launcher-backup-YYYY-MM-DD.json`)
-- Covers apps (with embedded custom icons), categories, favorites, taskbar pins, theme settings (including custom wallpapers), shortcuts, launcher settings, indexer configuration, and scheduler tasks
-- Scheduler task countdowns resume on the next launch after a restore
-- Human-readable, editable manually, shareable between machines
-
-The same tab also hosts `CACHE MAINTENANCE` (icon cache) and `STORAGE & DIAGNOSTICS` sections.
+Configuration export and import are documented in [Backup](Backup).

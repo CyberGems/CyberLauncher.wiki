@@ -1,0 +1,45 @@
+[English](Backup) · **Español**
+
+# Copias de seguridad
+
+CyberLauncher combina un motor de copias automáticas programadas con exportación e importación manual en JSON, ambos en **Configuración → COPIAS Y DATOS**. Una restauración recupera apps, categorías, favoritos, la barra de tareas, el tema, los atajos, los ajustes del lanzador, la configuración del indexador y las tareas programadas, incluidos los iconos personalizados y los fondos incrustados en el archivo, así que un PC nuevo puede quedar como el anterior con una sola importación.
+
+## Copias automáticas
+
+| Ajuste | Valores / Predeterminado |
+|---|---|
+| **Activar copias automáticas** | Interruptor |
+| **Intervalo de copia** | En horas |
+| **Copias a conservar** | 1, 3, 5 o 7 copias; 3 por defecto |
+| **Carpeta de destino** | Selector de carpeta personalizada con restablecimiento rápido a la predeterminada |
+
+- **Ubicación**: las instantáneas se guardan en `%APPDATA%/CyberLauncher/backups`
+- **Rotación**: las instantáneas anteriores se conservan hasta el límite y las más antiguas se eliminan
+- **Restaurar**: restauración con un clic desde cualquier instantánea automática anterior
+
+## Exportar configuración
+
+1. Ve a `Configuración → COPIAS Y DATOS`
+2. En `Exportar configuración` (`Guarda tus apps y ajustes en un archivo JSON`) pulsa **Exportar**
+3. Elige dónde guardar
+
+## Importar configuración
+
+1. Ve a `Configuración → COPIAS Y DATOS`
+2. En `Importar configuración` (`Restaura una copia de ajustes anterior (.json)`) pulsa **Importar**
+3. Selecciona el archivo exportado; toda la organización se restaura
+
+## Formato de exportación
+
+- Un único archivo JSON elegido en un diálogo de guardado, con el nombre predeterminado `cyber-launcher-backup-YYYY-MM-DD.json`
+- Cubre apps (con sus iconos personalizados incrustados), categorías, favoritos, anclajes de la barra de tareas, ajustes de tema (incluidos fondos personalizados), atajos, ajustes del lanzador, configuración del indexador y tareas programadas
+- Las cuentas atrás de las tareas programadas se reanudan en el siguiente arranque tras una restauración
+- Legible, editable a mano y compartible entre equipos
+
+La misma pestaña incluye `MANTENIMIENTO DE CACHÉ` (caché de iconos) y `ALMACENAMIENTO Y DIAGNÓSTICO`. Consulta [Configuración](Settings-es) para eso y [Organización](Organization-es) para saber qué restaura la exportación.
+
+## Relacionado
+
+- [Configuración](Settings-es) — todas las pestañas
+- [Organización](Organization-es) — categorías, favoritos y barra de tareas
+- [Sistema y monitorización](System-and-Monitoring-es) — tareas programadas incluidas en la exportación
