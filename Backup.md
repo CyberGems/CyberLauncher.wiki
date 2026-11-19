@@ -9,7 +9,7 @@ CyberLauncher combines a scheduled automatic backup engine with manual JSON expo
 | Setting | Options / Default |
 |---|---|
 | **Enable automatic backups** | Toggle |
-| **Backup interval** | In hours |
+| **Backup interval** | 6, 12, 24 or 168 hours (24 hours by default) |
 | **Retention copies** | 1, 3, 5 or 7 copies; 3 by default |
 | **Destination folder** | Custom folder picker with a quick reset to the default |
 

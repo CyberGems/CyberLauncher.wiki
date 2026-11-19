@@ -9,7 +9,7 @@ CyberLauncher combina un motor de copias automáticas programadas con exportaci�
 | Ajuste | Valores / Predeterminado |
 |---|---|
 | **Activar copias automáticas** | Interruptor |
-| **Intervalo de copia** | En horas |
+| **Intervalo de copia** | 6, 12, 24 o 168 horas (24 horas por defecto) |
 | **Copias a conservar** | 1, 3, 5 o 7 copias; 3 por defecto |
 | **Carpeta de destino** | Selector de carpeta personalizada con restablecimiento rápido a la predeterminada |
 
