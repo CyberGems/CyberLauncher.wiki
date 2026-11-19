@@ -2,7 +2,7 @@
 
 # Configuración
 
-La configuración vive en el diálogo de Configuración (icono de engranaje), organizado en 7 pestañas: `GENERAL`, `APARIENCIA`, `SISTEMA`, `CYBERBOT`, `COPIAS Y DATOS`, `ESCÁNER WS`, `MOTOR DE BÚSQUEDA`. Todo se guarda en `%APPDATA%/CyberLauncher/cyber-launcher-config.json` y se incluye en la exportación de copias. Las opciones de CyberBot se documentan en [Compañero](Companion-es).
+La configuración vive en el diálogo de Configuración (icono de engranaje), organizado en 6 pestañas: `GENERAL`, `APARIENCIA`, `SISTEMA`, `CYBERBOT`, `RESPALDO Y DATOS`, `BUSCADOR`. Todo se guarda en `%APPDATA%/CyberLauncher/cyber-launcher-config.json` y se incluye en la exportación de copias. Las opciones de CyberBot se documentan en [Compañero](Companion-es).
 
 ---
 
@@ -27,7 +27,6 @@ La configuración vive en el diálogo de Configuración (icono de engranaje), or
 | **NIVEL DE DESENFOQUE DE FONDO** | `Ajusta la intensidad del desenfoque del fondo para mejorar la legibilidad` (el desenfoque se oculta y vuelve en vivo al ajustar) |
 | **OPACIDAD DEL FONDO** | `Controla la transparencia del fondo de la ventana del lanzador` |
 | **Intensidad de cristal** | Fuerza del efecto de vidrio esmerilado de los paneles |
-| **ESCALA DE LA INTERFAZ** | `Ajusta la escala de representación global de la interfaz de CyberLauncher` (zoom global, distinto de la escala de tarjetas) |
 
 Consulta [Personalización](Customization-es) para más detalles.
 
@@ -60,22 +59,12 @@ Las copias automáticas, la exportación e importación manual, la retención y 
 | **MANTENIMIENTO DE CACHÉ → MANTENIMIENTO DE ICONOS** | `Actualizar todos los iconos` (`Vuelve a extraer iconos de aplicaciones modificadas o actualizadas y elimina archivos huérfanos de la caché en disco`, `¡Iconos actualizados! ({count} renovados, {cleaned} huérfanos eliminados)`) + `COMPROBAR ICONOS AL INICIAR AUTOMÁTICAMENTE` (renovación silenciosa en segundo plano) + `VERIFICAR ACCESOS ROTOS AL INICIAR` (comprueba en segundo plano si los destinos detrás de tus accesos, incluidos los paquetes de la Microsoft Store, siguen disponibles y avisa con sus nombres) |
 | **ALMACENAMIENTO Y DIAGNÓSTICO** | Información de la carpeta de datos y diagnóstico (se complementa con `Acerca de → Copiar diagnóstico`) |
 | **Accesos directos de Windows por defecto** | `Añade accesos a utilidades esenciales de Windows (Calculadora, Paint, Configuración, Explorador de archivos, PowerShell Admin, etc.) a la barra y a favoritos` — botón `Restaurar accesos` |
+| **RESTABLECIMIENTO DE FÁBRICA** | `Restablecer ajustes` devuelve los valores iniciales (idioma, atajos, monitor, escala de tarjetas, apariencia, inicio/ocultamiento, reloj y métricas del pie, alertas, respaldos y CyberBot) y abre una confirmación donde también puedes reiniciar accesos, categorías, favoritos e historial |
 
 ---
 
-## ESCÁNER WS (`APLICACIONES UWP Y MSIX — Gestión nativa de aplicaciones de la Windows Store (AUMID)`)
-| Elemento | Descripción |
-|---|---|
-| **ESCANEAR WINDOWS STORE** | `Descubre y cataloga automáticamente las aplicaciones UWP instaladas en tu sistema` |
-| **Cuadro de búsqueda** | `Buscar en la Windows Store...` |
-| **IMPORTAR** | Abre la confirmación destacando icono y nombre de la app; recuerda la categoría elegida durante la sesión |
-| **Registro** | `Iniciando escaneo de aplicaciones de la Windows Store...` → `Escaneo completado correctamente` |
 
-Estado vacío: `Aún no hay aplicaciones UWP catalogadas. Pulsa 'Escanear Windows Store' arriba para empezar.` Consulta [Lanzamiento y búsqueda](Launch-and-Search-es).
-
----
-
-## MOTOR DE BÚSQUEDA (`Motor híbrido de indexación de sistema de archivos y accesos directos`)
+## BUSCADOR (`Motor híbrido de indexación de sistema de archivos y accesos directos`)
 | Opción | Descripción |
 |---|---|
 | **SERVICIO DE BÚSQUEDA INDEXADA** | `Activa la indexación global de archivos en segundo plano con velocidad tipo Everything` |
@@ -105,7 +94,7 @@ Estado vacío: `Aún no hay aplicaciones UWP catalogadas. Pulsa 'Escanear Window
 
 ## Reinicios
 
-> En v1.9.1 no hay un botón global de restablecimiento de fábrica; los reinicios son por área:
+> **RESTABLECIMIENTO DE FÁBRICA** en **RESPALDO Y DATOS** restaura los ajustes (con opción de reiniciar también accesos, categorías, favoritos e historial). Otros reinicios son por área:
 
 | Destino | Cómo |
 |---|---|

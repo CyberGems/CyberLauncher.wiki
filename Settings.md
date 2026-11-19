@@ -2,7 +2,7 @@
 
 # Settings
 
-Configuration lives in the Settings dialog (gear icon), organized into 7 tabs: `GENERAL`, `APPEARANCE`, `SYSTEM`, `CYBERBOT`, `BACKUP & DATA`, `WS SCANNER`, `SEARCH ENGINE`. Everything persists to `%APPDATA%/CyberLauncher/cyber-launcher-config.json` and is included in Backup export. CyberBot options are documented in [Companion](Companion).
+Configuration lives in the Settings dialog (gear icon), organized into 6 tabs: `GENERAL`, `APPEARANCE`, `SYSTEM`, `CYBERBOT`, `BACKUP & DATA`, `SEARCH ENGINE`. Everything persists to `%APPDATA%/CyberLauncher/cyber-launcher-config.json` and is included in Backup export. CyberBot options are documented in [Companion](Companion).
 
 ---
 
@@ -27,7 +27,6 @@ Configuration lives in the Settings dialog (gear icon), organized into 7 tabs: `
 | **BACKDROP BLUR LEVEL** | `Adjust the background blur intensity to improve readability` (blur peeks/hides live while adjusting) |
 | **BACKGROUND OPACITY** | `Control the background transparency of the launcher window` |
 | **Glass intensity** | Frosted-glass strength of panels |
-| **INTERFACE SCALE** | `Adjust the global rendering scale of CyberLauncher UI` (global zoom; different from card scale) |
 
 See [Customization](Customization) for details.
 
@@ -59,20 +58,10 @@ Automatic backups, manual export and import, retention and restore are documente
 | **CACHE MAINTENANCE → ICON MAINTENANCE** | `Refresh all icons` (`Re-extracts icons from modified or updated applications and removes orphaned files from disk cache`, `Icons updated! ({count} renewed, {cleaned} orphans removed)`) + `AUTO-CHECK ICONS ON STARTUP` (silent background renewal) + `VERIFY BROKEN SHORTCUTS AT STARTUP` (checks in the background whether the targets behind your shortcuts, including Microsoft Store packages, are still available and warns you with their names) |
 | **STORAGE & DIAGNOSTICS** | Data-folder info and diagnostics (pairs with `About → Copy diagnostics`) |
 | **Default Windows Shortcuts** | `Adds shortcuts to essential Windows utilities (Calculator, Paint, Settings, File Explorer, PowerShell Admin, etc.) to the taskbar and favorites` — `Restore shortcuts` button |
+| **FACTORY RESET** | `Restore factory settings` restores defaults (language, shortcuts, monitor, card scale, appearance, startup/hide behavior, clock and footer metrics, system alerts, backups and CyberBot) and opens a confirmation where you can also reset shortcuts, categories, favorites and history |
 
 ---
 
-## WS SCANNER (`UWP & MSIX APPLICATIONS — Native Windows Store sandbox application management (AUMID)`)
-| Element | Description |
-|---|---|
-| **SCAN WINDOWS STORE** | `Automatically discover and catalog UWP applications installed in your system` |
-| **Search box** | `Search in the Windows Store...` |
-| **IMPORT** | Opens the import confirmation highlighting the app icon and name; remembers the chosen target category during the session |
-| **Log** | `Starting Windows Store application scan...` → `Scan successfully completed` |
-
-Empty state: `No UWP applications cataloged yet. Click 'Scan Windows Store' above to begin.` See [Launch & Search](Launch-and-Search).
-
----
 
 ## SEARCH ENGINE (`Hybrid indexing file system and application shortcut engine`)
 | Setting | Description |
@@ -104,7 +93,7 @@ Empty state: `No UWP applications cataloged yet. Click 'Scan Windows Store' abov
 
 ## Resetting Things
 
-> There is no global factory-reset button in v1.9.1; resets are per-area:
+> **Factory Reset** in **BACKUP & DATA** restores settings (with an option to also reset shortcuts, categories, favorites and history). Other resets are per-area:
 
 | Target | How |
 |---|---|
@@ -114,4 +103,5 @@ Empty state: `No UWP applications cataloged yet. Click 'Scan Windows Store' abov
 | Execution history | History HUD → `CLEAR MEMORY` |
 | Custom background slot | `Remove custom image` (X on the 4th thumbnail) |
 | Taskbar + favorites Windows utilities | `Restore shortcuts` (Backup & Data) |
+| Settings, or everything | **BACKUP & DATA → FACTORY RESET → Restore settings**; tick the option to also reset shortcuts, categories, favorites and history |
 | Full wipe | Export first if needed, then close the app and delete `cyber-launcher-config.json` (+ `indexer_settings.json`, `icon-cache/`) and restart |
