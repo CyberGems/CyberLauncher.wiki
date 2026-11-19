@@ -1,0 +1,58 @@
+[English](System-Tray) · **Español**
+
+# Bandeja del sistema
+
+CyberLauncher es un lanzador que vive en la bandeja. El icono es a la vez la forma más rápida de invocar el lanzador y el punto de acceso a su propio menú.
+
+---
+
+## Icono de la bandeja
+
+- **Clic izquierdo**: alterna el lanzador, lo muestra si está oculto y lo oculta si está en pantalla.
+- **Clic derecho**: abre el menú emergente propio de CyberLauncher, con estilo acrílico. Es una ventana propia del suite, no el menú nativo de Windows, y sigue el tema de la app.
+- El icono es un ICO nativo multirresolución, así que se mantiene nítido en pantallas HiDPI.
+
+---
+
+## Menú
+
+| Elemento | Acción |
+|---|---|
+| **Cabecera de marca** | Icono de la app y versión. Al hacer clic se abre **Acerca de CyberLauncher**. |
+| **Línea de estado** | `En pantalla · Visible` o `En bandeja · Oculto`. |
+| **Mostrar lanzador / Ocultar lanzador** | Alterna el lanzador. Junto al elemento se muestra el atajo de activación. |
+| **Nuevo acceso...** | Abre el formulario de nuevo acceso directo. |
+| **Configuración...** | Abre la configuración de CyberLauncher. |
+| **Activar CyberBot / Desactivar CyberBot** | Activa o desactiva CyberBot, con su propio atajo junto a la fila. La etiqueta refleja el estado actual. |
+| **Accesos recientes** | Los cuatro lanzamientos más recientes. Al seleccionar uno se vuelve a lanzar. |
+| **Ver todos los recientes (n)** | Abre un panel con hasta diez entradas recientes. |
+| **Ayuda** | Abre el panel de ayuda. |
+| **Más de CyberGems** | Abre el panel del suite. |
+| **Salir** | Cierra CyberLauncher. |
+
+### Panel de ayuda
+
+| Elemento | Acción |
+|---|---|
+| **Fijar icono a la barra de tareas...** | Ejecuta el asistente incluido que abre la configuración de iconos de la barra de tareas de Windows. |
+| **Preguntas frecuentes** | Abre las FAQ del wiki. |
+| **Registro de cambios** | Abre la lista de versiones. |
+| **Sitio web oficial** | Abre cybergems.org. |
+| **Donar** | Abre la sección de donaciones del repositorio. |
+| **Acerca de CyberLauncher** | Abre el diálogo Acerca de. |
+| **Buscar actualizaciones** | Busca una versión nueva a petición. |
+
+---
+
+## Mantener visible el icono
+
+Windows oculta los iconos nuevos detrás de la flecha (`^`). CyberLauncher muestra un aviso la primera vez que se ejecuta con **Entendido**, **No mostrar más** y **Abrir Configuración de Windows**, y la misma acción está siempre disponible en **Ayuda → Fijar icono a la barra de tareas...** y en **Configuración → SISTEMA → Fijar icono en la bandeja del sistema de Windows**.
+
+---
+
+## Comportamiento relacionado
+
+- **Instancia única**: un segundo lanzamiento enfoca la ventana existente en lugar de abrir otra copia.
+- **Ocultar al perder el foco** y **Ocultar al hacer clic en el fondo** mandan el lanzador a la bandeja; los diálogos modales (Añadir / Editar, Configuración, aviso de anclaje) bloquean temporalmente el ocultado al perder el foco.
+- **Ctrl+M** minimiza u oculta a la bandeja.
+- **Iniciar minimizado** abre los arranques por inicio de sesión directamente en la bandeja. Consulta [Activación](Activation-es), [Configuración](Settings-es) y [Atajos de teclado](Keyboard-Shortcuts-es).

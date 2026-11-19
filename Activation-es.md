@@ -92,23 +92,8 @@ Solo se ejecuta una instancia de CyberLauncher:
 - El botón de minimizar lo envía a la bandeja (`Minimizar a la bandeja del sistema`)
 
 ### Menú de la bandeja
-Un clic izquierdo en el icono de la bandeja alterna el lanzador. El clic derecho abre el menú emergente acrílico propio de CyberLauncher (una ventana personalizada con el estilo de la suite, no el menú nativo de Windows):
-- **Cabecera de marca** con el icono de la app y la versión (abre Acerca de al pulsarla)
-- Línea de estado (`En pantalla · Visible` / `En bandeja · Oculto`)
-- `Mostrar Launcher` / `Ocultar Launcher`, con el atajo de activación visible
-- Nuevo acceso / Configuración
-- Lista de **Accesos Recientes**, con entrada rápida para ver todos
-- Sección **Ayuda**: Fijar icono en la barra, FAQ, Registro de cambios, Sitio web oficial, Donar, Acerca de CyberLauncher, Buscar actualizaciones
-- **Más de CyberGems**: enlaces rápidos al resto de la suite
-- Salir
 
-El icono de la bandeja en sí es un ICO nativo multiresolución, nítido en HiDPI.
-
-### Mantener visible el icono de la bandeja
-Windows oculta los iconos nuevos detrás del desbordamiento (`^`). CyberLauncher ayuda:
-- Consejo del primer inicio: `Mantén CyberLauncher visible en la bandeja, Windows oculta los iconos nuevos detrás del desbordamiento (^) — Arrastra CyberLauncher a la barra de tareas o anclalo en Configuración de Windows` (`Entendido` / `No mostrar de nuevo` / `Abrir Configuración de Windows`)
-- Tarjeta `Configuración → SISTEMA → Anclar icono en la bandeja del sistema de Windows` (`Recomienda y abre la configuración de Windows para mantener el icono siempre visible junto al reloj`) con el botón `Abrir Configuración`
-- El botón ejecuta el auxiliar nativo incluido `open-taskbar-settings.exe` (UI Automation en C#, con respaldo `ms-settings:taskbar`) para abrir directamente la configuración anidada de iconos de la barra de tareas
+Consulta [Bandeja del sistema](System-Tray-es) para el menú completo, los paneles de ayuda y del suite, y la guía de anclaje del icono.
 
 ---
 

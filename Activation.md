@@ -92,23 +92,8 @@ Only one instance of CyberLauncher runs:
 - Minimize button sends it to the tray (`Minimize to system tray`)
 
 ### Tray Menu
-Left-click the tray icon toggles the launcher. Right-click opens CyberLauncher's own acrylic-styled popup menu (a custom suite-standard window, not the native Windows menu):
-- **Brand header** with app icon and version (click opens About)
-- Status line (`On screen · Visible` / `In tray · Hidden`)
-- `Show Launcher` / `Hide Launcher`, with the activation shortcut shown
-- New shortcut / Settings
-- **Recent Shortcuts** list, with a quick view-all entry
-- **Help** section: Pin icon to taskbar, FAQ, Changelog, Official Website, Donate, About CyberLauncher, Check for updates
-- **More from CyberGems**: quick links to the rest of the suite
-- Exit
 
-The tray icon itself is a native multi-size ICO, sharp on HiDPI.
-
-### Keeping the Tray Icon Visible
-Windows hides new tray icons behind the overflow (`^`). CyberLauncher helps:
-- First-run tip: `Keep CyberLauncher visible in the tray, Windows hides new tray icons behind the overflow (^) — Drag CyberLauncher onto the taskbar, or pin it in Windows Settings` (`Got it` / `Don't show again` / `Open Windows Settings`)
-- `Settings → SYSTEM → Pin icon in Windows system tray` card (`Recommends and opens Windows settings to keep the tray icon always visible next to the system clock`) with `Open Settings` button
-- The button runs the bundled `open-taskbar-settings.exe` native helper (C# UI Automation, falls back to `ms-settings:taskbar`) to open the nested Windows taskbar-icon settings directly
+See [System Tray](System-Tray) for the full menu, the help and suite flyouts, and the tray-pin guidance.
 
 ---
 

@@ -1,0 +1,58 @@
+**English** · [Español](System-Tray-es)
+
+# System Tray
+
+CyberLauncher is a launcher that lives in the tray. The icon is both the fastest way to summon the launcher and the access point to its own menu.
+
+---
+
+## Tray Icon
+
+- **Left click** toggles the launcher: shows it when it is hidden, hides it when it is on screen.
+- **Right click** opens CyberLauncher's own acrylic-styled popup menu. It is a custom suite-standard window, not the native Windows menu, and it follows the app theme.
+- The icon is a native multi-size ICO, so it stays sharp on HiDPI displays.
+
+---
+
+## Menu
+
+| Item | Action |
+|---|---|
+| **Brand header** | App icon and version. Clicking it opens **About CyberLauncher**. |
+| **Status line** | `On screen · Visible` or `In tray · Hidden`. |
+| **Show Launcher / Hide Launcher** | Toggles the launcher. The activation shortcut is shown next to it. |
+| **New shortcut...** | Opens the new shortcut form. |
+| **Settings...** | Opens CyberLauncher settings. |
+| **Enable CyberBot / Disable CyberBot** | Turns CyberBot on or off, with its own shortcut shown next to the row. The label follows the current state. |
+| **Recent Shortcuts** | The four most recent launches. Selecting one launches it again. |
+| **View all recent (n)** | Opens a flyout with up to ten recent entries. |
+| **Help** | Opens the help flyout. |
+| **More from CyberGems** | Opens the suite flyout. |
+| **Exit** | Closes CyberLauncher. |
+
+### Help flyout
+
+| Item | Action |
+|---|---|
+| **Pin icon to taskbar...** | Runs the bundled helper that opens the Windows taskbar-icon settings. |
+| **FAQ** | Opens the wiki FAQ. |
+| **Changelog** | Opens the release list. |
+| **Official Website** | Opens cybergems.org. |
+| **Donate** | Opens the donation section of the repository. |
+| **About CyberLauncher** | Opens the About dialog. |
+| **Check for updates** | Looks for a new release on demand. |
+
+---
+
+## Keeping the Icon Visible
+
+Windows hides new tray icons behind the overflow (`^`). CyberLauncher shows a one-time tip on first run with **Got it**, **Don't show again** and **Open Windows Settings**, and the same action is always available from **Help → Pin icon to taskbar...** and from **Settings → SYSTEM → Pin icon in Windows system tray**.
+
+---
+
+## Related Behaviour
+
+- **Single instance**: a second launch focuses the existing window instead of starting another copy.
+- **Focus-loss hide** and **Hide on Background Click** send the launcher to the tray; modal dialogs (Add / Edit, Settings, tray-pin tip) temporarily block hide-on-blur.
+- **Ctrl+M** minimizes or hides to the tray.
+- **Start minimized** opens sign-in launches straight to the tray. See [Activation](Activation), [Settings](Settings) and [Keyboard Shortcuts](Keyboard-Shortcuts).
