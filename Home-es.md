@@ -36,12 +36,6 @@ Aquí puedes consultar las funciones y el uso detallado de CyberLauncher.
 - **Configuración inicial más fluida y Asistente CyberBot:** Asistente bilingüe con accesos iniciales listos (5 categorías, 5 favoritos, 5 anclajes en barra) y activación opcional de CyberBot, además de globos unificados y brillo moderado en modales.
 - **Organización y programador refinados:** Icono en la cabecera `TODO` y categorías, sección `FAVORITOS` plegable con contador, recuperación o borrado de accesos no encontrados, ocultar al perder foco desactivado por defecto, memoria de categoría en UWP, buscador inline en el programador y reloj analógico rediseñado.
 
-### In English
-
-- **Portable backups across PCs:** Automatic (3 retained copies by default) and manual backups embed custom local icons and wallpapers, so restoring works intact even on another machine.
-- **Smoother onboarding and CyberBot Assistant:** Bilingual first-run setup with curated starter items (5 categories, 5 favorites, 5 taskbar shortcuts) and optional CyberBot Assistant opt-in, plus unified command bubbles and calmed modal glow.
-- **Refined organization & scheduler:** `All Items` section header icons, collapsible `FAVORITES` header with count badge, missing target recovery/delete modal, hide-on-blur off by default, UWP category memory, inline scheduler shortcut search, and redesigned analog clock dial.
-
 Consulta el [Historial de cambios](https://github.com/CyberGems/CyberLauncher/releases) para ver todas las versiones.
 
 ---
@@ -78,7 +72,6 @@ Consulta el [Historial de cambios](https://github.com/CyberGems/CyberLauncher/re
 ### Referencia
 - [Preguntas frecuentes](FAQ-es) — Preguntas habituales
 - [Historial de cambios](https://github.com/CyberGems/CyberLauncher/releases) — Versiones publicadas
-
 
 ---
 
