@@ -35,27 +35,3 @@ El horario silencioso puede cruzar la medianoche. Durante ese horario o con inte
 Cuando termina su mensaje contextual, CyberBot espera tres segundos antes de retirarse mientras un diálogo o la terminal siguen abiertos. La actividad del puntero o del teclado dentro de ese contexto no lo hace volver. Al cerrarlo espera 1,5 segundos antes de iniciar el regreso; los avisos importantes pueden traerlo a la vista antes.
 
 Tanto el interruptor rápido como Configuración desactivan CyberBot al instante y guardan la preferencia. Si está visible, escribe **Hasta luego.** y sale por su portal. Si ya está oculto, se está retirando o no tiene espacio para hablar, permanece oculto y muestra una breve confirmación de desactivación junto al control. Reactivarlo durante la despedida cancela la salida pendiente.
-
----
-
-## In English
-
-### Messages and appearance
-
-Text appears progressively with a typing caret; the chest equalizer runs while the message is being written. Important notices take priority over incidental commentary, and persistent notices keep their writing progress and reading time when you return. The avatar uses subtle reflections and alternating focus/scan hover reactions; dragging banks the body in the movement direction, and reduced motion disables ambient and travel animations.
-
-### Interactive command prompt
-
-Clicking CyberBot or pressing the global shortcut (**Alt+Shift+B**, configurable in Settings) summons a sleek command prompt anchored right above the companion. Search launcher actions, launch apps, trigger power controls, or access settings with smart ranking, hotkey badges, and chip highlights.
-
-### Names and preferences
-
-Open **Settings → CYBERBOT** to choose the starting corner, global prompt shortcut, immediate cursor evasion or advance warning, full/minimal interaction, local quiet hours, and alternative banners. You can also drag the bot to reposition it. The optional name invitation has an inline input; remove the saved name and use **Ask me again** to reopen it. Quiet hours can cross midnight; critical alerts and scheduled-task countdowns can still appear.
-
-### Idle behavior and returning
-
-CyberBot stays visible during routine idle, cycling through expressions and status screens. Composed idle expressions favor horizontal eyes, the logo and focused round eyes; an occasional screen shows real launcher information such as app counts, today's launches, the activation shortcut and pending tasks. Inactivity leads to quiet sleeping naps, and activity immediately wakes the companion. Returning gives a brief scan or sensor gesture, and longer absences may receive varied, occasional greetings.
-
-### Dialogs, terminal and disabling
-
-After its contextual message ends, CyberBot waits three seconds before retiring while a dialog or the terminal remains open. Closing the context waits 1.5 seconds before starting its return. Both the quick toggle and Settings disable CyberBot immediately and save the preference; if visible, it writes **See you later.** and exits through its portal. Reenabling during the farewell cancels the pending exit.
