@@ -28,10 +28,9 @@ Examples: `Alt+Shift+C` → Chrome, `Alt+Shift+V` → VS Code, `Alt+Shift+T` →
 | **Ctrl+Shift+B** | Toggle left sidebar (collapse / expand category icon rail) |
 | **Ctrl+B** | Toggle right sidebar (collapse / expand most-used panel) |
 | **Ctrl+,** | Open Settings modal |
-| **Ctrl+.** | Open More options menu |
-| **F10** | Toggle More options menu |
-| **Ctrl+P** | Toggle Always on Top (pin / unpin) |
-| **Ctrl+M** | Minimize / Hide to tray |
+| **Alt+M** | Open More options menu |
+| **Alt+P** | Toggle Always on Top (pin / unpin) |
+| **Win+Down** | Minimize the window (Windows gesture) |
 | **F1** | Open About dialog |
 
 ---

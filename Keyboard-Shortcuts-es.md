@@ -28,10 +28,9 @@ Ejemplos: `Alt+Shift+C` → Chrome, `Alt+Shift+V` → VS Code, `Alt+Shift+T` →
 | **Ctrl+Shift+B** | Alterna la barra lateral izquierda (pliega / despliega el raíl de iconos de categorías) |
 | **Ctrl+B** | Alterna la barra lateral derecha (pliega / despliega el panel de más usados) |
 | **Ctrl+,** | Abre el modal de Configuración |
-| **Ctrl+.** | Abre el menú Más opciones |
-| **F10** | Alterna el menú Más opciones |
-| **Ctrl+P** | Alterna Siempre encima (anclar / desanclar) |
-| **Ctrl+M** | Minimiza / oculta en la bandeja |
+| **Alt+M** | Abre el menú Más opciones |
+| **Alt+P** | Alterna Siempre encima (anclar / desanclar) |
+| **Win+Abajo** | Minimiza la ventana (gesto de Windows) |
 | **F1** | Abre el diálogo Acerca de |
 
 ---
