@@ -2,7 +2,12 @@
 
 # Backup
 
-CyberLauncher combines a scheduled automatic backup engine with manual JSON export and import, both in **Settings → BACKUP & DATA**. A restore brings back apps, categories, favorites, the taskbar, theme, shortcuts, launcher settings, indexer configuration and scheduler tasks, including custom icons and wallpapers embedded in the file, so a new PC can look like the old one in one import.
+CyberLauncher combines a scheduled automatic backup engine with manual JSON export and import, both in **Settings → BACKUP & DATA**.
+
+A restore brings back:
+
+- Apps, categories, favorites, the taskbar, theme, shortcuts, launcher settings, indexer configuration and scheduler tasks.
+- Custom icons and wallpapers embedded in the file, so a new PC can look like the old one in one import.
 
 ## Automatic backups
 

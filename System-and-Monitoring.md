@@ -104,7 +104,10 @@ Each action opens a scheduling modal (closable with its corner X) to **apply imm
 - Presets of `5 / 10 / 15 / 30 minutes` plus a custom minutes field.
 - An optional force-close of running apps for shutdown, restart, and sign-out.
 
-Scheduled actions show a floating countdown chip with **Apply now** and **Cancel** buttons. The countdown is saved in the configuration, so it pauses while CyberLauncher is closed and resumes on the next launch; expired schedules are cancelled, never fired on startup. Hiding the window to the tray with a pending schedule raises a Windows notification reminding you that the countdown keeps running.
+Scheduled actions show a floating countdown chip with **Apply now** and **Cancel** buttons.
+
+- The countdown is saved in the configuration, so it pauses while CyberLauncher is closed and resumes on the next launch; expired schedules are cancelled, never fired on startup.
+- Hiding the window to the tray with a pending schedule raises a Windows notification reminding you that the countdown keeps running.
 
 ---
 

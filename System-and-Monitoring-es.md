@@ -104,7 +104,10 @@ Cada acción abre un modal de programación (cerrable con su X de la esquina) pa
 - Presets de `5 / 10 / 15 / 30 minutos` y un campo de minutos personalizados.
 - El cierre forzado opcional de apps en apagado, reinicio y cierre de sesión.
 
-Las acciones programadas muestran un chip flotante de cuenta atrás con botones **Aplicar ahora** y **Cancelar**. La cuenta atrás se guarda en la configuración, así que se pausa al cerrar CyberLauncher y se reanuda en la siguiente apertura; las programaciones vencidas se cancelan, nunca se disparan al arrancar. Al ocultar la ventana en la bandeja con una programación pendiente, Windows muestra un aviso recordando que la cuenta atrás sigue corriendo.
+Las acciones programadas muestran un chip flotante de cuenta atrás con botones **Aplicar ahora** y **Cancelar**.
+
+- La cuenta atrás se guarda en la configuración, así que se pausa al cerrar CyberLauncher y se reanuda en la siguiente apertura; las programaciones vencidas se cancelan, nunca se disparan al arrancar.
+- Al ocultar la ventana en la bandeja con una programación pendiente, Windows muestra un aviso recordando que la cuenta atrás sigue corriendo.
 
 ---
 

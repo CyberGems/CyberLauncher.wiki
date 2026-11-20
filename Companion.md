@@ -20,7 +20,11 @@ Open **Settings → CYBERBOT** to choose the starting corner, global prompt shor
 
 The optional name invitation has an inline input: type your name and save it without opening Settings. You can postpone or decline the invitation. To test it again, remove the saved name; when the name is empty, **Ask me again** in Settings explicitly reopens the invitation after you return to the launcher.
 
-Quiet hours can cross midnight. Ordinary greetings, tips and status notices are suppressed during quiet hours or minimal interaction. Critical alerts, scheduled-task countdowns and acknowledgements of direct actions can still appear. Alternative banners show notices when the bot is disabled or its bubble cannot fit; critical alerts retain Windows notifications when visual channels are off.
+Quiet hours can cross midnight.
+
+- Ordinary greetings, tips and status notices are suppressed during quiet hours or minimal interaction.
+- Critical alerts, scheduled-task countdowns and acknowledgements of direct actions can still appear.
+- Alternative banners show notices when the bot is disabled or its bubble cannot fit; critical alerts retain Windows notifications when visual channels are off.
 
 ## Idle behavior and returning
 

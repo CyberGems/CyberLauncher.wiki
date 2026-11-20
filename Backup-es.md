@@ -2,7 +2,12 @@
 
 # Copias de seguridad
 
-CyberLauncher combina un motor de copias automáticas programadas con exportación e importación manual en JSON, ambos en **Configuración → COPIAS Y DATOS**. Una restauración recupera apps, categorías, favoritos, la barra de tareas, el tema, los atajos, los ajustes del lanzador, la configuración del indexador y las tareas programadas, incluidos los iconos personalizados y los fondos incrustados en el archivo, así que un PC nuevo puede quedar como el anterior con una sola importación.
+CyberLauncher combina un motor de copias automáticas programadas con exportación e importación manual en JSON, ambos en **Configuración → COPIAS Y DATOS**.
+
+Una restauración recupera:
+
+- Apps, categorías, favoritos, la barra de tareas, el tema, los atajos, los ajustes del lanzador, la configuración del indexador y las tareas programadas.
+- Los iconos personalizados y los fondos incrustados en el archivo, así que un PC nuevo puede quedar como el anterior con una sola importación.
 
 ## Copias automáticas
 

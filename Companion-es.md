@@ -20,7 +20,11 @@ Abre **Configuración → CYBERBOT** para elegir la esquina inicial, el atajo gl
 
 La invitación opcional de nombre incluye un campo en línea: escribe tu nombre y guárdalo sin abrir Configuración. Puedes posponerla o rechazarla. Para probarla de nuevo, elimina el nombre guardado; cuando esté vacío, **Preguntarme de nuevo** en Configuración reabre explícitamente la invitación al volver al lanzador.
 
-El horario silencioso puede cruzar la medianoche. Durante ese horario o con interacción mínima se suprimen los saludos, consejos y avisos de estado habituales. Las alertas críticas, las cuentas atrás de tareas programadas y las confirmaciones de acciones directas pueden seguir apareciendo. Los banners alternativos muestran los avisos cuando el bot está desactivado o su globo no cabe; las alertas críticas conservan las notificaciones de Windows aunque se apaguen los canales visuales.
+El horario silencioso puede cruzar la medianoche.
+
+- Durante ese horario o con interacción mínima se suprimen los saludos, consejos y avisos de estado habituales.
+- Las alertas críticas, las cuentas atrás de tareas programadas y las confirmaciones de acciones directas pueden seguir apareciendo.
+- Los banners alternativos muestran los avisos cuando el bot está desactivado o su globo no cabe; las alertas críticas conservan las notificaciones de Windows aunque se apaguen los canales visuales.
 
 ## Reposo y regresos
 
