@@ -2,7 +2,7 @@
 
 # Keyboard Shortcuts
 
-Complete reference for CyberLauncher shortcuts, verified against v1.15.0 (`src/App.tsx` key handlers + `search_nav_hint`).
+Complete reference for CyberLauncher shortcuts, based on the `src/App.tsx` key handlers and `search_nav_hint`.
 
 General rule: `Ctrl` below also works as `Cmd` where applicable; numpad digits work for number shortcuts.
 
