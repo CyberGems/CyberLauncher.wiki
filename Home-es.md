@@ -28,6 +28,10 @@ Aquí puedes consultar las funciones y el uso detallado de CyberLauncher.
 | **Programador** | Programa aperturas de apps o comandos de consola con cronómetro y avisos de escritorio independientes |
 | **Personalización** | Imágenes de fondo, degradados, colores sólidos, desenfoque, opacidad, escala de la interfaz y bilingüe EN / ES |
 
+### Política de privacidad
+
+La declaración completa de la app, con la lista de conexiones automáticas y cómo desactivarlas, está en [PRIVACY.es.md](https://github.com/CyberGems/CyberLauncher/blob/main/PRIVACY.es.md). La declaración general de la suite está en [cybergems.org/es/privacy](https://cybergems.org/es/privacy).
+
 ---
 
 ## Novedades recientes
@@ -87,3 +91,4 @@ Si CyberLauncher te resulta útil, ayuda a otras personas a descubrirlo:
   &nbsp;<a href="https://t.me/share/url?url=https%3A%2F%2Fcybergems.org%2Fapps%2Fcyberlauncher%2F&text=CyberLauncher%20%E2%80%94%20free%20%26%20open-source%20desktop%20tool%20for%20Windows"><img src="https://img.shields.io/badge/Share_on_Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Compartir en Telegram" /></a>
   &nbsp;<a href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fcybergems.org%2Fapps%2Fcyberlauncher%2F"><img src="https://img.shields.io/badge/Share_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Compartir en LinkedIn" /></a>
 </p>
+
