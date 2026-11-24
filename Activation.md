@@ -15,7 +15,7 @@ Press `Alt+Shift+L` to toggle the launcher from any application.
 1. Go to `Settings → GENERAL → TOGGLE ACTIVATION SHORTCUT`
 2. Click the shortcut field (`Press shortcut keys combination...`)
 3. Press your desired key combination
-4. It saves automatically; use `Reset to default shortcut (Alt+Shift+L)` to revert
+4. It saves automatically. Use the reset icon to restore **Alt+Shift+L**, or the broom to clear the assignment.
 
 ### Recommendations
 - Include at least one modifier (Alt, Ctrl, Shift) to avoid clashing with typing

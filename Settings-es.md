@@ -2,7 +2,7 @@
 
 # Configuración
 
-La configuración vive en el diálogo de Configuración (icono de engranaje), organizado en 6 pestañas: `GENERAL`, `APARIENCIA`, `SISTEMA`, `CYBERBOT`, `RESPALDO Y DATOS`, `BUSCADOR`. Todo se guarda en `%APPDATA%/CyberLauncher/cyber-launcher-config.json` y se incluye en la exportación de copias. Las opciones de CyberBot se documentan en [Compañero](Companion-es).
+La configuración vive en el diálogo de Configuración (icono de engranaje), organizado en 6 pestañas: `GENERAL`, `APARIENCIA`, `SISTEMA`, `ASISTENTE CYBERBOT`, `RESPALDO Y DATOS`, `BUSCADOR`. Todo se guarda en `%APPDATA%/CyberLauncher/cyber-launcher-config.json` y se incluye en la exportación de copias. Las opciones de CyberBot se documentan en [Compañero](Companion-es).
 
 ---
 
@@ -11,16 +11,16 @@ La configuración vive en el diálogo de Configuración (icono de engranaje), or
 |---|---|
 | **IDIOMA DE LA INTERFAZ** | English / Español, cambio instantáneo (`Selecciona el idioma de visualización de los menús y paneles de CyberLauncher`) |
 | **ATAJO DE ACTIVACIÓN** | Haz clic en el campo y pulsa la combinación (`Pulsa la combinación de teclas...`); `Restablecer atajo por defecto (Alt+Shift+L)` |
-| **ESCALA DE CUADRÍCULA DE TARJETAS** | `Ajusta la escala de la cuadrícula para ver más o menos apps sin desplazarte` (densidad de tarjetas, no zoom global) |
 | **MONITOR DE PANTALLA** | Ancla un monitor o elige `Seguir cursor` (`...para abrir donde actives (atajo, esquina o bandeja)`) |
 | **ESQUINAS ACTIVAS DE PANTALLA** | Selección múltiple de `Esquinas activas` + `Retardo de activación` (`Evita activaciones accidentales`) |
-| **Mostrar icono en la bandeja del sistema** | `Muestra el icono de CyberLauncher en el panel de la barra de tareas de Windows` |
 
 ---
 
 ## APARIENCIA
 | Opción | Descripción |
 |---|---|
+| **Tamaño de las cards** | Ajusta el tamaño de la cuadrícula. |
+| **Elementos visibles** | Controla el reloj superior, el tiempo de actividad, el contador de lanzamientos y la fecha y hora del pie. |
 | **TIPO DE FONDO** | `Imagen` / `Degradado` / `Sólido` |
 | **IMÁGENES DE FONDO PREDEFINIDAS** | `Elige una predefinida, súbela desde tu PC o pega la URL de una imagen` (un clic, vista previa en vivo) |
 | **FONDO PERSONALIZADO (URL)** | Pega la URL + **Aplicar** o **Examina** un archivo local; la 4.ª casilla es persistente (`Quitar imagen personalizada` la borra) |
@@ -41,16 +41,19 @@ Consulta [Personalización](Customization-es) para más detalles.
 | **Ocultar al perder el foco** | `Al hacer clic fuera de la ventana del lanzador se minimiza automáticamente` (desactivado por defecto en instalaciones nuevas; el lanzador se oculta al abrir un acceso salvo que esté anclado) |
 | **Anclar icono en la bandeja del sistema de Windows** | Tarjeta que abre la configuración de iconos de la barra de tareas mediante el auxiliar nativo (`Abrir Configuración`) |
 | **Reiniciar estado de la vista al abrir** | `Al abrir el lanzador, borra búsqueda/filtro/desplazamiento y pone la categoría en 'Todo' (una vez por apertura)` |
-| **Mostrar reloj digital en la barra superior** | `Muestra la hora digital en la cabecera junto a los monitores de CPU y RAM` |
-| **Mostrar tiempo de actividad en el pie** | Segmento de tiempo de actividad del pie |
-| **Mostrar contador de aperturas en el pie** | Segmento de aperturas de las últimas 24 h |
-| **Mostrar fecha y hora en el pie** | Segmento de reloj del pie (un clic abre el Programador) |
-
-> ⚠️ Dos cosas que antes figuraban aquí **no existen** en v1.9.1: no hay interruptor de `Animaciones` (`sys_animations` es una cadena huérfana en `locales.ts`, nunca se muestra) ni ajuste de animación de fundido `Blur hide` (`sys_blur_hide` tampoco se muestra; el ocultado real son los dos interruptores anteriores).
+| **Mostrar icono en la barra de tareas** | Muestra CyberLauncher en la barra de tareas de Windows. |
+| **Avisos de actualización** | Notifica cuando hay una versión nueva. |
+| **Alertas de salud del sistema** | Configura los avisos de memoria RAM y espacio en disco. |
 
 ---
 
-## COPIAS Y DATOS (`Gestiona copias de configuración, almacenamiento de datos y optimización de caché`)
+## ASISTENTE CYBERBOT
+
+**Asistente CyberBot integrado** controla el compañero dentro del lanzador. **CyberBot flotante** habilita de forma independiente el buscador de accesos del escritorio y su atajo. Consulta [Compañero](Companion-es) para los avisos y demás preferencias.
+
+---
+
+## RESPALDO Y DATOS (`Gestiona copias de configuración, almacenamiento de datos y optimización de caché`)
 
 Las copias automáticas, la exportación e importación manual, la retención y la restauración están documentadas en [Copias de seguridad](Backup-es).
 | Sección | Contenido |

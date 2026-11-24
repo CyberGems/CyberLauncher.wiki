@@ -23,7 +23,7 @@ CyberLauncher es un lanzador que vive en la bandeja. El icono es a la vez la for
 | **Mostrar lanzador / Ocultar lanzador** | Alterna el lanzador. Junto al elemento se muestra el atajo de activación. |
 | **Nuevo acceso...** | Abre el formulario de nuevo acceso directo. |
 | **Configuración...** | Abre la configuración de CyberLauncher. |
-| **Activar CyberBot / Desactivar CyberBot** | Activa o desactiva CyberBot, con su propio atajo junto a la fila. La etiqueta refleja el estado actual. |
+| **Abrir CyberBot flotante / Ocultar CyberBot flotante** | Muestra u oculta el buscador de accesos del escritorio cuando el widget flotante está habilitado. Si tiene un atajo asignado, aparece junto al comando. |
 | **Accesos recientes** | Los cuatro lanzamientos más recientes. Al seleccionar uno se vuelve a lanzar. |
 | **Ver todos los recientes (n)** | Abre un panel con hasta diez entradas recientes. |
 | **Ayuda** | Abre el panel de ayuda. |
@@ -54,5 +54,5 @@ Windows oculta los iconos nuevos detrás de la flecha (`^`). CyberLauncher muest
 
 - **Instancia única**: un segundo lanzamiento enfoca la ventana existente en lugar de abrir otra copia.
 - **Ocultar al perder el foco** y **Ocultar al hacer clic en el fondo** mandan el lanzador a la bandeja; los diálogos modales (Añadir / Editar, Configuración, aviso de anclaje) bloquean temporalmente el ocultado al perder el foco.
-- **Ctrl+M** minimiza u oculta a la bandeja.
+- El botón para ocultar envía el lanzador a la bandeja. **Alt+F4** sale de CyberLauncher.
 - **Iniciar minimizado** abre los arranques por inicio de sesión directamente en la bandeja. Consulta [Activación](Activation-es), [Configuración](Settings-es) y [Atajos de teclado](Keyboard-Shortcuts-es).

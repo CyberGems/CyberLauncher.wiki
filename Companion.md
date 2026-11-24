@@ -6,17 +6,23 @@ CyberBot is CyberLauncher's optional animated companion. Its layered avatar appe
 
 ## Messages and appearance
 
-Text appears progressively with a typing caret; the chest equalizer runs while the message is being written. Important notices have priority over incidental commentary, and persistent notices keep their writing progress and reading time when you return.
+Conversations and tips appear progressively with a typing caret. The chest equalizer runs while the message is being written. System notices and countdowns show the complete text immediately. Important notices take priority over occasional commentary.
 
 The avatar uses subtle reflections and alternating focus/scan hover reactions. Dragging banks the body in the movement direction; automatic lateral travel uses the same tilt and settles on arrival. Reduced motion disables ambient and travel animations.
 
 ## Interactive command prompt
 
-Clicking CyberBot or pressing the global shortcut (**Alt+Shift+B**, configurable in Settings) summons a sleek command prompt anchored right above the companion. Search launcher actions, launch apps, trigger power controls, or access settings with smart ranking, hotkey badges, and chip highlights.
+Click the integrated CyberBot avatar to open its command prompt. You can search launcher actions, launch apps, open power controls, or go to Settings.
+
+## Floating CyberBot
+
+Open or hide desktop shortcut search from the tray menu or with **Alt+Shift+B** by default. You can enable the widget and change its shortcut under **Settings → CyberBot Assistant → Floating CyberBot**. Opening the launcher hides the widget, and opening the widget hides the launcher.
+
+If the widget is already open when a RAM or disk warning arrives, the warning can appear as a separate banner positioned away from the widget. Critical alerts can fall back to Windows notifications when the app cannot show them.
 
 ## Names and preferences
 
-Open **Settings → CYBERBOT** to choose the starting corner, global prompt shortcut, immediate cursor evasion or advance warning, full/minimal interaction, local quiet hours, and alternative banners. You can also drag the bot to reposition it.
+Open **Settings → CyberBot Assistant** to choose the starting corner, cursor evasion, full or minimal interaction, local quiet hours, and alternative banners. You can also drag the bot to reposition it.
 
 The optional name invitation has an inline input: type your name and save it without opening Settings. You can postpone or decline the invitation. To test it again, remove the saved name; when the name is empty, **Ask me again** in Settings explicitly reopens the invitation after you return to the launcher.
 
@@ -38,4 +44,4 @@ Quiet hours can cross midnight.
 
 After its contextual message ends, CyberBot waits three seconds before retiring while a dialog or the terminal remains open. Pointer or keyboard activity inside that context does not bring it back. Closing the context waits 1.5 seconds before starting its return; important notices can bring it into view sooner.
 
-Both the quick toggle and Settings disable CyberBot immediately and save the preference. If visible, it writes **See you later.** and exits through its portal. If already hidden, retiring or without room for speech, it stays hidden and shows a brief disabled confirmation beside the control. Reenabling during the farewell cancels the pending exit.
+Both the quick toggle and Settings disable the integrated CyberBot immediately and save the preference. If visible, it writes **See you later.** and exits through its portal. If already hidden, retiring or without room for speech, it stays hidden and shows a brief disabled confirmation beside the control. Reenabling during the farewell cancels the pending exit.

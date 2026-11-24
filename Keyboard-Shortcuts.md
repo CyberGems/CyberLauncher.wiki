@@ -13,7 +13,7 @@ General rule: `Ctrl` below also works as `Cmd` where applicable; numpad digits w
 | Shortcut | Action | Configurable |
 |---|---|---|
 | **Alt+Shift+L** | Toggle launcher | Yes (`Settings → GENERAL → TOGGLE ACTIVATION SHORTCUT`) |
-| **Alt+Shift+B** | Open CyberBot command prompt | Yes (`Settings → CYBERBOT → CYBERBOT SHORTCUT`) |
+| **Alt+Shift+B** | Open or hide floating CyberBot | Yes (`Settings → CyberBot Assistant → Floating CyberBot`) |
 | **Per-app hotkey** | Launch that specific app from anywhere | Yes, per shortcut (Add / Edit drawer → hotkey field, registered via `globalShortcut`) |
 
 Examples: `Alt+Shift+C` → Chrome, `Alt+Shift+V` → VS Code, `Alt+Shift+T` → Terminal.
@@ -75,7 +75,7 @@ In-search hint: `↑↓ navigate  ·  ←→ menu  ·  Ctrl+←/→ filter  ·  
 | **Ctrl+H** | Toggle System HUD (CPU, RAM, Disk) |
 | **Ctrl+D** | Toggle Storage HUD |
 | **Ctrl+T** | Toggle Clock HUD |
-| **Ctrl+U** | Open Update notice / About |
+| **Ctrl+U** | Open the update panel when an update is pending |
 
 ---
 
@@ -108,6 +108,7 @@ Everything you type goes to a real PowerShell / CMD session (PTY). See [Launch &
 | **Esc** | Close open menu / dialog → deselect → clear search → hide to tray |
 | **Enter** (modal open) | Confirm: create category, save category, delete category, reset list, submit app form |
 | **Click background** | Hide to tray (if `Hide on Background Click` enabled) |
+| **Alt+F4** | Quit CyberLauncher |
 | **Click outside** | Minimize (if `Hide on Blur / Focus Loss` enabled) |
 
 ---
@@ -118,7 +119,7 @@ Everything you type goes to a real PowerShell / CMD session (PTY). See [Launch &
 1. Go to `Settings → GENERAL → TOGGLE ACTIVATION SHORTCUT`
 2. Click the shortcut field (`Press shortcut keys combination...`)
 3. Press your desired key combination (saves automatically)
-4. `Reset to default shortcut (Alt+Shift+L)` reverts
+4. Use the reset button to restore **Alt+Shift+L**, or the broom to clear the assignment. An empty field shows **Disabled**.
 
 ### Recommendations
 - Include at least one modifier (Alt, Ctrl, Shift) to avoid clashing with typing

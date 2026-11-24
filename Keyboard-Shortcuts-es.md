@@ -13,7 +13,7 @@ Regla general: `Ctrl` también funciona como `Cmd` donde procede; los dígitos d
 | Atajo | Acción | Configurable |
 |---|---|---|
 | **Alt+Shift+L** | Muestra u oculta el lanzador | Sí (`Configuración → GENERAL → ATAJO DE ACTIVACIÓN`) |
-| **Alt+Shift+B** | Abre la paleta de comandos de CyberBot | Sí (`Configuración → CYBERBOT → ATAJO DE CYBERBOT`) |
+| **Alt+Shift+B** | Abre u oculta CyberBot flotante | Sí (`Configuración → Asistente CyberBot → CyberBot flotante`) |
 | **Atajo por app** | Abre esa app concreta desde cualquier lugar | Sí, por acceso (panel Añadir / Editar → campo de atajo, registrado mediante `globalShortcut`) |
 
 Ejemplos: `Alt+Shift+C` → Chrome, `Alt+Shift+V` → VS Code, `Alt+Shift+T` → Terminal.
@@ -75,7 +75,7 @@ Pista durante la búsqueda: `↑↓ navegar  ·  ←→ menú  ·  Ctrl+←/→ 
 | **Ctrl+H** | Alterna el HUD del sistema (CPU, RAM, disco) |
 | **Ctrl+D** | Alterna el HUD de almacenamiento |
 | **Ctrl+T** | Alterna el HUD del reloj |
-| **Ctrl+U** | Abre el aviso de actualización / Acerca de |
+| **Ctrl+U** | Abre el panel de actualización cuando hay una pendiente |
 
 ---
 
@@ -108,6 +108,7 @@ Todo lo que escribes va a una sesión real de PowerShell / CMD (PTY). Consulta [
 | **Esc** | Cierra el menú o diálogo abierto → deselecciona → borra la búsqueda → oculta en la bandeja |
 | **Intro** (con modal abierto) | Confirma: crear categoría, guardar categoría, eliminar categoría, reiniciar lista o enviar el formulario de app |
 | **Clic en el fondo** | Oculta en la bandeja (si `Ocultar al hacer clic en el fondo` está activado) |
+| **Alt+F4** | Sale de CyberLauncher |
 | **Clic fuera** | Minimiza (si `Ocultar al perder el foco` está activado) |
 
 ---
@@ -118,7 +119,7 @@ Todo lo que escribes va a una sesión real de PowerShell / CMD (PTY). Consulta [
 1. Ve a `Configuración → GENERAL → ATAJO DE ACTIVACIÓN`
 2. Haz clic en el campo del atajo (`Pulsa la combinación de teclas...`)
 3. Pulsa la combinación que quieras (se guarda automáticamente)
-4. `Restablecer atajo por defecto (Alt+Shift+L)` lo devuelve a su valor inicial
+4. Usa el botón de restablecer para recuperar **Alt+Shift+L**, o la escobilla para borrar el atajo. El campo vacío muestra **Desactivado**.
 
 ### Recomendaciones
 - Incluye al menos un modificador (Alt, Ctrl, Shift) para no chocar con la escritura

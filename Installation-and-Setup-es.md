@@ -96,17 +96,15 @@ npm run icons     # regenera los iconos de public/ (necesita los másteres de ar
 
 ## Flujo de actualización automática
 
-Las actualizaciones avisan; nunca se instalan a la fuerza:
+El lanzador busca actualizaciones en segundo plano y reúne en un solo panel las novedades, el progreso de descarga y los controles de instalación. Abre una actualización pendiente desde la barra superior o con **Ctrl+U**. Gestiona los avisos automáticos en **Configuración → Sistema → Avisos de actualización**.
 
-1. Comprobación automática en segundo plano (también desde la bandeja o el modal Acerca de) → `Hay una actualización disponible ({versión})`
-2. Vista previa de los cambios con el resumen bilingüe de notas de versión (en inglés o español según el idioma de la app).
-3. Elige tu acción:
-   - **Descargar actualización / Instalar al reiniciar:** la actualización se descarga en segundo plano y se instala silenciosamente al reiniciar.
-   - **Omitir esta versión:** suprime todos los avisos de la versión actual hasta que llegue una más nueva.
-4. El aviso de actualización muestra un resumen `Novedades` con enlace directo a la página de la versión en GitHub.
+1. Revisa las novedades en el idioma de la app o abre las notas completas en GitHub.
+2. Elige **Actualizar ahora** para descargar el instalador. Puedes cancelar la descarga o dejar que termine en segundo plano. En modo portátil, **Descargar versión portable** abre la descarga.
+3. Elige **Reiniciar para actualizar** cuando quieras instalar. **Más tarde** oculta el panel y **Omitir versión** ignora esa versión hasta que haya otra más reciente.
 
 ### Actualización manual
-- `Acerca de → Buscar actualizaciones`, o descarga `CyberLauncher-Setup-{version}.exe` desde [Versiones](https://github.com/CyberGems/CyberLauncher/releases) e instálalo sobre la copia existente (se conserva la configuración)
+
+- Elige **Buscar actualizaciones** en Acerca de o en la bandeja. También puedes descargar `CyberLauncher-Setup-{version}.exe` desde [Versiones](https://github.com/CyberGems/CyberLauncher/releases/latest) e instalarlo sobre la copia existente para conservar tu configuración.
 
 ---
 

@@ -2,7 +2,7 @@
 
 # Settings
 
-Configuration lives in the Settings dialog (gear icon), organized into 6 tabs: `GENERAL`, `APPEARANCE`, `SYSTEM`, `CYBERBOT`, `BACKUP & DATA`, `SEARCH ENGINE`. Everything persists to `%APPDATA%/CyberLauncher/cyber-launcher-config.json` and is included in Backup export. CyberBot options are documented in [Companion](Companion).
+Configuration lives in the Settings dialog (gear icon), organized into 6 tabs: `GENERAL`, `APPEARANCE`, `SYSTEM`, `CYBERBOT ASSISTANT`, `BACKUP & DATA`, `SEARCH ENGINE`. Everything persists to `%APPDATA%/CyberLauncher/cyber-launcher-config.json` and is included in Backup export. CyberBot options are documented in [Companion](Companion).
 
 ---
 
@@ -11,16 +11,16 @@ Configuration lives in the Settings dialog (gear icon), organized into 6 tabs: `
 |---|---|
 | **INTERFACE LANGUAGE** | English / Español, instant switch (`Select the display language for CyberLauncher menus and panels`) |
 | **TOGGLE ACTIVATION SHORTCUT** | Click field + press combo (`Press shortcut keys combination...`); `Reset to default shortcut (Alt+Shift+L)` |
-| **CARD SIZE GRID SCALE** | `Adjust grid scale to view more or fewer apps without scrolling` (card density, not global zoom) |
 | **DISPLAY MONITOR** | Pin a monitor or `Follow cursor` (`...to open where you activate (hotkey, hotspot, or tray)`) |
 | **SCREEN CORNER HOTSPOTS** | `Active Corners` multi-select + `Activation Delay Time` (`Prevents accidental trigger activations`) |
-| **Show Taskbar Tray Icon** | `Displays the CyberLauncher icon in the Windows taskbar panel` |
 
 ---
 
 ## APPEARANCE
 | Setting | Description |
 |---|---|
+| **Card size** | Adjusts the grid size. |
+| **Visible elements** | Controls the top-bar clock, uptime, launch count, and the footer date and time. |
 | **BACKGROUND TYPE** | `Image` / `Gradient` / `Solid` |
 | **PRESET BACKGROUND IMAGES** | `Pick a preset, upload from your PC, or paste an image URL` (one-click, live preview) |
 | **CUSTOM BACKGROUND (URL)** | Paste URL + **Apply**, or **Browse** a local file; 4th grid slot is persistent (`Remove custom image` clears it) |
@@ -41,12 +41,15 @@ See [Customization](Customization) for details.
 | **Hide on Blur / Focus Loss** | `Clicking outside of the launcher window automatically minimizes it` (disabled by default on new installs; launcher hides after launching an item unless pinned) |
 | **Pin icon in Windows system tray** | Card that opens Windows taskbar-icon settings via the native helper (`Open Settings`) |
 | **Reset View State on Launch** | `When opening the launcher, clears search/filter/scroll and sets category to 'All Items' (once per open)` |
-| **Show digital clock in top bar** | `Displays digital time in the header next to CPU and RAM monitors` |
-| **Show system uptime in footer** | Footer uptime segment |
-| **Show launch counter in footer** | Last-24h launches segment |
-| **Show date and time in footer** | Footer clock segment (click opens the Scheduler) |
+| **Show Taskbar Tray Icon** | Shows CyberLauncher in the Windows taskbar. |
+| **Update notifications** | Notifies you when a new version is available. |
+| **System health alerts** | Configure memory and disk-space warnings. |
 
-> ⚠️ Two things the wiki previously listed here do **not** exist in v1.9.1: there is no `Animations` toggle (`sys_animations` is an orphan string in `locales.ts`, never rendered) and no `Blur hide` fade-animation setting (`sys_blur_hide` is likewise unrendered; the real hide behavior is the two toggles above).
+---
+
+## CYBERBOT ASSISTANT
+
+**Integrated CyberBot Assistant** controls the companion inside the launcher. **Floating CyberBot** independently enables the desktop shortcut search and its hotkey. See [Companion](Companion) for alerts and other preferences.
 
 ---
 

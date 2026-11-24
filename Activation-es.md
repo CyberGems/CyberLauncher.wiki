@@ -15,7 +15,7 @@ Pulsa `Alt+Shift+L` para mostrar u ocultar el lanzador desde cualquier aplicaci�
 1. Ve a `Configuración → GENERAL → ATAJO DE ACTIVACIÓN`
 2. Haz clic en el campo del atajo (`Pulsa la combinación de teclas...`)
 3. Pulsa la combinación que quieras
-4. Se guarda automáticamente; usa `Restablecer atajo por defecto (Alt+Shift+L)` para volver atrás
+4. Se guarda automáticamente. Usa el icono de restablecer para recuperar **Alt+Shift+L**, o la escobilla para borrar el atajo.
 
 ### Recomendaciones
 - Incluye al menos un modificador (Alt, Ctrl, Shift) para no chocar con la escritura

@@ -96,17 +96,15 @@ npm run icons     # regenerate public/ icons (needs gitignored artifacts/ master
 
 ## Auto-Update Flow
 
-Updates notify; they never force-install:
+The launcher checks for updates in the background and keeps the release notes, download progress, and installation controls in one panel. Open a pending update from the top bar or with **Ctrl+U**. Manage automatic notices under **Settings → System → Update notifications**.
 
-1. Automatic background check (also triggerable from tray or About modal) → `An update is available ({version})`
-2. Preview changes with the bilingual release-notes peek (in English or Spanish matching your app language).
-3. Choose your action:
-   - **Download update / Install on restart:** The update downloads in the background and installs silently on restart.
-   - **Skip this version:** Suppress all further update notifications for the current release until a newer one arrives.
-4. The update notice shows a `What's new` peek with a direct link to the GitHub release page.
+1. Review the notes in your app language, or open the full release on GitHub.
+2. Choose **Update now** to download the installer. You can cancel or let it finish in the background. In portable mode, **Download portable release** opens the download instead.
+3. Choose **Restart to update** when you are ready to install. **Later** hides the panel, while **Skip version** ignores that release until a newer one arrives.
 
 ### Manual Update
-- `About → Check for updates`, or download `CyberLauncher-Setup-{version}.exe` from [Releases](https://github.com/CyberGems/CyberLauncher/releases) and install over the existing copy (config is preserved)
+
+- Choose **Check for updates** in About or from the tray. You can also download `CyberLauncher-Setup-{version}.exe` from [Releases](https://github.com/CyberGems/CyberLauncher/releases/latest) and install it over the existing copy to keep your configuration.
 
 ---
 

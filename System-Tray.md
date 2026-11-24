@@ -23,7 +23,7 @@ CyberLauncher is a launcher that lives in the tray. The icon is both the fastest
 | **Show Launcher / Hide Launcher** | Toggles the launcher. The activation shortcut is shown next to it. |
 | **New shortcut...** | Opens the new shortcut form. |
 | **Settings...** | Opens CyberLauncher settings. |
-| **Enable CyberBot / Disable CyberBot** | Turns CyberBot on or off, with its own shortcut shown next to the row. The label follows the current state. |
+| **Open floating CyberBot / Hide floating CyberBot** | Shows or hides desktop shortcut search when the floating widget is enabled. Its current shortcut appears next to the command if assigned. |
 | **Recent Shortcuts** | The four most recent launches. Selecting one launches it again. |
 | **View all recent (n)** | Opens a flyout with up to ten recent entries. |
 | **Help** | Opens the help flyout. |
@@ -54,5 +54,5 @@ Windows hides new tray icons behind the overflow (`^`). CyberLauncher shows a on
 
 - **Single instance**: a second launch focuses the existing window instead of starting another copy.
 - **Focus-loss hide** and **Hide on Background Click** send the launcher to the tray; modal dialogs (Add / Edit, Settings, tray-pin tip) temporarily block hide-on-blur.
-- **Ctrl+M** minimizes or hides to the tray.
+- The hide button sends the launcher to the tray. **Alt+F4** quits CyberLauncher.
 - **Start minimized** opens sign-in launches straight to the tray. See [Activation](Activation), [Settings](Settings) and [Keyboard Shortcuts](Keyboard-Shortcuts).
