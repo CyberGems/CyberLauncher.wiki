@@ -25,7 +25,7 @@ Examples: `Alt+Shift+C` → Chrome, `Alt+Shift+V` → VS Code, `Alt+Shift+T` →
 | Shortcut | Action |
 |---|---|
 | **Ctrl+K** | Open Command Palette (search actions, toggle views, open settings) |
-| **Ctrl+Shift+B** | Toggle left sidebar (collapse / expand category icon rail) |
+| **Alt+B** | Toggle left sidebar (collapse / expand category icon rail) |
 | **Ctrl+B** | Toggle right sidebar (collapse / expand most-used panel) |
 | **Ctrl+,** | Open Settings modal |
 | **Alt+M** | Open More options menu |

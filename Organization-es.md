@@ -100,7 +100,7 @@ Arrastra para cambiar el orden:
 
 ### Barra lateral izquierda
 - Lista de categorías con atajos de marcación rápida (`Alt+1…9`, `Alt+0`)
-- **Modo raíl plegable**: se reduce a una barra de iconos de 52 px con `Ctrl+Shift+B` o al pasar el ratón, con transiciones suaves de máscara de fundido
+- **Modo raíl plegable**: se reduce a una barra de iconos de 52 px con `Alt+B` o al pasar el ratón, con transiciones suaves de máscara de fundido
 - Bloque de estadísticas plegable (`Mostrar / Ocultar estadísticas`): total de apps registradas, categorías y aperturas
 
 ### Panel principal

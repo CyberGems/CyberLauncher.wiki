@@ -25,7 +25,7 @@ Ejemplos: `Alt+Shift+C` → Chrome, `Alt+Shift+V` → VS Code, `Alt+Shift+T` →
 | Atajo | Acción |
 |---|---|
 | **Ctrl+K** | Abre la Paleta de comandos (busca acciones, alterna vistas, abre ajustes) |
-| **Ctrl+Shift+B** | Alterna la barra lateral izquierda (pliega / despliega el raíl de iconos de categorías) |
+| **Alt+B** | Alterna la barra lateral izquierda (pliega / despliega el raíl de iconos de categorías) |
 | **Ctrl+B** | Alterna la barra lateral derecha (pliega / despliega el panel de más usados) |
 | **Ctrl+,** | Abre el modal de Configuración |
 | **Alt+M** | Abre el menú Más opciones |

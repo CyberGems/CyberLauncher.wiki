@@ -21,7 +21,7 @@ Aquí puedes consultar las funciones y el uso detallado de CyberLauncher.
 | Función | Descripción |
 |---|---|
 | **Lanzamiento y búsqueda** | Búsqueda difusa, indexación de archivos en todo el sistema, compatibilidad UWP / MSIX (AUMID), Cyber Terminal (`Ctrl+J`), Paleta de comandos (`Ctrl+K`) |
-| **Organización** | Categorías con colores, vista `Todo`, barra lateral plegable (`Ctrl+Shift+B`), sección de favoritos plegable, anclajes en la barra inferior, historial Más usados / Más recientes y reordenación arrastrando |
+| **Organización** | Categorías con colores, vista `Todo`, barra lateral plegable (`Alt+B`), sección de favoritos plegable, anclajes en la barra inferior, historial Más usados / Más recientes y reordenación arrastrando |
 | **Activación** | Atajo global personalizable (`Alt+Shift+L` por defecto), esquinas activas, varios monitores (`Seguir cursor`) y ocultado opcional al perder el foco |
 | **Sistema y monitorización** | HUD de RAM / CPU / disco en tiempo real, HUD de unidades de almacenamiento, centro de energía del sistema con cuenta atrás de seguridad e historial de ejecuciones |
 | **Compañero** | Mensajes animados de CyberBot, respuesta a las aperturas, avisos del sistema, consejos, horario silencioso y banners de copias de seguridad |
