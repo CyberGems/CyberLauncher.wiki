@@ -8,6 +8,8 @@ General rule: `Ctrl` below also works as `Cmd` where applicable; numpad digits w
 
 ---
 
+**Window shortcuts use one modifier plus a key.** Two-modifier combinations are reserved for the global hotkeys that work from any app, apart from the ones Windows users already know: **Ctrl+Shift+N** for a new folder or category, and **Ctrl+Shift+C** / **Ctrl+Shift+V** to copy and paste inside the terminal.
+
 ## Global (Work From Any Application)
 
 | Shortcut | Action | Configurable |

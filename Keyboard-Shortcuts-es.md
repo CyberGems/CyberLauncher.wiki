@@ -8,6 +8,8 @@ Regla general: `Ctrl` también funciona como `Cmd` donde procede; los dígitos d
 
 ---
 
+**Los atajos de ventana usan un modificador más una tecla.** Las combinaciones de dos modificadores quedan para los atajos globales que funcionan desde cualquier aplicación, salvo las que los usuarios de Windows ya conocen: **Ctrl+Mayús+N** para una carpeta o categoría nueva, y **Ctrl+Mayús+C** / **Ctrl+Mayús+V** para copiar y pegar dentro de la terminal.
+
 ## Global (funciona desde cualquier aplicación)
 
 | Atajo | Acción | Configurable |
