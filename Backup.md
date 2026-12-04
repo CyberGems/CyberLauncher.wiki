@@ -34,6 +34,12 @@ A restore brings back:
 2. Under `Import Configuration` (`Restore a previous settings backup (.json)`) press **Import**
 3. Select the export file; all organization is restored
 
+## Language and custom names
+
+Backups retain the selected interface language. Legacy English/Spanish exports remain supported alongside the six current choices. Changing language or restoring a backup preserves custom app/category names, IDs, memberships, paths and favorite/taskbar references.
+
+An absent or invalid language resolves through the system locale, then English. Switching languages does not translate user content. See [Languages and localization](Languages-and-Localization) for review limits.
+
 ## Export format
 
 - A single JSON file chosen in a save dialog, with the default name `cyber-launcher-backup-YYYY-MM-DD.json`

@@ -78,8 +78,8 @@ Yes. `Settings → APPEARANCE → BACKGROUND TYPE → Image`, then pick a preset
 ### How do I change the UI scale?
 Two sliders: `Settings → GENERAL → CARD SIZE GRID SCALE` (card density) and `Settings → APPEARANCE → INTERFACE SCALE` (global zoom). There are no fixed `0.8×–1.4×` presets.
 
-### Can I switch between English and Spanish?
-Yes. `Settings → GENERAL → INTERFACE LANGUAGE`; applies instantly across menus, HUDs, terminal help, and dialogs.
+### Which interface languages can I choose?
+Choose English, Spanish, German, French, Italian or Portuguese (Brazil) under `Settings → GENERAL → INTERFACE LANGUAGE`. Changes apply instantly. See [Languages and localization](Languages-and-Localization) for fallback behavior and pending review.
 
 ---
 
@@ -141,7 +141,7 @@ Open an issue on [GitHub Issues](https://github.com/CyberGems/CyberLauncher/issu
 4. Submit a pull request with a clear description
 
 ### How can I help with translations?
-UI strings live in `src/locales.ts` (English + Spanish objects, new languages follow the same `TranslationKey` pattern). Submit a PR with your translation.
+Translations live in `shared/i18n/locales/*.json`, with English as the reference and `src/locales.ts` as the renderer facade. Locale metadata lives in `shared/i18n/languages.json`. Update every shipped catalog, preserve placeholders and run `npm run i18n:check`, `npm run installer:check` and `npm run test:i18n` before submitting a PR. Native review of German, French, Italian and Portuguese (Brazil) is especially welcome.
 
 ### How can I donate?
 See the [Donate section](https://github.com/CyberGems/CyberLauncher#%EF%B8%8F-donate) on the main README.

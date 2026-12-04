@@ -9,7 +9,7 @@ Configuration lives in the Settings dialog (gear icon), organized into 6 tabs: `
 ## GENERAL
 | Setting | Description |
 |---|---|
-| **INTERFACE LANGUAGE** | English / Español, instant switch (`Select the display language for CyberLauncher menus and panels`) |
+| **INTERFACE LANGUAGE** | English, Spanish, German, French, Italian and Portuguese (Brazil), instant switch; saved in settings and backups. See [Languages and localization](Languages-and-Localization) for fallback and review limits. |
 | **TOGGLE ACTIVATION SHORTCUT** | Click field + press combo (`Press shortcut keys combination...`); `Reset to default shortcut (Alt+Shift+L)` |
 | **DISPLAY MONITOR** | Pin a monitor or `Follow cursor` (`...to open where you activate (hotkey, hotspot, or tray)`) |
 | **SCREEN CORNER HOTSPOTS** | `Active Corners` multi-select + `Activation Delay Time` (`Prevents accidental trigger activations`) |

@@ -2,39 +2,32 @@
 
 # Idiomas y localización en CyberLauncher
 
-CyberLauncher puede mostrar su interfaz en varios idiomas. Esta página explica la meta de idiomas, cómo cambiarlos y qué cubren las traducciones.
-
-La meta de la suite es inglés, español, alemán, francés, italiano y portugués (Brasil). El inglés es la referencia y la reserva. Algunas versiones pueden incluir solo un subconjunto mientras avanza la migración.
-
----
+CyberLauncher incluye inglés, español, alemán, francés, italiano y portugués (Brasil). El inglés es el idioma de referencia y de respaldo.
 
 ## Cambiar el idioma de la interfaz
 
-1. Abre **Ajustes** en CyberLauncher.
-2. Selecciona **Idioma de la interfaz** y elige el idioma que quieras.
-3. Aplica el cambio. Si la app pide reiniciarse, acéptalo.
+1. Abre **Configuración → General** en CyberLauncher.
+2. En **Idioma de la interfaz**, elige el idioma que quieras. El cambio se aplica al instante, sin reiniciar.
+3. La elección se guarda y se incluye en los respaldos. Restaurar un respaldo recupera su idioma válido.
 
-El idioma elegido se guarda en la configuración de la app y sigue activo después de cerrarla.
-
----
+Sin una elección guardada válida, la app utiliza el idioma del sistema si está disponible; en caso contrario, utiliza el inglés. Las variantes regionales se resuelven al idioma admitido. El portugués utiliza el formato de Brasil.
 
 ## Qué cubren las traducciones
 
-- Menús, botones, diálogos, avisos y mensajes de estado.
-- Entradas del menú de bandeja y textos del instalador cuando ofrece selector de idioma.
-- Etiquetas de atajos y textos de ayuda que forman parte de la interfaz.
+- Configuración inicial, menús, botones, ajustes, tooltips, nombres accesibles y mensajes de estado.
+- Bandeja, diálogos nativos, alertas, CyberBot y ventanas auxiliares, con actualización del idioma mediante los datos compartidos.
+- Los siete comandos del menú contextual propio de los campos editables y la ayuda de la terminal.
+- El instalador ofrece los mismos seis idiomas y muestra el selector también al reinstalar. Su elección es independiente del idioma guardado en la app.
 
-El contenido del usuario no se traduce. Los títulos de artículos, notas, nombres de archivo y elementos del portapapeles conservan el idioma en que se crearon.
+Cambiar de idioma conserva los nombres personalizados de apps y categorías, sus identificadores y sus relaciones. Los respaldos antiguos en inglés y español siguen siendo compatibles. Los nombres de archivo, rutas y contenido del usuario no se traducen.
 
----
+## Respaldo y límites de verificación
 
-## Reserva y limitaciones
-
-- Se usa el inglés cuando falta una traducción.
-- Las fechas y los números siguen las reglas del idioma seleccionado cuando la app lo admite.
-- Algunas apps todavía están migrando a los seis idiomas. La app instalada muestra los idiomas disponibles en esa versión.
-- Las capturas del README y la wiki se mantienen en inglés y español. Son material de documentación, no una afirmación de que la interfaz solo admita dos idiomas.
-
----
+- El inglés se utiliza como respaldo. Los controles de CI rechazan claves ausentes, textos vacíos y marcadores incompatibles en los seis catálogos.
+- Las fechas, los números y las reglas de plural usan el idioma seleccionado. Las notas de versión históricas conservan sus secciones en inglés y español; si no hay sección traducida, se muestra la fuente en inglés.
+- Los textos en alemán, francés, italiano y portugués (Brasil) no cuentan todavía con revisión de hablantes nativos.
+- Pasan las pruebas automáticas de idioma, restauración, menús y datos de ventanas, además de compilación y comprobaciones del paquete. En Windows se observaron los seis idiomas del instalador, su bienvenida en portugués de Brasil y las seis opciones de Configuración.
+- Sigue pendiente la revisión visual completa en los seis idiomas: cambios en vivo, todas las pantallas, bandeja y diálogos, menús de edición, accesibilidad, ventanas estrechas y variantes de apariencia. Tampoco se comprobó una instalación real ni el arranque de una distribución instalada o portable.
+- Las capturas del README y la wiki se mantienen en inglés y español. No acreditan una revisión visual de todos los idiomas. La [auditoría integrada](https://github.com/CyberGems/CyberLauncher/blob/main/docs/i18n-migration-plan.md#stage-6-integrated-audit-and-handoff) registra las pruebas y los pendientes.
 
 Más información: [¿Cómo se usa CyberLauncher?](How-Do-You-Use-es)

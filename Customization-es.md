@@ -59,13 +59,13 @@ Mientras arrastras los deslizadores de fondo o cambias imágenes y colores, el d
 
 ## Idioma
 
-### Interfaz bilingüe
-CyberLauncher incluye una interfaz completa en inglés y español (`locales.ts`, cambio instantáneo, guardado en la configuración y en la exportación de copias).
+### Interfaz en seis idiomas
+CyberLauncher incluye inglés, español, alemán, francés, italiano y portugués (Brasil), con cambio instantáneo e idioma guardado en ajustes y respaldos. Consulta [Idiomas y localización](Languages-and-Localization-es) para conocer el idioma de respaldo y la revisión visual y lingüística pendiente.
 
 ### Cambiar de idioma
 1. Ve a `Configuración → GENERAL → IDIOMA DE LA INTERFAZ`
 2. `Selecciona el idioma de visualización de los menús y paneles de CyberLauncher`
-3. Elige English o Español; el cambio se aplica al instante
+3. Elige cualquiera de los seis idiomas; el cambio se aplica al instante
 
 ### Alcance de la traducción
 Están traducidos los menús, botones, etiquetas de ajustes, tooltips, pistas (`'>' Terminal  •  [Tab] Sistema`), notificaciones, confirmaciones, HUD, ayuda de la terminal y diálogos de actualización.

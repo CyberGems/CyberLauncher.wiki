@@ -34,6 +34,12 @@ Una restauración recupera:
 2. En `Importar configuración` (`Restaura una copia de ajustes anterior (.json)`) pulsa **Importar**
 3. Selecciona el archivo exportado; toda la organización se restaura
 
+## Idioma y nombres personalizados
+
+Los respaldos conservan el idioma de interfaz elegido. Las exportaciones antiguas en inglés y español siguen siendo compatibles junto con las seis opciones actuales. Cambiar de idioma o restaurar un respaldo preserva nombres personalizados de apps y categorías, identificadores, relaciones, rutas y referencias de favoritos y barra de tareas.
+
+Un idioma ausente o no válido se resuelve mediante el idioma del sistema y después el inglés. Cambiar de idioma no traduce el contenido del usuario. Consulta [Idiomas y localización](Languages-and-Localization-es) para conocer los límites de revisión.
+
 ## Formato de exportación
 
 - Un único archivo JSON elegido en un diálogo de guardado, con el nombre predeterminado `cyber-launcher-backup-YYYY-MM-DD.json`

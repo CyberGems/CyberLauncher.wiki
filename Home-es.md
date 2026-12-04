@@ -26,7 +26,7 @@ Aquí puedes consultar las funciones y el uso detallado de CyberLauncher.
 | **Sistema y monitorización** | HUD de RAM / CPU / disco en tiempo real, HUD de unidades de almacenamiento, centro de energía del sistema con cuenta atrás de seguridad e historial de ejecuciones |
 | **Compañero** | Mensajes animados de CyberBot, respuesta a las aperturas, avisos del sistema, consejos, horario silencioso y banners de copias de seguridad |
 | **Programador** | Programa aperturas de apps o comandos de consola con cronómetro y avisos de escritorio independientes |
-| **Personalización** | Imágenes de fondo, degradados, colores sólidos, desenfoque, opacidad, escala de la interfaz y bilingüe EN / ES |
+| **Personalización** | Imágenes de fondo, degradados, colores sólidos, desenfoque, opacidad, escala de la interfaz y seis idiomas |
 
 ### Política de privacidad
 
@@ -37,7 +37,7 @@ La declaración completa de la app, con la lista de conexiones automáticas y c�
 ## Novedades recientes
 
 - **Copias portables entre equipos:** Los respaldos automáticos (3 copias por defecto) y manuales incrustan iconos personalizados y fondos locales para restaurar todo intacto incluso en otro PC.
-- **Configuración inicial más fluida y Asistente CyberBot:** Asistente bilingüe con accesos iniciales listos (5 categorías, 5 favoritos, 5 anclajes en barra) y activación opcional de CyberBot, además de globos unificados y brillo moderado en modales.
+- **Configuración inicial más fluida y Asistente CyberBot:** Asistente en seis idiomas con accesos iniciales listos (5 categorías, 5 favoritos, 5 anclajes en barra) y activación opcional de CyberBot, además de globos unificados y brillo moderado en modales.
 - **Organización y programador refinados:** Icono en la cabecera `TODO` y categorías, sección `FAVORITOS` plegable con contador, recuperación o borrado de accesos no encontrados, ocultar al perder foco desactivado por defecto, memoria de categoría en UWP, buscador inline en el programador y reloj analógico rediseñado.
 
 Consulta el [Historial de cambios](https://github.com/CyberGems/CyberLauncher/releases) para ver todas las versiones.

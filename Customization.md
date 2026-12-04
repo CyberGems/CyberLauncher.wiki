@@ -59,13 +59,13 @@ While you drag background sliders or change image / colors, blur is temporarily 
 
 ## Language
 
-### Bilingual UI
-CyberLauncher ships a full English / Spanish interface (`locales.ts`, instant switch, persisted in config + Backup export).
+### Six-language UI
+CyberLauncher includes English, Spanish, German, French, Italian and Portuguese (Brazil), with instant switching and the choice saved in settings and backups. See [Languages and localization](Languages-and-Localization) for fallback behavior and pending visual and linguistic review.
 
 ### Switching Language
 1. Go to `Settings → GENERAL → INTERFACE LANGUAGE`
 2. `Select the display language for CyberLauncher menus and panels`
-3. Choose English or Español; changes apply instantly
+3. Choose any of the six languages; changes apply instantly
 
 ### Translation Scope
 Menus, buttons, settings labels, tooltips, hints (`'>' Terminal  •  [Tab] System`), notifications, confirmations, HUDs, terminal help, and update dialogs are all translated.

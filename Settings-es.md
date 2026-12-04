@@ -9,7 +9,7 @@ La configuración vive en el diálogo de Configuración (icono de engranaje), or
 ## GENERAL
 | Opción | Descripción |
 |---|---|
-| **IDIOMA DE LA INTERFAZ** | English / Español, cambio instantáneo (`Selecciona el idioma de visualización de los menús y paneles de CyberLauncher`) |
+| **IDIOMA DE LA INTERFAZ** | Inglés, español, alemán, francés, italiano y portugués (Brasil), cambio instantáneo; guardado en ajustes y respaldos. Consulta [Idiomas y localización](Languages-and-Localization-es) para conocer el respaldo y los límites de revisión. |
 | **ATAJO DE ACTIVACIÓN** | Haz clic en el campo y pulsa la combinación (`Pulsa la combinación de teclas...`); `Restablecer atajo por defecto (Alt+Shift+L)` |
 | **MONITOR DE PANTALLA** | Ancla un monitor o elige `Seguir cursor` (`...para abrir donde actives (atajo, esquina o bandeja)`) |
 | **ESQUINAS ACTIVAS DE PANTALLA** | Selección múltiple de `Esquinas activas` + `Retardo de activación` (`Evita activaciones accidentales`) |

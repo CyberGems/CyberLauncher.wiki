@@ -78,8 +78,8 @@ Sí. `Configuración → APARIENCIA → TIPO DE FONDO → Imagen`, y después el
 ### ¿Cómo cambio la escala de la interfaz?
 Dos deslizadores: `Configuración → GENERAL → ESCALA DE CUADRÍCULA DE TARJETAS` (densidad de tarjetas) y `Configuración → APARIENCIA → ESCALA DE LA INTERFAZ` (zoom global). No hay presets fijos `0.8×–1.4×`.
 
-### ¿Puedo alternar entre inglés y español?
-Sí. `Configuración → GENERAL → IDIOMA DE LA INTERFAZ`; se aplica al instante en menús, HUD, ayuda de la terminal y diálogos.
+### ¿Qué idiomas de interfaz puedo elegir?
+Elige inglés, español, alemán, francés, italiano o portugués (Brasil) en `Configuración → GENERAL → IDIOMA DE LA INTERFAZ`. El cambio se aplica al instante. Consulta [Idiomas y localización](Languages-and-Localization-es) para conocer el respaldo y la revisión pendiente.
 
 ---
 
@@ -141,7 +141,7 @@ Abre una incidencia en [GitHub Issues](https://github.com/CyberGems/CyberLaunche
 4. Envía una solicitud de cambios con una descripción clara
 
 ### ¿Cómo ayudo con las traducciones?
-Los textos de la interfaz están en `src/locales.ts` (objetos de inglés y español; los idiomas nuevos siguen el mismo patrón `TranslationKey`). Envía una PR con tu traducción.
+Las traducciones están en `shared/i18n/locales/*.json`, con el inglés como referencia y `src/locales.ts` como fachada del renderer. Los metadatos viven en `shared/i18n/languages.json`. Actualiza todos los catálogos, conserva los marcadores y ejecuta `npm run i18n:check`, `npm run installer:check` y `npm run test:i18n` antes de enviar una PR. Se agradece especialmente la revisión nativa de alemán, francés, italiano y portugués (Brasil).
 
 ### ¿Cómo puedo donar?
 Consulta la [sección Donar](https://github.com/CyberGems/CyberLauncher#%EF%B8%8F-donate) del README principal.

@@ -21,7 +21,7 @@ Esta guía explica cómo instalar CyberLauncher, compilarlo desde el código fue
 
 ### Instalador (recomendado)
 1. Descarga el instalador (`CyberLauncher-Setup-{version}.exe`) desde [Versiones](https://github.com/CyberGems/CyberLauncher/releases/latest) (Windows 64 bits)
-2. Ejecuta el `.exe` (asistente NSIS temático con marca personalizada y página de bienvenida)
+2. Ejecuta el `.exe` y elige inglés, español, alemán, francés, italiano o portugués (Brasil). El selector también aparece al reinstalar.
 3. Elige el directorio de instalación cuando se te pida (`allowToChangeInstallationDirectory`, elevación permitida)
 4. Termina; la app se abre automáticamente (`runAfterFinish`)
 
@@ -98,7 +98,7 @@ npm run icons     # regenera los iconos de public/ (necesita los másteres de ar
 
 El lanzador busca actualizaciones en segundo plano y reúne en un solo panel las novedades, el progreso de descarga y los controles de instalación. Abre una actualización pendiente desde la barra superior o con **Ctrl+U**. Gestiona los avisos automáticos en **Configuración → Sistema → Avisos de actualización**.
 
-1. Revisa las novedades en el idioma de la app o abre las notas completas en GitHub.
+1. Revisa las novedades en el idioma de la app cuando exista una sección traducida; si no, se muestra la fuente en inglés. Las versiones históricas conservan sus secciones en inglés y español. También puedes abrir las notas completas en GitHub.
 2. Elige **Actualizar ahora** para descargar el instalador. Puedes cancelar la descarga o dejar que termine en segundo plano. En modo portátil, **Descargar versión portable** abre la descarga.
 3. Elige **Reiniciar para actualizar** cuando quieras instalar. **Más tarde** oculta el panel y **Omitir versión** ignora esa versión hasta que haya otra más reciente.
 

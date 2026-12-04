@@ -21,7 +21,7 @@ This guide covers installing CyberLauncher, building from source, and keeping it
 
 ### Installer (Recommended)
 1. Download the installer (`CyberLauncher-Setup-{version}.exe`) from [Releases](https://github.com/CyberGems/CyberLauncher/releases/latest) (Windows 64-bit)
-2. Run the `.exe` (Thematic NSIS wizard with custom branding and welcome page)
+2. Run the `.exe` and choose English, Spanish, German, French, Italian or Portuguese (Brazil). The language selector also appears on reinstalls.
 3. Choose install directory when prompted (`allowToChangeInstallationDirectory`, elevation allowed)
 4. Finish; the app launches automatically (`runAfterFinish`)
 
@@ -98,7 +98,7 @@ npm run icons     # regenerate public/ icons (needs gitignored artifacts/ master
 
 The launcher checks for updates in the background and keeps the release notes, download progress, and installation controls in one panel. Open a pending update from the top bar or with **Ctrl+U**. Manage automatic notices under **Settings → System → Update notifications**.
 
-1. Review the notes in your app language, or open the full release on GitHub.
+1. Review the notes in your app language when a translated section exists; otherwise the English source is shown. Historical releases retain English/Spanish sections. You can also open the full release on GitHub.
 2. Choose **Update now** to download the installer. You can cancel or let it finish in the background. In portable mode, **Download portable release** opens the download instead.
 3. Choose **Restart to update** when you are ready to install. **Later** hides the panel, while **Skip version** ignores that release until a newer one arrives.
 

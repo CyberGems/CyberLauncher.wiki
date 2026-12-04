@@ -26,7 +26,7 @@ Here you can learn about the functions and detailed usage of CyberLauncher.
 | **System & Monitoring** | Real-time RAM / CPU / disk HUD, storage-drives HUD, system power hub with safety countdown, execution history |
 | **Companion** | CyberBot's animated messages, launch feedback, system notices, tips, quiet hours, and backup banners |
 | **Scheduler** | Schedule app launches or console commands with chronometer and standalone desktop alerts |
-| **Customization** | Background images, gradients, solid colors, backdrop blur, opacity, UI scale, bilingual EN / ES |
+| **Customization** | Background images, gradients, solid colors, backdrop blur, opacity, UI scale, six interface languages |
 
 ### Privacy policy
 
@@ -37,7 +37,7 @@ The full per-app statement, including the list of automatic connections and how 
 ## Recent highlights
 
 - **Portable backups across PCs:** Automatic (3 retained copies by default) and manual backups embed custom local icons and wallpapers, so restoring works intact even on another machine.
-- **Smoother onboarding and CyberBot Assistant:** Bilingual first-run setup with curated starter items (5 categories, 5 favorites, 5 taskbar shortcuts) and optional CyberBot Assistant opt-in, plus unified command bubbles and calmed modal glow.
+- **Smoother onboarding and CyberBot Assistant:** Six-language first-run setup with curated starter items (5 categories, 5 favorites, 5 taskbar shortcuts) and optional CyberBot Assistant opt-in, plus unified command bubbles and calmed modal glow.
 - **Refined organization & scheduler:** `All Items` section header icons, collapsible `FAVORITES` header with count badge, missing target recovery/delete modal, hide-on-blur off by default, UWP category memory, inline scheduler shortcut search, and redesigned analog clock dial.
 
 See [Changelog](https://github.com/CyberGems/CyberLauncher/releases) for full history.

@@ -2,39 +2,32 @@
 
 # Languages and localization in CyberLauncher
 
-CyberLauncher can display its interface in several languages. This page explains the language target, how to switch, and what the translations cover.
-
-The suite target is English, Spanish, German, French, Italian and Portuguese (Brazil). English is the reference locale and the fallback. Some builds may ship a subset while a migration is in progress.
-
----
+CyberLauncher includes English, Spanish, German, French, Italian and Portuguese (Brazil). English is the reference locale and the fallback.
 
 ## Change the interface language
 
-1. Open **Settings** in CyberLauncher.
-2. Select **Interface language** and choose the language you want.
-3. Apply the change. If the app asks for a restart, accept it.
+1. Open **Settings → General** in CyberLauncher.
+2. Under **Interface language**, choose the language you want. The change applies instantly, without restarting.
+3. The choice is saved and included in backups. Restoring a backup restores its valid language choice.
 
-The chosen language is stored in the app settings and stays active after the app closes.
-
----
+Without a valid saved choice, the app uses the system language when supported, otherwise English. Regional variants resolve to the supported language. Portuguese uses Brazilian formatting.
 
 ## What translations cover
 
-- Menus, buttons, dialogs, tooltips and status messages.
-- Tray menu entries and installer text when the installer offers a language selector.
-- Shortcut labels and help text that are part of the interface.
+- Onboarding, menus, buttons, settings, tooltips, accessible names and status messages.
+- Tray, native dialogs, alerts, CyberBot and auxiliary windows, with language updates through shared payloads.
+- All seven commands in the app's editable-field context menu and terminal help.
+- The installer offers the same six languages and shows its selector on reinstalls too. Its choice is independent of the app's saved language.
 
-User content is not translated. Article titles, notes, file names and clipboard items keep the language they were created in.
+Switching languages preserves custom app/category names, IDs and relationships. Legacy English/Spanish backups remain supported. File names, paths and user content are not translated.
 
----
+## Fallback and verification limits
 
-## Fallback and limitations
-
-- English is used when a translation is missing.
-- Dates and numbers follow the formatting rules of the selected language where the app supports them.
-- Some apps are still migrating to all six languages. The installed app shows the languages available in that build.
-- Screenshots in the README and wiki stay in English and Spanish. They are documentation assets, not a claim that the interface only supports two languages.
-
----
+- English is the fallback. CI guards reject missing keys, empty values and incompatible placeholders across all six catalogs.
+- Dates, numbers and plural rules use the selected locale. Historical release notes retain their English/Spanish sections; without a translated section, the English source is shown.
+- German, French, Italian and Portuguese (Brazil) wording has not yet been reviewed by native speakers.
+- Automated locale, restore, menu and window-payload tests pass, along with build and archive checks. Windows review observed the six installer choices, its Brazilian Portuguese welcome page and all six Settings options.
+- A complete visual review in all six languages remains pending: live switching, every screen, tray and dialogs, editing menus, accessibility, narrow windows and appearance presets. An actual installation and installed/portable distribution startup were not checked either.
+- README and wiki screenshots remain in English and Spanish. They do not establish visual review of every language. The [integrated audit](https://github.com/CyberGems/CyberLauncher/blob/main/docs/i18n-migration-plan.md#stage-6-integrated-audit-and-handoff) records the checks and open work.
 
 Learn more: [How Do You Use CyberLauncher?](How-Do-You-Use)
