@@ -10,7 +10,7 @@ CyberLauncher incluye inglés, español, alemán, francés, italiano y portugué
 2. En **Idioma de la interfaz**, elige el idioma que quieras. El cambio se aplica al instante, sin reiniciar.
 3. La elección se guarda y se incluye en los respaldos. Restaurar un respaldo recupera su idioma válido.
 
-Sin una elección guardada válida, la app utiliza el idioma del sistema si está disponible; en caso contrario, utiliza el inglés. Las variantes regionales se resuelven al idioma admitido. El portugués utiliza el formato de Brasil.
+Un idioma válido del disco o del respaldo tiene prioridad sobre la elección en caché. Sin ninguno de ellos, la app utiliza el idioma del sistema si está disponible; en caso contrario, utiliza el inglés. Las variantes regionales se resuelven al idioma admitido. El portugués utiliza el formato de Brasil.
 
 ## Qué cubren las traducciones
 

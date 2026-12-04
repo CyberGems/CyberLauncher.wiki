@@ -38,7 +38,7 @@ A restore brings back:
 
 Backups retain the selected interface language. Legacy English/Spanish exports remain supported alongside the six current choices. Changing language or restoring a backup preserves custom app/category names, IDs, memberships, paths and favorite/taskbar references.
 
-An absent or invalid language resolves through the system locale, then English. Switching languages does not translate user content. See [Languages and localization](Languages-and-Localization) for review limits.
+If a backup has no valid language, the current valid language choice is retained. Without one, the system locale is used, then English. Switching languages does not translate user content. See [Languages and localization](Languages-and-Localization) for review limits.
 
 ## Export format
 

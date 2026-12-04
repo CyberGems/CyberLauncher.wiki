@@ -38,7 +38,7 @@ Una restauración recupera:
 
 Los respaldos conservan el idioma de interfaz elegido. Las exportaciones antiguas en inglés y español siguen siendo compatibles junto con las seis opciones actuales. Cambiar de idioma o restaurar un respaldo preserva nombres personalizados de apps y categorías, identificadores, relaciones, rutas y referencias de favoritos y barra de tareas.
 
-Un idioma ausente o no válido se resuelve mediante el idioma del sistema y después el inglés. Cambiar de idioma no traduce el contenido del usuario. Consulta [Idiomas y localización](Languages-and-Localization-es) para conocer los límites de revisión.
+Si el respaldo no incluye un idioma válido, se conserva la elección actual válida. Sin ella, se usa el idioma del sistema y después el inglés. Cambiar de idioma no traduce el contenido del usuario. Consulta [Idiomas y localización](Languages-and-Localization-es) para conocer los límites de revisión.
 
 ## Formato de exportación
 

@@ -10,7 +10,7 @@ CyberLauncher includes English, Spanish, German, French, Italian and Portuguese 
 2. Under **Interface language**, choose the language you want. The change applies instantly, without restarting.
 3. The choice is saved and included in backups. Restoring a backup restores its valid language choice.
 
-Without a valid saved choice, the app uses the system language when supported, otherwise English. Regional variants resolve to the supported language. Portuguese uses Brazilian formatting.
+A valid disk or backup language takes precedence over the cached choice. Without either, the app uses the system language when supported, otherwise English. Regional variants resolve to the supported language. Portuguese uses Brazilian formatting.
 
 ## What translations cover
 
