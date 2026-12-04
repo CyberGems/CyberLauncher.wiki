@@ -8,6 +8,7 @@
 **Primeros pasos**
 - [Compañero: CyberBot](Companion-es)
 - [¿Cómo se usa CyberLauncher?](How-Do-You-Use-es)
+- [Idiomas y localización](Languages-and-Localization-es)
 
 **Funciones principales**
 - [Lanzamiento y búsqueda](Launch-and-Search-es)
@@ -32,6 +33,7 @@
 **Getting Started**
 - [Companion](Companion)
 - [How Do You Use CyberLauncher?](How-Do-You-Use)
+- [Languages and localization](Languages-and-Localization)
 
 **Core Features**
 - [Launch & Search](Launch-and-Search)
