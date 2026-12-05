@@ -34,16 +34,6 @@ La declaración completa de la app, con la lista de conexiones automáticas y c�
 
 ---
 
-## Novedades recientes
-
-- **Copias portables entre equipos:** Los respaldos automáticos (3 copias por defecto) y manuales incrustan iconos personalizados y fondos locales para restaurar todo intacto incluso en otro PC.
-- **Configuración inicial más fluida y Asistente CyberBot:** Asistente en seis idiomas con accesos iniciales listos (5 categorías, 5 favoritos, 5 anclajes en barra) y activación opcional de CyberBot, además de globos unificados y brillo moderado en modales.
-- **Organización y programador refinados:** Icono en la cabecera `TODO` y categorías, sección `FAVORITOS` plegable con contador, recuperación o borrado de accesos no encontrados, ocultar al perder foco desactivado por defecto, memoria de categoría en UWP, buscador inline en el programador y reloj analógico rediseñado.
-
-Consulta el [Historial de cambios](https://github.com/CyberGems/CyberLauncher/releases) para ver todas las versiones.
-
----
-
 ## Primeros pasos
 
 1. Descarga el instalador más reciente (Windows 64 bits) desde [Versiones](https://github.com/CyberGems/CyberLauncher/releases/latest)
