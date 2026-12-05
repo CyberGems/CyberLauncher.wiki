@@ -30,4 +30,18 @@ Switching languages preserves custom app/category names, IDs and relationships. 
 - A complete visual review in all six languages remains pending: live switching, every screen, tray and dialogs, editing menus, accessibility, narrow windows and appearance presets. An actual installation and installed/portable distribution startup were not checked either.
 - README and wiki screenshots remain in English and Spanish. They do not establish visual review of every language. The [integrated audit](https://github.com/CyberGems/CyberLauncher/blob/main/docs/i18n-migration-plan.md#stage-6-integrated-audit-and-handoff) records the checks and open work.
 
+## Help translate
+
+Corrections go to the language catalog in the app repository, not to this wiki. This page explains the feature; the catalog feeds the app and is checked in CI.
+
+- Edit one catalog: `shared/i18n/locales/<language>.json`. Brazilian Portuguese uses `pt.json` here.
+- Change only the translated value. Keep every key and placeholder untouched.
+- Leave product names, shortcut chips and code identifiers as they are.
+- Run `npm run i18n:check` before opening the pull request.
+- Send one pull request per language and explain which string changed and why.
+
+If the text you want to fix is not in a catalog, for example installer text, open an issue in the app repository.
+
+A new language needs more than a catalog: the language registry, all catalogs, the installer and the localization guards. Open an issue first so the change can be planned.
+
 Learn more: [How Do You Use CyberLauncher?](How-Do-You-Use)

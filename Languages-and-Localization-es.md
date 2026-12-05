@@ -30,4 +30,18 @@ Cambiar de idioma conserva los nombres personalizados de apps y categorías, sus
 - Sigue pendiente la revisión visual completa en los seis idiomas: cambios en vivo, todas las pantallas, bandeja y diálogos, menús de edición, accesibilidad, ventanas estrechas y variantes de apariencia. Tampoco se comprobó una instalación real ni el arranque de una distribución instalada o portable.
 - Las capturas del README y la wiki se mantienen en inglés y español. No acreditan una revisión visual de todos los idiomas. La [auditoría integrada](https://github.com/CyberGems/CyberLauncher/blob/main/docs/i18n-migration-plan.md#stage-6-integrated-audit-and-handoff) registra las pruebas y los pendientes.
 
+## Ayuda a traducir
+
+Las correcciones van al catálogo de idioma del repositorio de la app, no a esta wiki. Esta página explica la función; el catálogo alimenta la app y se verifica en CI.
+
+- Edita un catálogo: `shared/i18n/locales/<language>.json`. Aquí el portugués de Brasil usa `pt.json`.
+- Cambia solo el valor traducido. No toques claves ni marcadores de posición.
+- Deja tal cual los nombres de producto, las teclas de atajo y los identificadores de código.
+- Ejecuta `npm run i18n:check` antes de abrir el pull request.
+- Envía un pull request por idioma y explica qué cadena cambió y por qué.
+
+Si el texto que quieres corregir no está en un catálogo, por ejemplo el texto del instalador, abre un issue en el repositorio de la app.
+
+Añadir un idioma nuevo requiere algo más que un catálogo: el registro de idiomas, todos los catálogos, el instalador y las guardias de localización. Abre un issue primero para planificarlo.
+
 Más información: [¿Cómo se usa CyberLauncher?](How-Do-You-Use-es)
