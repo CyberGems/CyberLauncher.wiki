@@ -23,10 +23,10 @@ Aquí puedes consultar las funciones y el uso detallado de CyberLauncher.
 | **Lanzamiento y búsqueda** | Búsqueda difusa, indexación de archivos en todo el sistema, compatibilidad UWP / MSIX (AUMID), Cyber Terminal (`Ctrl+J`), Paleta de comandos (`Ctrl+K`) |
 | **Organización** | Categorías con colores, vista `Todo`, barra lateral plegable (`Alt+B`), sección de favoritos plegable, anclajes en la barra inferior, historial Más usados / Más recientes y reordenación arrastrando |
 | **Activación** | Atajo global personalizable (`Alt+Shift+L` por defecto), esquinas activas, varios monitores (`Seguir cursor`) y ocultado opcional al perder el foco |
-| **Sistema y monitorización** | HUD de RAM / CPU / disco en tiempo real, HUD de unidades de almacenamiento, centro de energía del sistema con cuenta atrás de seguridad e historial de ejecuciones |
+| **Sistema y monitorización** | Monitores de RAM y disco en la barra superior con HUD del sistema, HUD de unidades de almacenamiento, centro de energía con confirmación y retardo opcional e historial de ejecuciones |
 | **Compañero** | Mensajes animados de CyberBot, respuesta a las aperturas, avisos del sistema, consejos, horario silencioso y banners de copias de seguridad |
 | **Programador** | Programa aperturas de apps o comandos de consola con cronómetro y avisos de escritorio independientes |
-| **Personalización** | Imágenes de fondo, degradados, colores sólidos, desenfoque, opacidad, escala de la interfaz y seis idiomas |
+| **Personalización** | Imágenes de fondo, degradados, colores sólidos, desenfoque, opacidad, escala de tarjetas y seis idiomas |
 
 ### Política de privacidad
 
@@ -41,7 +41,7 @@ La declaración completa de la app, con la lista de conexiones automáticas y c�
 3. Pulsa `Alt+Shift+L` (por defecto) para abrir el lanzador
 4. Empieza a escribir para buscar y abrir aplicaciones
 
-> ¿Es una instalación nueva? Consulta [Instalación y configuración](Installation-and-Setup-es) para el inicio automático, la ubicación de los datos (`%APPDATA%/CyberLauncher/cyber-launcher-config.json`) y la compilación desde el código fuente.
+> ¿Es una instalación nueva? Consulta [Instalación y configuración](Installation-and-Setup-es) para el inicio automático, la ubicación de los datos (`%APPDATA%/CyberLauncher/cyber-launcher-config.json`, o la carpeta `data` junto al ejecutable en la versión portátil) y la compilación desde el código fuente.
 
 ---
 
@@ -58,7 +58,7 @@ La declaración completa de la app, con la lista de conexiones automáticas y c�
 - [Compañero](Companion-es): ajustes de CyberBot, horario silencioso, comportamiento y notificaciones
 
 ### Configuración
-- [Personalización](Customization-es) — Fondos, desenfoque, opacidad y escala de la interfaz
+- [Personalización](Customization-es) — Fondos, desenfoque, opacidad y escala de tarjetas
 - [Configuración](Settings-es) — Todas las opciones configurables
 - [Atajos de teclado](Keyboard-Shortcuts-es) — Referencia completa de atajos
 - [Instalación y configuración](Installation-and-Setup-es) — Instalación, compilación e inicio automático

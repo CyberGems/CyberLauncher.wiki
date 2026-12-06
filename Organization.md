@@ -100,7 +100,7 @@ Drag to reorder:
 
 ### Left Sidebar
 - Category list with speed-dial hotkeys (`Alt+1…9`, `Alt+0`)
-- **Collapsible Rail Mode**: Collapse into a compact 52px icon rail with `Alt+B` or on hover, with smooth fade mask transitions
+- **Collapsible Rail Mode**: Collapse into a compact 52px icon rail with `Alt+B` or the rail chevron, with smooth fade mask transitions
 - Collapsible statistics block (`Show / Hide statistics`): total registered apps, total categories, total launches
 
 ### Main Panel

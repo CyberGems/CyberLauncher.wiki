@@ -2,7 +2,7 @@
 
 # Copias de seguridad
 
-CyberLauncher combina un motor de copias automáticas programadas con exportación e importación manual en JSON, ambos en **Configuración → COPIAS Y DATOS**.
+CyberLauncher combina un motor de copias automáticas programadas con exportación e importación manual en JSON, ambos en **Configuración → RESPALDO Y DATOS**.
 
 Una restauración recupera:
 
@@ -24,13 +24,13 @@ Una restauración recupera:
 
 ## Exportar configuración
 
-1. Ve a `Configuración → COPIAS Y DATOS`
+1. Ve a `Configuración → RESPALDO Y DATOS`
 2. En `Exportar configuración` (`Guarda tus apps y ajustes en un archivo JSON`) pulsa **Exportar**
 3. Elige dónde guardar
 
 ## Importar configuración
 
-1. Ve a `Configuración → COPIAS Y DATOS`
+1. Ve a `Configuración → RESPALDO Y DATOS`
 2. En `Importar configuración` (`Restaura una copia de ajustes anterior (.json)`) pulsa **Importar**
 3. Selecciona el archivo exportado; toda la organización se restaura
 

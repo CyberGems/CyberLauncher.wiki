@@ -33,7 +33,7 @@ Esta guía explica cómo instalar CyberLauncher, compilarlo desde el código fue
 ### Primer inicio
 1. Pulsa `Alt+Shift+L` para invocar el lanzador
 2. Opcional: `Configuración → SISTEMA → ABRIR AUTOMÁTICAMENTE CON WINDOWS` (+ `INICIAR MINIMIZADO` para arrancar solo en la bandeja)
-3. Opcional: `Configuración → COPIAS Y DATOS → Restaurar accesos` para incorporar las utilidades de Windows
+3. Opcional: `Configuración → RESPALDO Y DATOS → Restaurar accesos` para incorporar las utilidades de Windows
 
 ### Windows SmartScreen
 
@@ -51,7 +51,7 @@ Para continuar:
 ### Requisitos previos
 | Herramienta | Versión |
 |---|---|
-| **Node.js** | v18+ (CI compila con Node 22) |
+| **Node.js** | 22.12 o posterior (CI compila con Node 22) |
 | **Git** | Cualquier versión reciente |
 | **Windows** | Necesario para empaquetar (NSIS + `open-taskbar-settings.exe`) |
 
@@ -117,7 +117,7 @@ El lanzador busca actualizaciones en segundo plano y reúne en un solo panel las
 | **Estado de la ventana** | `%APPDATA%/CyberLauncher/window-state.json` |
 | **Caché de iconos** | `%APPDATA%/CyberLauncher/icon-cache/` |
 
-`Acerca de → Abrir carpeta` la muestra en el Explorador; `Acerca de → Copiar diagnóstico` copia información del entorno para los informes de errores. Cierra la app antes de editar el JSON a mano.
+`Configuración → RESPALDO Y DATOS → ALMACENAMIENTO Y DIAGNÓSTICO → Abrir Carpeta de Datos` la muestra en el Explorador; `Acerca de → Copiar diagnóstico` copia información del entorno para los informes de errores. Cierra la app antes de editar el JSON a mano.
 
 ---
 

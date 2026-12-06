@@ -95,20 +95,32 @@ Cada fila muestra nombre, ruta, icono de tipo y carpeta. Acciones disponibles:
 ## Apps UWP / Windows Store
 
 ### Compatibilidad nativa
-CyberLauncher detecta apps UWP / MSIX (`Configuración → ESCÁNER WS`):
+CyberLauncher detecta las apps UWP / MSIX instaladas y las importa como accesos:
 - Descubrimiento automático de las apps de la Store instaladas (p. ej., WhatsApp, Xbox, Terminal)
 - Iconos extraídos de los manifiestos, incluidos `VisualElementsManifest` e iconos complementarios
 - Iconos limpios, sin insignias de acceso directo ni ventana genérica de respaldo
 - Apertura basada en AUMID
 
-### Escáner WS
+### Diálogo de importación
+Abre **Importar apps de Microsoft Store** desde cualquiera de estas entradas:
+
+- El botón de paquete en la barra de título.
+- `Más opciones (⋯) → Importar apps de Microsoft Store`.
+- La Paleta de comandos (`Ctrl+K`).
+- El banner del panel Añadir (`Agrega accesos a apps instaladas, como WhatsApp y Spotify`).
+
+El diálogo lista las apps instaladas en este equipo.
+
 | Elemento | Descripción |
 |---|---|
-| **ESCANEAR WINDOWS STORE** | Lanza el descubrimiento manualmente |
-| **Cuadro de búsqueda** | `Buscar en la Windows Store...` |
-| **Registro de resultados** | Lista a altura completa con el registro del escaneo (`Iniciando escaneo de aplicaciones de la Windows Store...` / `Escaneo completado correctamente`) |
+| **Ver apps instaladas** | Carga la lista de apps de la Store instaladas |
+| **Cuadro de búsqueda** | `Buscar apps instaladas` filtra la lista |
+| **Selector de categoría** | Elige la categoría de destino; la elección se recuerda durante la sesión |
+| **Importar** | Agrega las apps seleccionadas y fusiona duplicados con un acceso existente |
 
-> Consejo: el banner del panel Añadir `¿Buscas apps de la Windows Store? / Detecta e importa automáticamente apps como WhatsApp, Xbox, Terminal, etc.` (botón `Abrir escáner WS`) abre el escáner directamente.
+Si un paquete de la Store desaparece después, el acceso muestra un diálogo de recuperación que abre Microsoft Store para volver a buscar la app o eliminar el acceso.
+
+> La antigua pestaña `ESCÁNER WS` de Configuración ya no existe. La importación de la Store pasó a este diálogo independiente.
 
 ### Funciones UWP
 - Iconos completos mediante extracción del manifiesto

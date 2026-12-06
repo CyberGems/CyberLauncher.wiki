@@ -56,7 +56,7 @@ Ancla apps para acceder rápido:
 - Siempre aparecen primero en la búsqueda
 - Sección **FAVORITOS** dedicada en el panel principal: haz clic en su cabecera `★ FAVORITOS` para contraerla o expandirla discretamente (mostrando el contador solo cuando está contraída, persistido entre sesiones)
 - Se conservan entre sesiones (en `%APPDATA%/CyberLauncher/cyber-launcher-config.json`)
-- Se pueden llevar a otro equipo con `Configuración → COPIAS Y DATOS → Exportar / Importar` (incrustando iconos personalizados y fondos locales)
+- Se pueden llevar a otro equipo con `Configuración → RESPALDO Y DATOS → Exportar / Importar` (incrustando iconos personalizados y fondos locales)
 
 ---
 

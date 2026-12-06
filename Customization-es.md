@@ -46,14 +46,14 @@ Mientras arrastras los deslizadores de fondo o cambias imágenes y colores, el d
 
 ---
 
-## Escalas (dos ajustes distintos)
+## Escala de tarjetas
 
 | Opción | Ubicación | Efecto |
 |---|---|---|
-| **ESCALA DE CUADRÍCULA DE TARJETAS** | `Configuración → GENERAL` | `Ajusta la escala de la cuadrícula para ver más o menos apps sin desplazarte` (densidad de tarjetas) |
-| **ESCALA DE LA INTERFAZ** | `Configuración → APARIENCIA` | `Ajusta la escala de representación global de la interfaz de CyberLauncher` (escala de toda la interfaz) |
+| **ESCALA DE CUADRÍCULA DE TARJETAS** | `Configuración → APARIENCIA` | `Ajusta la escala de la cuadrícula para ver más o menos accesos sin desplazarte` (densidad de tarjetas, 50% a 150%) |
 
-> Antes la wiki indicaba presets `0.8× / 1.0× / 1.2× / 1.4×`, que no existen. Ambas escalas son deslizadores.
+> No hay un deslizador de zoom de toda la interfaz ni presets `0.8× / 1.0× / 1.2× / 1.4×`. El único control
+> de escala es el deslizador de la cuadrícula de tarjetas.
 
 ---
 

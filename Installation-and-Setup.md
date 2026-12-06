@@ -51,7 +51,7 @@ To continue:
 ### Prerequisites
 | Tool | Version |
 |---|---|
-| **Node.js** | v18+ (CI builds with Node 22) |
+| **Node.js** | 22.12 or newer (CI builds with Node 22) |
 | **Git** | Any recent version |
 | **Windows** | Required for packaging (NSIS + `open-taskbar-settings.exe`) |
 
@@ -117,7 +117,7 @@ The launcher checks for updates in the background and keeps the release notes, d
 | **Window state** | `%APPDATA%/CyberLauncher/window-state.json` |
 | **Icon cache** | `%APPDATA%/CyberLauncher/icon-cache/` |
 
-`About → Open folder` reveals it in Explorer; `About → Copy diagnostics` copies environment info for bug reports. Close the app before editing JSON by hand.
+`Settings → BACKUP & DATA → STORAGE & DIAGNOSTICS → Open Data Folder` reveals it in Explorer; `About → Copy diagnostics` copies environment info for bug reports. Close the app before editing JSON by hand.
 
 ---
 

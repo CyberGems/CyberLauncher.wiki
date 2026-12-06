@@ -23,10 +23,10 @@ Here you can learn about the functions and detailed usage of CyberLauncher.
 | **Launch & Search** | Fuzzy search, system-wide file indexing, UWP / MSIX support (AUMID), Cyber Terminal (`Ctrl+J`), Command Palette (`Ctrl+K`) |
 | **Organization** | Color-coded categories, `All Items` view, collapsible sidebar rail (`Alt+B`), collapsible favorites bar, taskbar pins, Most Used / Most Recent history, drag-to-reorder |
 | **Activation** | Customizable global shortcut (`Alt+Shift+L` by default), hot corners, multi-monitor (`Follow cursor`), optional auto-hide on blur |
-| **System & Monitoring** | Real-time RAM / CPU / disk HUD, storage-drives HUD, system power hub with safety countdown, execution history |
+| **System & Monitoring** | Real-time RAM and disk top-bar monitors with a System HUD, storage-drives HUD, system power hub with a confirmation and optional delay, execution history |
 | **Companion** | CyberBot's animated messages, launch feedback, system notices, tips, quiet hours, and backup banners |
 | **Scheduler** | Schedule app launches or console commands with chronometer and standalone desktop alerts |
-| **Customization** | Background images, gradients, solid colors, backdrop blur, opacity, UI scale, six interface languages |
+| **Customization** | Background images, gradients, solid colors, backdrop blur, opacity, card scale, six interface languages |
 
 ### Privacy policy
 
@@ -41,7 +41,7 @@ The full per-app statement, including the list of automatic connections and how 
 3. Press `Alt+Shift+L` (default) to open the launcher
 4. Start typing to search and launch applications
 
-> New install? See [Installation & Setup](Installation-and-Setup) for auto-start, data location (`%APPDATA%/CyberLauncher/cyber-launcher-config.json`), and build-from-source steps.
+> New install? See [Installation & Setup](Installation-and-Setup) for auto-start, data location (`%APPDATA%/CyberLauncher/cyber-launcher-config.json`, or the `data` folder next to the executable in portable builds), and build-from-source steps.
 
 ---
 
@@ -58,7 +58,7 @@ The full per-app statement, including the list of automatic connections and how 
 - [Companion](Companion): CyberBot settings, quiet hours, behavior, and notifications
 
 ### Configuration
-- [Customization](Customization) — Backgrounds, blur, opacity, UI scale
+- [Customization](Customization) — Backgrounds, blur, opacity, card scale
 - [Settings](Settings) — All configurable options
 - [Keyboard Shortcuts](Keyboard-Shortcuts) — Complete shortcut reference
 - [Installation & Setup](Installation-and-Setup) — Install, build, auto-start

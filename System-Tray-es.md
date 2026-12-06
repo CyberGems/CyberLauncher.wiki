@@ -16,6 +16,8 @@ CyberLauncher es un lanzador que vive en la bandeja. El icono es a la vez la for
 
 ## Menú
 
+Es una ventana HTML, no un menú nativo: los submenús se abren como paneles laterales con retardo hover o un clic, se colocan según el borde del monitor y aceptan las flechas del teclado.
+
 | Elemento | Acción |
 |---|---|
 | **Cabecera de marca** | Icono de la app y versión. Al hacer clic se abre **Acerca de CyberLauncher**. |
@@ -25,7 +27,7 @@ CyberLauncher es un lanzador que vive en la bandeja. El icono es a la vez la for
 | **Configuración...** | Abre la configuración de CyberLauncher. |
 | **Abrir CyberBot flotante / Ocultar CyberBot flotante** | Muestra u oculta el buscador de accesos del escritorio cuando el widget flotante está habilitado. Si tiene un atajo asignado, aparece junto al comando. |
 | **Accesos recientes** | Los cuatro lanzamientos más recientes. Al seleccionar uno se vuelve a lanzar. |
-| **Ver todos los recientes (n)** | Abre un panel con hasta diez entradas recientes. |
+| **Ver todos los recientes (n)** | Aparece solo cuando hay más de cuatro recientes. Abre un panel con hasta diez entradas. |
 | **Ayuda** | Abre el panel de ayuda. |
 | **Más de CyberGems** | Abre el panel del suite. |
 | **Salir** | Cierra CyberLauncher. |

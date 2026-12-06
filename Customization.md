@@ -46,14 +46,14 @@ While you drag background sliders or change image / colors, blur is temporarily 
 
 ---
 
-## Scales (Two Different Settings)
+## Card scale
 
 | Setting | Location | Effect |
 |---|---|---|
-| **CARD SIZE GRID SCALE** | `Settings → GENERAL` | `Adjust grid scale to view more or fewer apps without scrolling` (card density) |
-| **INTERFACE SCALE** | `Settings → APPEARANCE` | `Adjust the global rendering scale of CyberLauncher UI` (whole-interface render scale) |
+| **CARD SIZE GRID SCALE** | `Settings → APPEARANCE` | `Adjust grid scale to view more or fewer shortcuts without scrolling` (card density, 50% to 150%) |
 
-> The wiki previously listed `0.8× / 1.0× / 1.2× / 1.4×` presets, those do not exist. Both scales are sliders.
+> There is no whole-interface zoom slider and no `0.8× / 1.0× / 1.2× / 1.4×` preset. The only scale control
+> is the card grid slider above.
 
 ---
 

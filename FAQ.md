@@ -28,7 +28,7 @@ Yes, except for auto-update checks and remote background-image URLs. Search, lau
 Fuzzy search matches results even with imperfect typing. For example, "chr" matches "Chrome", "Chroma", etc. Results are ranked by relevance and usage frequency (Most Used / Most Recent).
 
 ### Can I launch UWP (Windows Store) apps?
-Yes. CyberLauncher scans for UWP / MSIX apps, extracts clean icons from manifests, and launches them via AUMID. Go to `Settings → WS SCANNER → SCAN WINDOWS STORE`, then **IMPORT**. See [Launch & Search](Launch-and-Search).
+Yes. CyberLauncher scans for installed UWP / MSIX apps, extracts clean icons from manifests, and launches them via AUMID. Open **Import Microsoft Store apps** from the Add drawer, the titlebar package button, `More options (⋯)`, or the Command Palette, then choose the apps to add. See [Launch & Search](Launch-and-Search).
 
 ### What is Cyber Terminal?
 Open a real PowerShell or CMD session inside the panel with `Ctrl+J` (also the top-bar terminal button, `More options (⋯) → Cyber Terminal`, or the Command Palette). It is a persistent PTY session: native shell history (`↑/↓`), shell switching (`Alt+1` / `Alt+2`), and full support for interactive programs. For example, typing `notepad` opens Notepad. See [Launch & Search](Launch-and-Search).
@@ -75,8 +75,8 @@ Pin a monitor or choose `Follow cursor` (`Settings → GENERAL → DISPLAY MONIT
 ### Can I use my own background image?
 Yes. `Settings → APPEARANCE → BACKGROUND TYPE → Image`, then pick a preset, **Browse** your PC, or paste a **CUSTOM BACKGROUND (URL)**. The 4th grid slot stores your custom image persistently. See [Customization](Customization).
 
-### How do I change the UI scale?
-Two sliders: `Settings → GENERAL → CARD SIZE GRID SCALE` (card density) and `Settings → APPEARANCE → INTERFACE SCALE` (global zoom). There are no fixed `0.8×–1.4×` presets.
+### How do I change the card scale?
+One slider: `Settings → APPEARANCE → CARD SIZE GRID SCALE` adjusts card density from 50% to 150%. There is no separate whole-interface zoom and no fixed `0.8×–1.4×` presets.
 
 ### Which interface languages can I choose?
 Choose English, Spanish, German, French, Italian or Portuguese (Brazil) under `Settings → GENERAL → INTERFACE LANGUAGE`. Changes apply instantly. See [Languages and localization](Languages-and-Localization) for fallback behavior and pending review.
@@ -112,11 +112,11 @@ Expected for new releases until Windows builds enough reputation for the file; s
 - Check `Settings → SEARCH ENGINE → INDEXED SEARCH SERVICE` is enabled (`SYSTEM ONLINE`)
 - Verify `AUTHORIZED DIRECTORIES TO INDEX` covers your folders
 - Toggle the service off/on and adjust `SCAN DEPTH LEVEL`
-- For Store apps use `Settings → WS SCANNER → SCAN WINDOWS STORE`
+- For Store apps use `More options (⋯) → Import Microsoft Store apps`
 
 ### UWP apps are missing
-- Go to `Settings → WS SCANNER → SCAN WINDOWS STORE` and wait for `Scan successfully completed`
-- Press **IMPORT**; use the scanner search box (`Search in the Windows Store...`) to find them
+- Open `More options (⋯) → Import Microsoft Store apps` and wait for the installed-apps list
+- Press **Import**; use the `Search installed apps` box to find them
 
 ### High memory usage
 - Reduce `SCAN DEPTH LEVEL`, skip whole-drive indexing

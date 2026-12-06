@@ -95,20 +95,32 @@ Each row shows file name, path, type icon, and folder location. Available action
 ## UWP / Windows Store Apps
 
 ### Native Support
-CyberLauncher scans for UWP / MSIX apps (`Settings → WS SCANNER`):
+CyberLauncher scans for installed UWP / MSIX apps and imports them as shortcuts:
 - Automatic discovery of installed Store apps (e.g. WhatsApp, Xbox, Terminal)
 - App icons extracted from manifests, including `VisualElementsManifest` + companion icons
 - Clean icons without shortcut badges or generic-window fallback
 - AUMID-based launching
 
-### WS Scanner
+### Import dialog
+Open **Import Microsoft Store apps** from any of these entry points:
+
+- The package button in the titlebar.
+- `More options (⋯) → Import Microsoft Store apps`.
+- The Command Palette (`Ctrl+K`).
+- The banner inside the Add drawer (`Add shortcuts to installed apps like WhatsApp and Spotify`).
+
+The dialog lists the apps installed on this PC.
+
 | Element | Description |
 |---|---|
-| **SCAN WINDOWS STORE** | Manually trigger discovery |
-| **Search box** | `Search in the Windows Store...` |
-| **Results log** | Full-height list with scan log feedback (`Starting Windows Store application scan...` / `Scan successfully completed`) |
+| **View installed apps** | Loads the list of installed Store apps |
+| **Search box** | `Search installed apps` filters the list |
+| **Category selector** | Chooses the destination category; the choice is remembered for the session |
+| **Import** | Adds the selected apps and merges duplicates with an existing shortcut |
 
-> Tip: the Add-drawer banner `Looking for Windows Store apps? / Auto-detect and import apps like WhatsApp, Xbox, Terminal, etc.` (`Open WS Scanner` button) opens the scanner directly.
+If a Store package disappears later, the shortcut shows a recovery dialog that opens the Microsoft Store so you can find the app again or delete the shortcut.
+
+> The old `WS SCANNER` settings tab no longer exists. Store import moved to this standalone dialog.
 
 ### UWP Features
 - Full icon support via manifest extraction

@@ -28,7 +28,7 @@ Sí, salvo la comprobación de actualizaciones y las URL remotas de imágenes de
 La búsqueda difusa encuentra resultados incluso si escribes de forma imperfecta. Por ejemplo, «chr» coincide con «Chrome», «Chroma», etc. Los resultados se ordenan por relevancia y frecuencia de uso (Más usados / Más recientes).
 
 ### ¿Puedo abrir apps UWP (Windows Store)?
-Sí. CyberLauncher detecta apps UWP / MSIX, extrae iconos limpios de los manifiestos y las abre mediante AUMID. Ve a `Configuración → ESCÁNER WS → ESCANEAR WINDOWS STORE` y después pulsa **IMPORTAR**. Consulta [Lanzamiento y búsqueda](Launch-and-Search-es).
+Sí. CyberLauncher detecta las apps UWP / MSIX instaladas, extrae iconos limpios de los manifiestos y las abre mediante AUMID. Abre **Importar apps de Microsoft Store** desde el panel Añadir, el botón de paquete de la barra de título, `Más opciones (⋯)` o la Paleta de comandos, y elige las apps que quieras agregar. Consulta [Lanzamiento y búsqueda](Launch-and-Search-es).
 
 ### ¿Qué es Cyber Terminal?
 Abre una sesión real de PowerShell o CMD dentro del panel con `Ctrl+J` (también el botón de terminal de la barra superior, `Más opciones (⋯) → Cyber Terminal` o la Paleta de comandos). Es una sesión PTY persistente: historial nativo del shell (`↑/↓`), cambio de shell (`Alt+1` / `Alt+2`) y soporte completo de programas interactivos. Por ejemplo, escribir `notepad` abre el Bloc de notas. Consulta [Lanzamiento y búsqueda](Launch-and-Search-es).
@@ -75,8 +75,8 @@ Ancla un monitor o elige `Seguir cursor` (`Configuración → GENERAL → MONITO
 ### ¿Puedo usar mi propia imagen de fondo?
 Sí. `Configuración → APARIENCIA → TIPO DE FONDO → Imagen`, y después elige una predefinida, **Examina** tu PC o pega una **URL DE FONDO PERSONALIZADO**. La 4.ª casilla guarda tu imagen de forma persistente. Consulta [Personalización](Customization-es).
 
-### ¿Cómo cambio la escala de la interfaz?
-Dos deslizadores: `Configuración → GENERAL → ESCALA DE CUADRÍCULA DE TARJETAS` (densidad de tarjetas) y `Configuración → APARIENCIA → ESCALA DE LA INTERFAZ` (zoom global). No hay presets fijos `0.8×–1.4×`.
+### ¿Cómo cambio la escala de las tarjetas?
+Un deslizador: `Configuración → APARIENCIA → ESCALA DE CUADRÍCULA DE TARJETAS` ajusta la densidad de tarjetas del 50% al 150%. No hay un zoom separado de toda la interfaz ni presets fijos `0.8×–1.4×`.
 
 ### ¿Qué idiomas de interfaz puedo elegir?
 Elige inglés, español, alemán, francés, italiano o portugués (Brasil) en `Configuración → GENERAL → IDIOMA DE LA INTERFAZ`. El cambio se aplica al instante. Consulta [Idiomas y localización](Languages-and-Localization-es) para conocer el respaldo y la revisión pendiente.
@@ -112,16 +112,16 @@ Es normal en las versiones nuevas hasta que Windows les dé reputación suficien
 - Comprueba que `Configuración → MOTOR DE BÚSQUEDA → SERVICIO DE BÚSQUEDA INDEXADA` está activado (`SYSTEM ONLINE`)
 - Verifica que `DIRECTORIOS AUTORIZADOS PARA INDEXAR` cubre tus carpetas
 - Apaga y enciende el servicio y ajusta el `NIVEL DE PROFUNDIDAD`
-- Para apps de la Store usa `Configuración → ESCÁNER WS → ESCANEAR WINDOWS STORE`
+- Para apps de la Store usa `Más opciones (⋯) → Importar apps de Microsoft Store`
 
 ### Faltan apps UWP
-- Ve a `Configuración → ESCÁNER WS → ESCANEAR WINDOWS STORE` y espera a `Escaneo completado correctamente`
-- Pulsa **IMPORTAR**; usa el cuadro de búsqueda del escáner (`Buscar en la Windows Store...`) para encontrarlas
+- Abre `Más opciones (⋯) → Importar apps de Microsoft Store` y espera a la lista de apps instaladas
+- Pulsa **Importar**; usa el cuadro `Buscar apps instaladas` para encontrarlas
 
 ### Alto consumo de memoria
 - Reduce el `NIVEL DE PROFUNDIDAD` y omite la indexación de la unidad completa
 - Baja el `NIVEL DE DESENFOQUE DE FONDO` y prefiere fondos Sólidos
-- `Configuración → COPIAS Y DATOS → MANTENIMIENTO DE ICONOS → Actualizar todos los iconos` limpia los archivos huérfanos de la caché de iconos
+- `Configuración → RESPALDO Y DATOS → MANTENIMIENTO DE ICONOS → Actualizar todos los iconos` limpia los archivos huérfanos de la caché de iconos
 
 ---
 

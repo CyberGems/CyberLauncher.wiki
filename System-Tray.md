@@ -16,6 +16,8 @@ CyberLauncher is a launcher that lives in the tray. The icon is both the fastest
 
 ## Menu
 
+It is an HTML window, not a native menu: submenus open as side flyouts with dwell hover or a click, follow the monitor edge and accept keyboard arrows.
+
 | Item | Action |
 |---|---|
 | **Brand header** | App icon and version. Clicking it opens **About CyberLauncher**. |
@@ -25,7 +27,7 @@ CyberLauncher is a launcher that lives in the tray. The icon is both the fastest
 | **Settings...** | Opens CyberLauncher settings. |
 | **Open floating CyberBot / Hide floating CyberBot** | Shows or hides desktop shortcut search when the floating widget is enabled. Its current shortcut appears next to the command if assigned. |
 | **Recent Shortcuts** | The four most recent launches. Selecting one launches it again. |
-| **View all recent (n)** | Opens a flyout with up to ten recent entries. |
+| **View all recent (n)** | Appears only when more than four recents exist. Opens a flyout with up to ten recent entries. |
 | **Help** | Opens the help flyout. |
 | **More from CyberGems** | Opens the suite flyout. |
 | **Exit** | Closes CyberLauncher. |
