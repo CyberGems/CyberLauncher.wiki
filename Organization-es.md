@@ -83,11 +83,12 @@ Ancla apps para acceder rápido:
 ## Arrastrar y soltar
 
 ### Añadir apps arrastrando
-Arrastra archivos del Explorador sobre la ventana del lanzador (`SUELTA PARA AÑADIR APP`):
+Arrastra archivos o carpetas del Explorador sobre la ventana del lanzador (`SUELTA PARA AÑADIR APP`):
 - Archivos `.exe`: se extraen automáticamente la información y el icono
 - Archivos `.lnk`: se resuelve el destino del acceso directo y se importa
+- Carpetas: un acceso que abre la carpeta en el Explorador, con su propio icono del sistema
 
-> Las carpetas no se pueden añadir arrastrando. Para incluirlas en la búsqueda, autorízalas en `Configuración → MOTOR DE BÚSQUEDA → DIRECTORIOS AUTORIZADOS PARA INDEXAR`.
+> Una carpeta arrastrada como acceso es independiente del índice de búsqueda. Para buscar dentro de ella, autorízala además en `Configuración → MOTOR DE BÚSQUEDA → DIRECTORIOS AUTORIZADOS PARA INDEXAR`.
 
 ### Reordenar
 Arrastra para cambiar el orden:

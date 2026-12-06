@@ -83,11 +83,12 @@ Pin apps for quick access:
 ## Drag and Drop
 
 ### Adding Apps via Drag & Drop
-Drag files from Explorer onto the launcher overlay (`DROP TO ADD APP`):
+Drag files or folders from Explorer onto the launcher overlay (`DROP TO ADD APP`):
 - `.exe` files: info + icon extracted automatically
 - `.lnk` files: shortcut target resolved and imported
+- Folders: a shortcut that opens the folder in Explorer, with its own shell icon
 
-> Folders cannot be added by drag & drop. To include folders in search, authorize them under `Settings → SEARCH ENGINE → AUTHORIZED DIRECTORIES TO INDEX`.
+> Folders dropped as shortcuts are independent of the search index. To search inside a folder, also authorize it under `Settings → SEARCH ENGINE → AUTHORIZED DIRECTORIES TO INDEX`.
 
 ### Reordering
 Drag to reorder:

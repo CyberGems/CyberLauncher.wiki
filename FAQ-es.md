@@ -37,7 +37,7 @@ Abre una sesión real de PowerShell o CMD dentro del panel con `Ctrl+J` (tambié
 Sí, solo para ejecutables (`.exe`, `.bat`, `.cmd`, `.ps1`, `.msi`, `.lnk`). Pasa el cursor sobre un resultado ejecutable de la búsqueda del sistema y pulsa el botón de escudo que aparece, o activa el interruptor de administrador por app en el panel Añadir / Editar. Un aviso de UAC confirma la elevación.
 
 ### ¿Cómo añado archivos o carpetas personalizados?
-Arrastra y suelta archivos `.exe` o `.lnk` del Explorador sobre el lanzador (`SUELTA PARA AÑADIR APP`). Las carpetas no se pueden añadir arrastrando; autorízalas en `Configuración → MOTOR DE BÚSQUEDA → DIRECTORIOS AUTORIZADOS PARA INDEXAR`. Consulta [Organización](Organization-es).
+Arrastra y suelta archivos, accesos directos o carpetas del Explorador sobre el lanzador (`SUELTA PARA AÑADIR APP`). Un archivo crea un acceso que lo abre; una carpeta crea un acceso que la abre en el Explorador. También puedes autorizar carpetas para la búsqueda en `Configuración → MOTOR DE BÚSQUEDA → DIRECTORIOS AUTORIZADOS PARA INDEXAR`. Consulta [Organización](Organization-es).
 
 ---
 

@@ -37,7 +37,7 @@ Open a real PowerShell or CMD session inside the panel with `Ctrl+J` (also the t
 Yes, for executables only (`.exe`, `.bat`, `.cmd`, `.ps1`, `.msi`, `.lnk`). Hover an executable result in system search and click the shield button that appears, or set the per-app admin switch in the Add / Edit drawer. A UAC prompt confirms elevation.
 
 ### How do I add custom files or folders?
-Drag and drop `.exe` or `.lnk` files from Explorer onto the launcher (`DROP TO ADD APP`). Folders cannot be added by drag & drop; authorize them under `Settings → SEARCH ENGINE → AUTHORIZED DIRECTORIES TO INDEX`. See [Organization](Organization).
+Drag and drop files, shortcuts or folders from Explorer onto the launcher (`DROP TO ADD APP`). A file becomes a shortcut that opens it; a folder becomes a shortcut that opens it in Explorer. Folders can also be authorized for search under `Settings → SEARCH ENGINE → AUTHORIZED DIRECTORIES TO INDEX`. See [Organization](Organization).
 
 ---
 
