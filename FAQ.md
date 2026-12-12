@@ -12,7 +12,7 @@ General questions about CyberLauncher features, configuration, and troubleshooti
 CyberLauncher is a Windows application launcher with hot corners, scheduler, system monitor, glassmorphic UI, and integrated terminal (Electron + React + TypeScript). It provides a fast, keyboard-driven workflow alongside Windows without modifying system files, featuring instant fuzzy search, system-wide file indexing, and UWP app support.
 
 ### Is CyberLauncher free?
-Yes. CyberLauncher is completely free and open source under the GPLv3 license. There are no paid features, ads, or tracking. You can help keep it free [here](https://github.com/CyberGems/CyberLauncher#%EF%B8%8F-donate).
+Yes. CyberLauncher is completely free and open source under the GPL-3.0-only license. There are no paid features, ads, or tracking. You can help keep it free [here](https://github.com/CyberGems/CyberLauncher#%EF%B8%8F-donate).
 
 ### Does CyberLauncher replace the Windows Start Menu?
 No. CyberLauncher runs alongside the Start Menu. You can use both: press `Alt+Shift+L` for CyberLauncher and `Win` for Start Menu.

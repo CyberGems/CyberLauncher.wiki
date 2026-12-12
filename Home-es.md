@@ -8,7 +8,7 @@
 
 **CyberLauncher** es un lanzador de aplicaciones para Windows con esquinas activas, programador, monitor del sistema, interfaz de cristal y terminal integrada, construido con Electron + React + TypeScript. Convive con Windows sin modificar archivos del sistema y ofrece búsqueda difusa instantánea, indexación de archivos en todo el sistema y compatibilidad con apps UWP.
 
-Gratuito y de código abierto (GPLv3). Sin anuncios ni seguimiento.
+Gratuito y de código abierto (GPL-3.0-only). Sin anuncios ni seguimiento.
 
 Aquí puedes consultar las funciones y el uso detallado de CyberLauncher.
 

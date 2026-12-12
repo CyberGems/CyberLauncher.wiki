@@ -12,7 +12,7 @@ Preguntas generales sobre las funciones, la configuración y la resolución de p
 CyberLauncher es un lanzador de aplicaciones para Windows con esquinas activas, programador, monitor del sistema, interfaz de cristal y terminal integrada (Electron + React + TypeScript). Ofrece un flujo de trabajo rápido con teclado junto a Windows sin modificar archivos del sistema, con búsqueda difusa instantánea, indexación de archivos en todo el sistema y compatibilidad con apps UWP.
 
 ### ¿CyberLauncher es gratuito?
-Sí. CyberLauncher es completamente gratuito y de código abierto bajo la licencia GPLv3. No hay funciones de pago, anuncios ni seguimiento. Puedes ayudar a que siga siendo gratuito [aquí](https://github.com/CyberGems/CyberLauncher#%EF%B8%8F-donate).
+Sí. CyberLauncher es completamente gratuito y de código abierto bajo la licencia GPL-3.0-only. No hay funciones de pago, anuncios ni seguimiento. Puedes ayudar a que siga siendo gratuito [aquí](https://github.com/CyberGems/CyberLauncher#%EF%B8%8F-donate).
 
 ### ¿Sustituye CyberLauncher al menú Inicio de Windows?
 No. CyberLauncher funciona junto al menú Inicio. Puedes usar ambos: pulsa `Alt+Shift+L` para CyberLauncher y `Win` para el menú Inicio.

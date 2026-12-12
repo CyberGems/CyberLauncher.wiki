@@ -8,7 +8,7 @@
 
 **CyberLauncher** is a Windows application launcher with hot corners, scheduler, system monitor, glassmorphic UI, and integrated terminal, built with Electron + React + TypeScript. It runs alongside Windows without modifying system files, featuring instant fuzzy search, system-wide file indexing, and UWP app support.
 
-Free and open source (GPLv3). No ads, no tracking.
+Free and open source (GPL-3.0-only). No ads, no tracking.
 
 Here you can learn about the functions and detailed usage of CyberLauncher.
 
