@@ -4,6 +4,10 @@
 
 La configuración vive en el diálogo de Configuración (icono de engranaje), organizado en 6 pestañas: `GENERAL`, `APARIENCIA`, `SISTEMA`, `ASISTENTE CYBERBOT`, `RESPALDO Y DATOS`, `BUSCADOR`. Todo se guarda en `%APPDATA%/CyberLauncher/cyber-launcher-config.json` y se incluye en la exportación de copias. Las opciones de CyberBot se documentan en [Compañero](Companion-es).
 
+![Panel de ajustes de CyberLauncher en español, con la pestaña General mostrando idioma, atajo, monitor y esquinas activas](images/settings-general-es.png)
+
+*Panel de ajustes (pestaña General) con pestañas buscables de idioma, atajos, apariencia, sistema, Asistente CyberBot, respaldo y buscador.*
+
 ---
 
 ## GENERAL

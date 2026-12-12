@@ -4,6 +4,10 @@
 
 Configuration lives in the Settings dialog (gear icon), organized into 6 tabs: `GENERAL`, `APPEARANCE`, `SYSTEM`, `CYBERBOT ASSISTANT`, `BACKUP & DATA`, `SEARCH ENGINE`. Everything persists to `%APPDATA%/CyberLauncher/cyber-launcher-config.json` and is included in Backup export. CyberBot options are documented in [Companion](Companion).
 
+![CyberLauncher Settings dialog showing the General tab with language, shortcut, monitor and hot-corner options](images/settings-general-en.png)
+
+*Settings dialog (General tab) with searchable tabs for language, shortcuts, appearance, system, CyberBot Assistant, backup and indexer.*
+
 ---
 
 ## GENERAL
