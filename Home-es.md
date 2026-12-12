@@ -14,6 +14,10 @@ Aquí puedes consultar las funciones y el uso detallado de CyberLauncher.
 
 > ¿Eres nuevo? Empieza con [¿Cómo se usa CyberLauncher?](How-Do-You-Use-es) para ver ejemplos sencillos del día a día.
 
+![Espacio de trabajo a pantalla completa de CyberLauncher con categorías, barra de favoritos, cuadrícula de accesos, listas de más usados y recientes, telemetría del sistema y CyberBot](images/main-es.png)
+
+*Espacio a pantalla completa con categorías por color, barra de acceso rápido, ranking de uso, indicadores del sistema y CyberBot.*
+
 ---
 
 ## Funciones de un vistazo
@@ -82,3 +86,6 @@ Si CyberLauncher te resulta útil, ayuda a otras personas a descubrirlo:
   &nbsp;<a href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fcybergems.org%2Fapps%2Fcyberlauncher%2F"><img src="https://img.shields.io/badge/Share_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Compartir en LinkedIn" /></a>
 </p>
 
+---
+
+> **Mantenimiento de capturas:** las capturas de esta wiki se generan desde la app real con `npm run shots` en el repositorio de CyberLauncher. Cuando la interfaz cambie de forma visible, regeneradlas (parejas EN/ES de la misma sesión) y actualizad `images/` aquí junto con `docs/screenshots/` en el repositorio de la app, en la misma tarea, para que la wiki nunca muestre una interfaz desactualizada.
