@@ -4,6 +4,10 @@
 
 CyberLauncher offers background, glass, scale, language, and animation options (`Settings → APPEARANCE`, `GENERAL`, `SYSTEM`).
 
+![CyberLauncher Appearance settings showing preset background images, a custom image URL field, and glass and opacity sliders](images/settings-presets-en.png)
+
+*Preset background picker in Appearance settings, with custom image URL and glass/opacity sliders below.*
+
 ---
 
 ## Backgrounds (`Settings → APPEARANCE`)

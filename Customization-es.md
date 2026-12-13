@@ -4,6 +4,10 @@
 
 CyberLauncher ofrece opciones de fondo, cristal, escala, idioma y animación (`Configuración → APARIENCIA`, `GENERAL`, `SISTEMA`).
 
+![Ajustes de Apariencia de CyberLauncher mostrando las imágenes de fondo predeterminadas, el campo de URL de imagen personalizada y los controles de cristal y opacidad](images/settings-presets-es.png)
+
+*Selector de fondos predefinidos en los ajustes de Apariencia, con la URL de imagen personalizada y los controles de cristal y opacidad debajo.*
+
 ---
 
 ## Fondos (`Configuración → APARIENCIA`)
