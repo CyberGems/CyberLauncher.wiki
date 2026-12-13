@@ -4,6 +4,10 @@
 
 CyberBot is CyberLauncher's optional animated companion. Its layered avatar appears inside the launcher and in floating desktop notices, sharing built-in contextual messages about app launches, system notices, scheduled tasks and tips.
 
+![CyberLauncher floating desktop CyberBot companion bubble showing search bar, most used shortcuts and recent launches](images/cyberbot-en.png)
+
+*Floating desktop CyberBot (`Alt+Shift+B`) for searching shortcuts, favorites and recent launches right over your workspace.*
+
 ## Messages and appearance
 
 Conversations and tips appear progressively with a typing caret. The chest equalizer runs while the message is being written. System notices and countdowns show the complete text immediately. Important notices take priority over occasional commentary.

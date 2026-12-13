@@ -4,6 +4,10 @@
 
 CyberLauncher provides instant application launching with fuzzy search, system-wide file indexing, and two search scopes (Cyber / System).
 
+![CyberLauncher embedded Cyber Terminal running PowerShell commands and tests inside the launcher workspace](images/terminal-en.png)
+
+*Integrated Cyber Terminal (`Ctrl+J`) with persistent PowerShell/CMD sessions inside the launcher.*
+
 The search box placeholder reflects the active scope; `Tab` toggles between them:
 
 | Scope | Placeholder | Scope toggle |

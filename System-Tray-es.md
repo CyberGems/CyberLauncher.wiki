@@ -4,6 +4,10 @@
 
 CyberLauncher es un lanzador que vive en la bandeja. El icono es a la vez la forma más rápida de invocar el lanzador y el punto de acceso a su propio menú.
 
+![Menú en la bandeja del sistema de CyberLauncher con el interruptor del CyberBot flotante, accesos recientes, submenú de lanzamiento rápido, configuración, ayuda y salida](images/tray-menu-es.png)
+
+*Menú de bandeja con tema personalizado, interruptor del CyberBot flotante, submenú de lanzamiento rápido, atajo visible y acceso directo a los ajustes.*
+
 ---
 
 ## Icono de la bandeja

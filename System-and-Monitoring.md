@@ -6,6 +6,14 @@ CyberLauncher includes real-time system monitoring, storage information, an exec
 
 All three HUDs are also reachable from `More options (⋯)`: `System Diagnostics (HUD)`, `Storage Diagnostics`, `Task Scheduler`.
 
+![CyberLauncher System Resources HUD overlay displaying RAM usage, processor model and core count, uptime and shortcut info](images/system-en.png)
+
+*System Resources HUD showing live memory usage, processor topology, uptime and launcher shortcut overview.*
+
+![CyberLauncher Storage HUD drawer displaying disk drives C through H with cyan and amber usage bars, free space and total capacity](images/storage-en.png)
+
+*Storage HUD showing every drive's usage percentage, high-usage alerts, free space, and total capacity in one side drawer.*
+
 ---
 
 ## System Monitor

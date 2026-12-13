@@ -4,6 +4,10 @@
 
 CyberBot es el compañero animado opcional de CyberLauncher. Su avatar con profundidad visual aparece dentro del lanzador y en los avisos flotantes de escritorio, compartiendo mensajes contextuales integrados sobre aperturas de apps, avisos del sistema, tareas programadas y consejos.
 
+![Compañero flotante CyberBot en el escritorio mostrando buscador de accesos, aplicaciones más usadas y lanzamientos recientes](images/cyberbot-es.png)
+
+*Compañero flotante CyberBot en el escritorio (`Alt+Shift+B`) para buscar accesos, favoritos y lanzamientos recientes sin abrir la ventana principal.*
+
 ## Mensajes y apariencia
 
 Las conversaciones y los consejos aparecen progresivamente con un cursor de escritura. El ecualizador del pecho se mueve mientras se escribe el mensaje. Los avisos del sistema y las cuentas atrás muestran el texto completo desde el inicio. Los avisos importantes tienen prioridad sobre los comentarios ocasionales.

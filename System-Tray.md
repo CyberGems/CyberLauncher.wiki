@@ -4,6 +4,10 @@
 
 CyberLauncher is a launcher that lives in the tray. The icon is both the fastest way to summon the launcher and the access point to its own menu.
 
+![CyberLauncher system tray menu with floating CyberBot toggle, open shortcuts, Quick Launch flyout, Settings, About and Exit](images/tray-menu-en.png)
+
+*Custom themed system tray menu with the floating CyberBot toggle, quick launch flyout, hotkey visibility and direct settings access.*
+
 ---
 
 ## Tray Icon

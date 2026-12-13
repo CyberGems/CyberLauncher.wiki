@@ -4,6 +4,10 @@
 
 CyberLauncher ofrece apertura instantánea de aplicaciones con búsqueda difusa, indexación de archivos en todo el sistema y dos alcances de búsqueda (Cyber / Sistema).
 
+![Terminal integrada Cyber Terminal en CyberLauncher ejecutando comandos de PowerShell y pruebas dentro del espacio de trabajo](images/terminal-es.png)
+
+*Cyber Terminal integrada (`Ctrl+J`) con sesiones persistentes de PowerShell o CMD dentro del lanzador.*
+
 El texto de ayuda del cuadro de búsqueda refleja el alcance activo; `Tab` alterna entre ellos:
 
 | Alcance | Texto de ayuda | Alternar alcance |

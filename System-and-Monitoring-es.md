@@ -6,6 +6,14 @@ CyberLauncher incluye monitorización del sistema en tiempo real, información d
 
 Los tres HUD también se abren desde `Más opciones (⋯)`: `Diagnóstico del sistema (HUD)`, `Diagnóstico de almacenamiento`, `Programador de tareas`.
 
+![Panel HUD de Recursos del sistema en CyberLauncher mostrando uso de RAM, procesador y núcleos, tiempo activo e información rápida](images/system-es.png)
+
+*Panel HUD de Recursos del sistema mostrando uso de memoria en vivo, procesador, tiempo activo e información rápida.*
+
+![Panel HUD de Almacenamiento en CyberLauncher mostrando las unidades C a H con barras de uso en cian y ámbar, espacio libre y capacidad total](images/storage-es.png)
+
+*Panel HUD de Almacenamiento mostrando el porcentaje de uso de cada unidad, los avisos de uso alto, el espacio libre y la capacidad total en un solo cajón lateral.*
+
 ---
 
 ## Monitor del sistema
