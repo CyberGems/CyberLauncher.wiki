@@ -17,7 +17,6 @@ CyberLauncher ofrece opciones de superficie, fondo, cristal, escala, idioma y an
 |---|---|
 | **Imagen** | Foto predefinida incluida o una subida propia |
 | **Degradado** | Fondo de degradado de color |
-| **Sólido** | Fondo de un solo color |
 
 `Personaliza el tema visual de fondo del lanzador.`
 
@@ -28,7 +27,7 @@ Tres superficies cambian paneles y texto sin tocar tu fondo ni tu acento:
 |---|---|
 | **Predeterminado** | El tema oscuro original |
 | **Gris** | Paneles grises sobrios; el acento cian se neutraliza salvo en la marca |
-| **Claro** | Paneles pálidos y texto oscuro; degradados y sólidos predefinidos ganan variantes pálidas, y las imágenes de fondo se lavan a pálido |
+| **Claro** | Paneles pálidos y texto oscuro; los degradados y las imágenes predefinidos ganan variantes pálidas |
 
 Los cambios se aplican al instante al lanzador y a los menús de bandeja. CyberBot conserva su diseño propio en todas las superficies.
 
@@ -90,4 +89,4 @@ Están traducidos los menús, botones, etiquetas de ajustes, tooltips, pistas (`
 ## Consejos de rendimiento
 En equipos modestos:
 - Baja el **NIVEL DE DESENFOQUE DE FONDO** (el desenfoque es el efecto más costoso)
-- Prefiere fondos **Sólidos** antes que imágenes grandes
+- Prefiere fondos **Degradados** antes que imágenes grandes

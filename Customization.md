@@ -17,7 +17,6 @@ CyberLauncher offers surface, background, glass, scale, language, and animation 
 |---|---|
 | **Image** | Packaged preset photo or your own upload |
 | **Gradient** | Color gradient background |
-| **Solid** | Single color background |
 
 `Customize the visual background theme of the launcher.`
 
@@ -28,7 +27,7 @@ Three surfaces re-skin the panels and text without changing your background or a
 |---|---|
 | **Default** | The original dark theme |
 | **Gray** | Sober gray panels; the cyan accent is neutralized except on branding |
-| **Light** | Pale panels and dark text; preset gradients and solids get pale variants, and image backgrounds are washed pale |
+| **Light** | Pale panels and dark text; preset gradients and images get pale variants |
 
 Changes apply instantly to the launcher and the tray menus. CyberBot keeps its own design in every surface.
 
@@ -90,4 +89,4 @@ Menus, buttons, settings labels, tooltips, hints (`'>' Terminal  •  [Tab] Syst
 ## Performance Tips
 On lower-end systems:
 - Lower `BACKDROP BLUR LEVEL` (blur is the costliest effect)
-- Prefer **Solid** backgrounds over large images
+- Prefer **Gradient** backgrounds over large images
