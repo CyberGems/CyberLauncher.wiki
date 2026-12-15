@@ -2,7 +2,7 @@
 
 # Personalización
 
-CyberLauncher ofrece opciones de fondo, cristal, escala, idioma y animación (`Configuración → APARIENCIA`, `GENERAL`, `SISTEMA`).
+CyberLauncher ofrece opciones de superficie, fondo, cristal, escala, idioma y animación (`Configuración → APARIENCIA`, `GENERAL`, `SISTEMA`).
 
 ![Ajustes de Apariencia de CyberLauncher mostrando las imágenes de fondo predeterminadas, el campo de URL de imagen personalizada y los controles de cristal y opacidad](images/settings-presets-es.png)
 
@@ -20,6 +20,17 @@ CyberLauncher ofrece opciones de fondo, cristal, escala, idioma y animación (`C
 | **Sólido** | Fondo de un solo color |
 
 `Personaliza el tema visual de fondo del lanzador.`
+
+### Superficie de interfaz (`TEMA DE SUPERFICIE`)
+Tres superficies cambian paneles y texto sin tocar tu fondo ni tu acento:
+
+| Superficie | Efecto |
+|---|---|
+| **Predeterminado** | El tema oscuro original |
+| **Gris** | Paneles grises sobrios; el acento cian se neutraliza salvo en la marca |
+| **Claro** | Paneles pálidos y texto oscuro; degradados y sólidos predefinidos ganan variantes pálidas, y las imágenes de fondo se lavan a pálido |
+
+Los cambios se aplican al instante al lanzador y a los menús de bandeja. CyberBot conserva su diseño propio en todas las superficies.
 
 ### Imágenes predefinidas (`IMÁGENES DE FONDO PREDEFINIDAS`)
 `Elige una predefinida, súbela desde tu PC o pega la URL de una imagen.`

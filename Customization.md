@@ -2,7 +2,7 @@
 
 # Customization
 
-CyberLauncher offers background, glass, scale, language, and animation options (`Settings → APPEARANCE`, `GENERAL`, `SYSTEM`).
+CyberLauncher offers surface, background, glass, scale, language, and animation options (`Settings → APPEARANCE`, `GENERAL`, `SYSTEM`).
 
 ![CyberLauncher Appearance settings showing preset background images, a custom image URL field, and glass and opacity sliders](images/settings-presets-en.png)
 
@@ -20,6 +20,17 @@ CyberLauncher offers background, glass, scale, language, and animation options (
 | **Solid** | Single color background |
 
 `Customize the visual background theme of the launcher.`
+
+### Interface Surface (`SURFACE THEME`)
+Three surfaces re-skin the panels and text without changing your background or accent:
+
+| Surface | Effect |
+|---|---|
+| **Default** | The original dark theme |
+| **Gray** | Sober gray panels; the cyan accent is neutralized except on branding |
+| **Light** | Pale panels and dark text; preset gradients and solids get pale variants, and image backgrounds are washed pale |
+
+Changes apply instantly to the launcher and the tray menus. CyberBot keeps its own design in every surface.
 
 ### Preset Images (`PRESET BACKGROUND IMAGES`)
 `Pick a preset, upload from your PC, or paste an image URL.`
