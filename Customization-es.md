@@ -26,10 +26,12 @@ Tres superficies cambian paneles y texto sin tocar tu fondo ni tu acento:
 | Superficie | Efecto |
 |---|---|
 | **Predeterminado** | El tema oscuro original |
-| **Gris** | Paneles grises sobrios; el acento cian se neutraliza salvo en la marca |
+| **Gris** | Paneles grises sobrios; el acento se neutraliza salvo en la marca |
 | **Claro** | Paneles pálidos y texto oscuro; los degradados y las imágenes predefinidos ganan variantes pálidas |
 
 Los cambios se aplican al instante al lanzador y a los menús de bandeja. CyberBot conserva su diseño propio en todas las superficies.
+
+Los tintes de acento se eligen por separado y recolorean la interfaz en todas las superficies; el logotipo de CyberLauncher conserva su identidad cian.
 
 ### Imágenes predefinidas (`IMÁGENES DE FONDO PREDEFINIDAS`)
 `Elige una predefinida, súbela desde tu PC o pega la URL de una imagen.`
@@ -56,7 +58,7 @@ Mientras arrastras los deslizadores de fondo o cambias imágenes y colores, el d
 | **OPACIDAD DEL FONDO** | `Controla la transparencia del fondo de la ventana del lanzador` |
 | **Intensidad de cristal** | Fuerza del efecto de vidrio esmerilado de los paneles (fondos translúcidos + brillos de acento neón); también controla el oscurecimiento de la imagen |
 
-> No hay un deslizador de «capa oscura» independiente ni selector de color de acento: la identidad neón cian es fija.
+> No hay un deslizador de «capa oscura» independiente; el tinte de acento se elige en Apariencia.
 
 ---
 

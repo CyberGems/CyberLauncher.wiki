@@ -26,10 +26,12 @@ Three surfaces re-skin the panels and text without changing your background or a
 | Surface | Effect |
 |---|---|
 | **Default** | The original dark theme |
-| **Gray** | Sober gray panels; the cyan accent is neutralized except on branding |
+| **Gray** | Sober gray panels; the accent is neutralized except on branding |
 | **Light** | Pale panels and dark text; preset gradients and images get pale variants |
 
 Changes apply instantly to the launcher and the tray menus. CyberBot keeps its own design in every surface.
+
+Accent tints are chosen separately and recolor the interface on every surface; the CyberLauncher wordmark keeps its cyan identity.
 
 ### Preset Images (`PRESET BACKGROUND IMAGES`)
 `Pick a preset, upload from your PC, or paste an image URL.`
@@ -56,7 +58,7 @@ While you drag background sliders or change image / colors, blur is temporarily 
 | **BACKGROUND OPACITY** | `Control the background transparency of the launcher window` |
 | **Glass intensity** | Frosted-glass strength of panels (translucent backgrounds + neon accent glows); also drives image dimming |
 
-> There is no separate "dark overlay" slider and no accent-color picker, the neon cyan identity is fixed.
+> There is no separate "dark overlay" slider; the accent tint is chosen in Appearance.
 
 ---
 
