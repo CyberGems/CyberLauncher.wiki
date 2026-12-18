@@ -8,13 +8,15 @@ Esta guía explica cómo instalar CyberLauncher, compilarlo desde el código fue
 
 ## Requisitos del sistema
 
-| Requisito | Detalle |
+| Requisito | Mínimo |
 |---|---|
-| **Sistema operativo** | Windows 10/11 de 64 bits (`x64`) |
-| **Runtime** | Ninguno (Electron incluye todas las dependencias) |
-| **Instalador** | `CyberLauncher-Setup-{version}.exe` (NSIS, del orden de decenas de MB) |
-| **Datos** | `%APPDATA%/CyberLauncher/` para configuración + caché de iconos |
-
+| **Sistema operativo** | Windows 10 u 11 de 64 bits |
+| **Arquitectura** | x64 |
+| **Procesador** | Doble núcleo a 1 GHz o equivalente |
+| **Memoria** | 2 GB |
+| **Espacio en disco** | ~150 MB |
+| **Entorno de ejecución** | Ninguno (Electron incluye todas las dependencias) |
+| **Privilegios** | Usuario estándar |
 ---
 
 ## Métodos de instalación
