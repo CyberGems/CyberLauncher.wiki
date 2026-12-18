@@ -10,6 +10,12 @@ Regla general: `Ctrl` también funciona como `Cmd` donde procede; los dígitos d
 
 **Los atajos de ventana usan un modificador más una tecla.** Las combinaciones de dos modificadores quedan para los atajos globales que funcionan desde cualquier aplicación, salvo las que los usuarios de Windows ya conocen: **Ctrl+Mayús+N** para una carpeta o categoría nueva, y **Ctrl+Mayús+C** / **Ctrl+Mayús+V** para copiar y pegar dentro de la terminal.
 
+## Hoja de atajos de teclado
+
+La hoja de atajos enumera por grupos todos los atajos de CyberLauncher, incluidos los atajos actuales de activación y de CyberBot flotante. Ábrela con **Ctrl+/** o desde **Más → Ayuda → Atajos de teclado**, y desde el menú Ayuda de la bandeja.
+
+La hoja admite búsqueda, filtra las entradas mientras escribes y limpia la consulta antes de cerrarse con **Escape**. Ciérrala con **Escape**, su botón de cierre o un clic fuera.
+
 ## Global (funciona desde cualquier aplicación)
 
 | Atajo | Acción | Configurable |
@@ -26,6 +32,7 @@ Ejemplos: `Alt+Shift+C` → Chrome, `Alt+Shift+V` → VS Code, `Alt+Shift+T` →
 
 | Atajo | Acción |
 |---|---|
+| **Ctrl+/** | Abre la hoja de atajos de teclado |
 | **Ctrl+K** | Abre la Paleta de comandos (busca acciones, alterna vistas, abre ajustes) |
 | **Alt+B** | Alterna la barra lateral izquierda (pliega / despliega el raíl de iconos de categorías) |
 | **Ctrl+B** | Alterna la barra lateral derecha (pliega / despliega el panel de más usados) |

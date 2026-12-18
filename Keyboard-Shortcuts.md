@@ -10,6 +10,12 @@ General rule: `Ctrl` below also works as `Cmd` where applicable; numpad digits w
 
 **Window shortcuts use one modifier plus a key.** Two-modifier combinations are reserved for the global hotkeys that work from any app, apart from the ones Windows users already know: **Ctrl+Shift+N** for a new folder or category, and **Ctrl+Shift+C** / **Ctrl+Shift+V** to copy and paste inside the terminal.
 
+## Keyboard shortcuts sheet
+
+The shortcuts sheet lists every CyberLauncher shortcut by group, including the current activation and floating CyberBot hotkeys. Open it with **Ctrl+/** or from **More → Help → Keyboard shortcuts**, and from the tray Help menu.
+
+The sheet supports search, filters entries as you type, and clears the query before closing with **Escape**. Close it with **Escape**, its close button, or a click outside.
+
 ## Global (Work From Any Application)
 
 | Shortcut | Action | Configurable |
@@ -26,6 +32,7 @@ Examples: `Alt+Shift+C` → Chrome, `Alt+Shift+V` → VS Code, `Alt+Shift+T` →
 
 | Shortcut | Action |
 |---|---|
+| **Ctrl+/** | Open the keyboard shortcuts sheet |
 | **Ctrl+K** | Open Command Palette (search actions, toggle views, open settings) |
 | **Alt+B** | Toggle left sidebar (collapse / expand category icon rail) |
 | **Ctrl+B** | Toggle right sidebar (collapse / expand most-used panel) |
