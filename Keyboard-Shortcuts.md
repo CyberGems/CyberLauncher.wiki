@@ -16,6 +16,8 @@ The shortcuts sheet lists every CyberLauncher shortcut by group, including the c
 
 The sheet supports search, filters entries as you type, and clears the query before closing with **Escape**. Close it with **Escape**, its close button, or a click outside.
 
+![Keyboard shortcuts sheet with grouped shortcuts and search field](images/wiki-shortcuts-modal-en.png)
+
 ## Global (Work From Any Application)
 
 | Shortcut | Action | Configurable |

@@ -16,6 +16,8 @@ La hoja de atajos enumera por grupos todos los atajos de CyberLauncher, incluido
 
 La hoja admite búsqueda, filtra las entradas mientras escribes y limpia la consulta antes de cerrarse con **Escape**. Ciérrala con **Escape**, su botón de cierre o un clic fuera.
 
+![Hoja de atajos de teclado con grupos de atajos y buscador](images/wiki-shortcuts-modal-es.png)
+
 ## Global (funciona desde cualquier aplicación)
 
 | Atajo | Acción | Configurable |
