@@ -32,11 +32,6 @@ Esta guía explica cómo instalar CyberLauncher, compilarlo desde el código fue
 - Crea siempre un acceso directo en el escritorio (`createDesktopShortcut: always`)
 - Abre la app al terminar; **no** ofrece iniciar con Windows durante la instalación (actívalo después desde la app)
 
-### Primer inicio
-1. Pulsa `Alt+Shift+L` para invocar el lanzador
-2. Opcional: `Configuración → SISTEMA → ABRIR AUTOMÁTICAMENTE CON WINDOWS` (+ `INICIAR MINIMIZADO` para arrancar solo en la bandeja)
-3. Opcional: `Configuración → RESPALDO Y DATOS → Restaurar accesos` para incorporar las utilidades de Windows
-
 ### Windows SmartScreen
 
 Windows puede mostrar un aviso de SmartScreen la primera vez que ejecutes el instalador de CyberLauncher; es normal hasta que Windows le dé reputación suficiente al archivo.
@@ -45,6 +40,16 @@ Para continuar:
 
 1. Haz clic en **Más información**.
 2. Haz clic en **Ejecutar de todos modos**.
+
+---
+
+## Primer arranque
+
+En el primer inicio, CyberLauncher abre su diálogo de configuración inicial. Elige el idioma de la interfaz, revisa las cinco categorías iniciales con sus cinco favoritos y cinco accesos, y activa opcionalmente el Asistente CyberBot con el nombre con el que debe llamarte. **Omitir** o `Esc` cierran el diálogo antes de tiempo.
+
+El lanzador no tiene un botón propio para reabrir la guía de bienvenida. Vuelve a abrir el mismo diálogo desde la paleta de comandos con **Asistente inicial**; también se abre tras un restablecimiento de fábrica completo que incluye apps y datos.
+
+Después de la configuración, pulsa `Alt+Shift+L` para invocar el lanzador. En Configuración puedes activar **ABRIR AUTOMÁTICAMENTE CON WINDOWS** (con **INICIAR MINIMIZADO** para arrancar solo en la bandeja) y usar **Restaurar accesos** en **RESPALDO Y DATOS** para incorporar las utilidades de Windows.
 
 ---
 

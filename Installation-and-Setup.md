@@ -32,11 +32,6 @@ This guide covers installing CyberLauncher, building from source, and keeping it
 - Always creates a Desktop shortcut (`createDesktopShortcut: always`)
 - Runs the app after setup, it does **not** offer start-with-Windows during install (enable it later in-app)
 
-### First Run
-1. Press `Alt+Shift+L` to summon the launcher
-2. Optional: `Settings → SYSTEM → LAUNCH AUTO WITH WINDOWS` (+ `START MINIMIZED` for tray-only start)
-3. Optional: `Settings → BACKUP & DATA → Restore shortcuts` to seed Windows utilities
-
 ### Windows SmartScreen
 
 Windows may show a SmartScreen warning the first time you run the CyberLauncher installer; this is expected until Windows builds enough reputation for the file.
@@ -45,6 +40,16 @@ To continue:
 
 1. Click **More info**.
 2. Click **Run anyway**.
+
+---
+
+## First run
+
+On the first launch, CyberLauncher opens its initial setup dialog. Choose the interface language, review the five starter categories with their five favorites and five taskbar shortcuts, and optionally enable CyberBot Assistant with the name it should call you. **Skip** or `Esc` closes the dialog early.
+
+The launcher has no dedicated welcome guide button. Reopen the same dialog from the command palette with **Initial setup wizard**; it also opens after a full factory reset that includes apps and data.
+
+After setup, press `Alt+Shift+L` to summon the launcher. In Settings you can enable **LAUNCH AUTO WITH WINDOWS** (with **START MINIMIZED** for tray-only start) and use **Restore shortcuts** under **BACKUP & DATA** to seed Windows utilities.
 
 ---
 
