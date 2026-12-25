@@ -45,9 +45,9 @@ To continue:
 
 ## First run
 
-On the first launch, CyberLauncher opens its initial setup dialog. Choose the interface language, review the five starter categories with their five favorites and five taskbar shortcuts, and optionally enable CyberBot Assistant with the name it should call you. **Skip** or `Esc` closes the dialog early.
+On the first launch, CyberLauncher opens its quick setup dialog. Choose the interface language, review the five starter categories with their five favorites and five taskbar shortcuts, and optionally enable CyberBot Assistant with the name it should call you. **Skip** or `Esc` closes the dialog early.
 
-The launcher has no dedicated welcome guide button. Reopen the same dialog from the command palette with **Initial setup wizard**; it also opens after a full factory reset that includes apps and data.
+The launcher has no dedicated Quick setup button. Reopen the same dialog from the command palette with **Quick setup**; it also opens after a full factory reset that includes apps and data.
 
 After setup, press `Alt+Shift+L` to summon the launcher. In Settings you can enable **LAUNCH AUTO WITH WINDOWS** (with **START MINIMIZED** for tray-only start) and use **Restore shortcuts** under **BACKUP & DATA** to seed Windows utilities.
 

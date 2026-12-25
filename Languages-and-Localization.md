@@ -14,7 +14,7 @@ A valid disk or backup language takes precedence over the cached choice. Without
 
 ## What translations cover
 
-- Onboarding, menus, buttons, settings, tooltips, accessible names and status messages.
+- Quick setup, menus, buttons, settings, tooltips, accessible names and status messages.
 - Tray, native dialogs, alerts, CyberBot and auxiliary windows, with language updates through shared payloads.
 - All seven commands in the app's editable-field context menu and terminal help.
 - The installer offers the same six languages and shows its selector on reinstalls too. Its choice is independent of the app's saved language.

@@ -14,7 +14,7 @@ Un idioma válido del disco o del respaldo tiene prioridad sobre la elección en
 
 ## Qué cubren las traducciones
 
-- Configuración inicial, menús, botones, ajustes, tooltips, nombres accesibles y mensajes de estado.
+- Configuración rápida, menús, botones, ajustes, tooltips, nombres accesibles y mensajes de estado.
 - Bandeja, diálogos nativos, alertas, CyberBot y ventanas auxiliares, con actualización del idioma mediante los datos compartidos.
 - Los siete comandos del menú contextual propio de los campos editables y la ayuda de la terminal.
 - El instalador ofrece los mismos seis idiomas y muestra el selector también al reinstalar. Su elección es independiente del idioma guardado en la app.

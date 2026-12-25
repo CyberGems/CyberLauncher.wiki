@@ -45,9 +45,9 @@ Para continuar:
 
 ## Primer arranque
 
-En el primer inicio, CyberLauncher abre su diálogo de configuración inicial. Elige el idioma de la interfaz, revisa las cinco categorías iniciales con sus cinco favoritos y cinco accesos, y activa opcionalmente el Asistente CyberBot con el nombre con el que debe llamarte. **Omitir** o `Esc` cierran el diálogo antes de tiempo.
+En el primer inicio, CyberLauncher abre su diálogo de configuración rápida. Elige el idioma de la interfaz, revisa las cinco categorías iniciales con sus cinco favoritos y cinco accesos, y activa opcionalmente el Asistente CyberBot con el nombre con el que debe llamarte. **Omitir** o `Esc` cierran el diálogo antes de tiempo.
 
-El lanzador no tiene un botón propio para reabrir la guía de bienvenida. Vuelve a abrir el mismo diálogo desde la paleta de comandos con **Asistente inicial**; también se abre tras un restablecimiento de fábrica completo que incluye apps y datos.
+El lanzador no tiene un botón propio para reabrir la configuración rápida. Vuelve a abrir el mismo diálogo desde la paleta de comandos con **Configuración rápida**; también se abre tras un restablecimiento de fábrica completo que incluye apps y datos.
 
 Después de la configuración, pulsa `Alt+Shift+L` para invocar el lanzador. En Configuración puedes activar **ABRIR AUTOMÁTICAMENTE CON WINDOWS** (con **INICIAR MINIMIZADO** para arrancar solo en la bandeja) y usar **Restaurar accesos** en **RESPALDO Y DATOS** para incorporar las utilidades de Windows.
 
